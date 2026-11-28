@@ -1,0 +1,20 @@
+{
+  "ticker": "MSIF",
+  "slug": "msif",
+  "name": "MSC Income Fund (MSIF)",
+  "company": "MSC Income Fund, Inc.",
+  "companyShort": "MSC Income Fund",
+  "date": "2026-11-28",
+  "order": 264,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $12.22, watchlist for new money",
+  "price": "$12.22",
+  "base": "$12.88",
+  "upside": "5.4",
+  "upsideText": "+5.4%",
+  "maxBuy": "$7.41",
+  "teaser": "MSC Income Fund trades 26% below NAV and yields 11.8%, but $2.78 of the NAV is an unrealized markup on lower middle market equity. Base $12.88, maximum buy $7.41.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $9.57, base $12.88, bull $16.17, current price $12.22, buy zone at or below $7.41\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"9.57\" data-to=\"16.17\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"7.41\"></span>\n        <span class=\"ruler-tick\" data-value=\"9.57\"></span>\n        <span class=\"ruler-tick\" data-value=\"12.88\"></span>\n        <span class=\"ruler-tick\" data-value=\"16.17\"></span>\n        <span class=\"ruler-price\" data-value=\"12.22\"><span>Price $12.22</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"9.57\">Bear<b>$9.57</b></span>\n        <span data-value=\"12.88\">Base<b>$12.88</b></span>\n        <span data-value=\"16.17\">Bull<b>$16.17</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $7.41.</figcaption>\n    </figure>",
+  "llms": "MSC Income Fund (MSIF) is an externally managed business development company with a $1.38 billion portfolio of first lien private loans and lower middle market debt and equity. Trades at 0.74 times NAV and yields 11.8%, but $2.78 of NAV is an unrealized markup on equity. Bear $9.57, Base $12.88, Bull $16.17. Verdict Hold at $12.22, watchlist for new money, maximum buy price $7.41."
+}
