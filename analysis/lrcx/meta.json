@@ -1,0 +1,20 @@
+{
+  "ticker": "LRCX",
+  "slug": "lrcx",
+  "name": "Lam Research (LRCX)",
+  "company": "Lam Research Corporation",
+  "companyShort": "Lam Research",
+  "date": "2026-11-29",
+  "order": 265,
+  "verdict": "sell",
+  "verdictLabel": "Reduce",
+  "call": "<span class=\"call\">Reduce</span> at $192.69",
+  "price": "$192.69",
+  "base": "$131.24",
+  "upside": "-31.9",
+  "upsideText": "-31.9%",
+  "maxBuy": "$75.46",
+  "teaser": "Lam Research reported record revenue of $8.22 billion, and at $192.69 the shares already equal my Bull case of $194.72. Base value is $131.24, the maximum buy price is $75.46.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $73.59, base $131.24, bull $194.72, current price $192.69, buy zone at or below $75.46\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"73.59\" data-to=\"194.72\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"75.46\"></span>\n        <span class=\"ruler-tick\" data-value=\"73.59\"></span>\n        <span class=\"ruler-tick\" data-value=\"131.24\"></span>\n        <span class=\"ruler-tick\" data-value=\"194.72\"></span>\n        <span class=\"ruler-price\" data-value=\"192.69\"><span>Price $192.69</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"73.59\">Bear<b>$73.59</b></span>\n        <span data-value=\"131.24\">Base<b>$131.24</b></span>\n        <span data-value=\"194.72\">Bull<b>$194.72</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $75.46.</figcaption>\n    </figure>",
+  "llms": "Lam Research (LRCX) makes etch and deposition equipment for memory makers and chip foundries. At $192.69 it trades 46.8% above my Base value, almost exactly at my Bull value. Bear $73.59, Base $131.24, Bull $194.72. Verdict reduce at $192.69, maximum buy price $75.46."
+}
