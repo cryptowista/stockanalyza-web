@@ -1,0 +1,20 @@
+{
+  "ticker": "DASH",
+  "slug": "dash",
+  "name": "DoorDash (DASH)",
+  "company": "DoorDash, Inc.",
+  "companyShort": "DoorDash",
+  "date": "2026-11-30",
+  "order": 267,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $166.30",
+  "price": "$166.30",
+  "base": "$154.98",
+  "upside": "-6.8",
+  "upsideText": "-6.8%",
+  "maxBuy": "$89.11",
+  "teaser": "DoorDash trades at 19.7 times adjusted EBITDA and 29.0 times after stock pay. Base value is $154.98, the price is 7.3% above it, and the maximum buy price is $89.11.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $69.78, base $154.98, bull $252.85, current price $166.30, buy zone at or below $89.11\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"69.78\" data-to=\"252.85\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"89.11\"></span>\n        <span class=\"ruler-tick\" data-value=\"69.78\"></span>\n        <span class=\"ruler-tick\" data-value=\"154.98\"></span>\n        <span class=\"ruler-tick\" data-value=\"252.85\"></span>\n        <span class=\"ruler-price\" data-value=\"166.30\"><span>Price $166.30</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"69.78\">Bear<b>$69.78</b></span>\n        <span data-value=\"154.98\">Base<b>$154.98</b></span>\n        <span data-value=\"252.85\">Bull<b>$252.85</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $89.11.</figcaption>\n    </figure>",
+  "llms": "DoorDash (DASH) runs a food and grocery delivery marketplace and agreed on October 29, 2026 to buy Instacart for about $17 billion. At $166.30 it trades 7.3% above my Base value and 29.0 times EBITDA after stock compensation. Bear $69.78, Base $154.98, Bull $252.85. Verdict hold, do not add at $166.30, maximum buy price $89.11."
+}
