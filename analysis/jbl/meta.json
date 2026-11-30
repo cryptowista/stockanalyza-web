@@ -1,0 +1,20 @@
+{
+  "ticker": "JBL",
+  "slug": "jbl",
+  "name": "Jabil (JBL)",
+  "company": "Jabil Inc.",
+  "companyShort": "Jabil",
+  "date": "2026-11-30",
+  "order": 268,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $245.96, watchlist for new money",
+  "price": "$245.96",
+  "base": "$265.90",
+  "upside": "8.1",
+  "upsideText": "+8.1%",
+  "maxBuy": "$152.89",
+  "teaser": "Jabil trades at 14.0 times core earnings for fiscal 2027 and 7.5% below my Base value of $265.90, but the maximum buy price is $152.89 and the AI order book rests on a few customers.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $109.49, base $265.90, bull $409.09, current price $245.96, buy zone at or below $152.89\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"109.49\" data-to=\"409.09\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"152.89\"></span>\n        <span class=\"ruler-tick\" data-value=\"109.49\"></span>\n        <span class=\"ruler-tick\" data-value=\"265.90\"></span>\n        <span class=\"ruler-tick\" data-value=\"409.09\"></span>\n        <span class=\"ruler-price\" data-value=\"245.96\"><span>Price $245.96</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"109.49\">Bear<b>$109.49</b></span>\n        <span data-value=\"265.90\">Base<b>$265.90</b></span>\n        <span data-value=\"409.09\">Bull<b>$409.09</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $152.89.</figcaption>\n    </figure>",
+  "llms": "Jabil (JBL) is a contract manufacturer with a fast-growing AI infrastructure business; fiscal 2026 revenue was $36.0 billion with adjusted free cash flow of $1,532 million. At $245.96 it trades 7.5% below my Base value and 14.0 times core earnings. Bear $109.49, Base $265.90, Bull $409.09. Verdict hold at $245.96, watchlist for new money, maximum buy price $152.89."
+}
