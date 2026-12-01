@@ -1,0 +1,20 @@
+{
+ "ticker": "KSPI",
+ "slug": "kspi",
+ "name": "Kaspi.kz (KSPI)",
+ "company": "Joint Stock Company Kaspi.kz",
+ "companyShort": "Kaspi.kz",
+ "date": "2026-12-01",
+ "order": 270,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $90.25, watchlist for new money",
+ "price": "$90.25",
+ "base": "$88.26",
+ "upside": "-2.2",
+ "upsideText": "-2.2%",
+ "maxBuy": "$50.75",
+ "teaser": "Kaspi pays a 10% dividend yield at 7.1 times earnings, but nine-month profit was flat; Base value is $88.26, so the shares are fairly valued.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $49.05, base $88.26, bull $133.22, current price $90.25, buy zone at or below $50.75\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"49.05\" data-to=\"133.22\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"50.75\"></span>\n        <span class=\"ruler-tick\" data-value=\"49.05\"></span>\n        <span class=\"ruler-tick\" data-value=\"88.26\"></span>\n        <span class=\"ruler-tick\" data-value=\"133.22\"></span>\n        <span class=\"ruler-price\" data-value=\"90.25\"><span>Price $90.25</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"49.05\">Bear<b>$49.05</b></span>\n        <span data-value=\"88.26\">Base<b>$88.26</b></span>\n        <span data-value=\"133.22\">Bull<b>$133.22</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $50.75.</figcaption>\n    </figure>",
+ "llms": "Kaspi.kz is the dominant payments, marketplace and consumer lending app in Kazakhstan, with a Turkish e-commerce arm, Hepsiburada. Bear $49.05, Base $88.26, Bull $133.22. Verdict Hold at $90.25, maximum buy price $50.75."
+}
