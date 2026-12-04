@@ -1,0 +1,20 @@
+{
+  "ticker": "RGTI",
+  "slug": "rgti",
+  "name": "Rigetti Computing (RGTI)",
+  "company": "Rigetti Computing, Inc.",
+  "companyShort": "Rigetti",
+  "date": "2026-12-04",
+  "order": 276,
+  "verdict": "sell",
+  "verdictLabel": "Sell",
+  "call": "<span class=\"call\">Sell</span> at $12.03",
+  "price": "$12.03",
+  "base": "$1.65",
+  "upside": "-86.3",
+  "upsideText": "-86.3%",
+  "maxBuy": "$0.74",
+  "teaser": "Sell. At $12.03 the shares trade 630% above my Base value of $1.65 and 55% above my Bull value of $7.76. The maximum buy price is $0.74, which rests on a required margin of safety of 55% (Confidence is D, 10.00/25). The business scores 28.75/100 and the valuation score is 0.0/100. The Bear value is $0.20. Third-quarter revenue was $1.4 million, the 2026 outlook rests on one customer acceptance, and the company holds $497 million of cash against a market value of $4.30 billion. The Sell becomes a Buy at $0.74 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0.20, base $1.65, bull $7.76, current price $12.03, buy zone at or below $0.74\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.20\" data-to=\"7.76\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"0.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.20\"></span>\n        <span class=\"ruler-tick\" data-value=\"1.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"7.76\"></span>\n        <span class=\"ruler-price\" data-value=\"12.03\"><span>Price $12.03</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.20\">Bear<b>$0.20</b></span>\n        <span data-value=\"1.65\">Base<b>$1.65</b></span>\n        <span data-value=\"7.76\">Bull<b>$7.76</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $0.74.</figcaption>\n    </figure>",
+  "llms": "Rigetti Computing (RGTI) builds superconducting quantum computers and expects about $20 million of 2026 revenue with $497 million of cash and no debt. At $12.03 the market value is about $4.3 billion. Bear $0.20, Base $1.65, Bull $7.76. Verdict: sell, maximum buy price $0.74."
+}
