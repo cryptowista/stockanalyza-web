@@ -1,0 +1,20 @@
+{
+  "ticker": "QBTS",
+  "slug": "qbts",
+  "name": "D-Wave Quantum (QBTS)",
+  "company": "D-Wave Quantum Inc.",
+  "companyShort": "D-Wave",
+  "date": "2026-12-04",
+  "order": 275,
+  "verdict": "sell",
+  "verdictLabel": "Sell",
+  "call": "<span class=\"call\">Sell</span> at $10.64",
+  "price": "$10.64",
+  "base": "$2.34",
+  "upside": "-78.1",
+  "upsideText": "-78.1%",
+  "maxBuy": "$1.05",
+  "teaser": "Sell. At $10.64 the shares trade 356% above my Base value of $2.34 and 15% above my Bull value of $9.26. The maximum buy price is $1.05, which rests on a required margin of safety of 55% (Confidence is D, 10.00/25). The business scores 28.75/100 and the valuation score is 0.0/100. The Bear value is $0.41. Third-quarter revenue was $4.5 million, the company burns about $43 million a quarter, and it holds $503 million of cash against a market value of $4.04 billion. The Sell becomes a Buy at $1.05 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0.41, base $2.34, bull $9.26, current price $10.64, buy zone at or below $1.05\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.41\" data-to=\"9.26\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1.05\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.41\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.34\"></span>\n        <span class=\"ruler-tick\" data-value=\"9.26\"></span>\n        <span class=\"ruler-price\" data-value=\"10.64\"><span>Price $10.64</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.41\">Bear<b>$0.41</b></span>\n        <span data-value=\"2.34\">Base<b>$2.34</b></span>\n        <span data-value=\"9.26\">Bull<b>$9.26</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $1.05.</figcaption>\n    </figure>",
+  "llms": "D-Wave Quantum (QBTS) sells quantum annealing computers, cloud access and services, and had third-quarter 2026 revenue of $4.5 million with $503 million of cash. At $10.64 the market value is about $4.0 billion. Bear $0.41, Base $2.34, Bull $9.26. Verdict: sell, maximum buy price $1.05."
+}
