@@ -1,0 +1,20 @@
+{
+  "ticker": "ARQQ",
+  "slug": "arqq",
+  "name": "Arqit Quantum (ARQQ)",
+  "company": "Arqit Quantum Inc.",
+  "companyShort": "Arqit Quantum",
+  "date": "2026-12-04",
+  "order": 273,
+  "verdict": "sell",
+  "verdictLabel": "Sell",
+  "call": "<span class=\"call\">Sell</span> at $25.51",
+  "price": "$25.51",
+  "base": "$3.86",
+  "upside": "-84.9",
+  "upsideText": "-84.9%",
+  "maxBuy": "$1.74",
+  "teaser": "Sell, or do not buy. At $25.51 the shares trade 562% above my Base value of $3.86 and above even my Bull value of $19.79. The maximum buy price is $1.74, which rests on a required margin of safety of 55% (Confidence is D, 6.25/25). The business scores 20.00/100 and the valuation score is 0.0/100. The Bear value is $0.32. Revenue was about $1 million last year against a market value of $615 million, and the company burns about $31 million a year. The Sell becomes a Buy at $1.74 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0.32, base $3.86, bull $19.79, current price $25.51, buy zone at or below $1.74\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.32\" data-to=\"19.79\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.32\"></span>\n        <span class=\"ruler-tick\" data-value=\"3.86\"></span>\n        <span class=\"ruler-tick\" data-value=\"19.79\"></span>\n        <span class=\"ruler-price\" data-value=\"25.51\"><span>Price $25.51</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.32\">Bear<b>$0.32</b></span>\n        <span data-value=\"3.86\">Base<b>$3.86</b></span>\n        <span data-value=\"19.79\">Bull<b>$19.79</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $1.74.</figcaption>\n    </figure>",
+  "llms": "Arqit Quantum (ARQQ) sells post-quantum encryption software and had about $1 million of fiscal 2026 revenue against about $31 million of annual operating costs. At $25.51 (unverified broker quote) the market value is about $615 million. Bear $0.32, Base $3.86, Bull $19.79. Verdict: sell, maximum buy price $1.74."
+}
