@@ -1,0 +1,20 @@
+{
+  "ticker": "FSLR",
+  "slug": "fslr",
+  "name": "First Solar (FSLR)",
+  "company": "First Solar, Inc.",
+  "companyShort": "First Solar",
+  "date": "2026-12-04",
+  "order": 272,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $153.23",
+  "price": "$153.23",
+  "base": "$138.98",
+  "upside": "-9.3",
+  "upsideText": "-9.3%",
+  "maxBuy": "$79.92",
+  "teaser": "Hold for existing holders, no new money. At $153.23 the shares trade 10.2% above my Base value of $138.98, inside the band I call fairly valued, and 91.7% above the maximum buy price of $79.92, which rests on a required margin of safety of 42.5% (Confidence is C, 13.75/25). The business scores 56.25/100 and the valuation score is 17.5/100. The Bear value is $80.84, 47.2% below the price, and the Bull value is $227.83, 48.7% above it. About 85% of the gross profit guided for 2026 is the 45X credit, which falls away between 2030 and 2032. The Hold becomes a Buy at $79.92 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $80.84, base $138.98, bull $227.83, current price $153.23, buy zone at or below $79.92\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"80.84\" data-to=\"227.83\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"79.92\"></span>\n        <span class=\"ruler-tick\" data-value=\"80.84\"></span>\n        <span class=\"ruler-tick\" data-value=\"138.98\"></span>\n        <span class=\"ruler-tick\" data-value=\"227.83\"></span>\n        <span class=\"ruler-price\" data-value=\"153.23\"><span>Price $153.23</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"80.84\">Bear<b>$80.84</b></span>\n        <span data-value=\"138.98\">Base<b>$138.98</b></span>\n        <span data-value=\"227.83\">Bull<b>$227.83</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $79.92.</figcaption>\n    </figure>",
+  "llms": "First Solar (FSLR) makes cadmium telluride solar modules. At $153.23 about 85% of 2026 guided gross profit is the 45X tax credit, which phases out from 2030 to 2032. Bear $80.84, Base $138.98, Bull $227.83. Verdict: hold, do not add, maximum buy price $79.92."
+}
