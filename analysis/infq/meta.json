@@ -1,0 +1,20 @@
+{
+  "ticker": "INFQ",
+  "slug": "infq",
+  "name": "Infleqtion (INFQ)",
+  "company": "Infleqtion, Inc.",
+  "companyShort": "Infleqtion",
+  "date": "2026-12-04",
+  "order": 274,
+  "verdict": "sell",
+  "verdictLabel": "Reduce",
+  "call": "<span class=\"call\">Reduce</span> at $10.07",
+  "price": "$10.07",
+  "base": "$5.65",
+  "upside": "-43.9",
+  "upsideText": "-43.9%",
+  "maxBuy": "$2.54",
+  "teaser": "Reduce, and do not add. At $10.07 the shares trade 78% above my Base value of $5.65 and 36% below my Bull value of $15.81. The maximum buy price is $2.54, which rests on a required margin of safety of 55% (Confidence is D, 12.50/25). The business scores 36.25/100 and the valuation score is 5.0/100. The Bear value is $1.07. Third-quarter gross profit was negative, one customer is 74% of revenue, and the company holds $560 million of cash against a market value of $2.45 billion. The Reduce becomes a Buy at $2.54 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $1.07, base $5.65, bull $15.81, current price $10.07, buy zone at or below $2.54\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"1.07\" data-to=\"15.81\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"2.54\"></span>\n        <span class=\"ruler-tick\" data-value=\"1.07\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"15.81\"></span>\n        <span class=\"ruler-price\" data-value=\"10.07\"><span>Price $10.07</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"1.07\">Bear<b>$1.07</b></span>\n        <span data-value=\"5.65\">Base<b>$5.65</b></span>\n        <span data-value=\"15.81\">Bull<b>$15.81</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $2.54.</figcaption>\n    </figure>",
+  "llms": "Infleqtion (INFQ) builds neutral atom quantum computers and sensors and guides at least $45.1 million of 2026 revenue with $560 million of cash. At $10.07 (unverified broker quote) the market value is about $2.45 billion. Bear $1.07, Base $5.65, Bull $15.81. Verdict: reduce, maximum buy price $2.54."
+}
