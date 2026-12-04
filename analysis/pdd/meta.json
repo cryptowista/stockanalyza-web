@@ -1,0 +1,20 @@
+{
+  "ticker": "PDD",
+  "slug": "pdd",
+  "name": "PDD Holdings (PDD)",
+  "company": "PDD Holdings Inc.",
+  "companyShort": "PDD Holdings",
+  "date": "2026-12-04",
+  "order": 271,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $85.30",
+  "price": "$85.30",
+  "base": "$150.36",
+  "upside": "76.3",
+  "upsideText": "+76.3%",
+  "maxBuy": "$77.11",
+  "teaser": "Hold, no new money yet. At $85.30 the shares trade 43.3% below my Base value of $150.36, but the buy rule is not met. The conservative maximum buy price is $77.11, 9.6% below the price, and the weighted one is $86.46, 1.4% above it. Both rest on a required margin of safety of 42.5% (Confidence is C, 13.75/25). The business scores 65.00/100 and the valuation score is 85/100. The Bear value is $76.14, 10.7% below the price, and the Bull value is $221.19, 159.3% above it. About 48% of the price is free net cash. The Hold becomes a Buy at $77.11 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $76.14, base $150.36, bull $221.19, current price $85.30, buy zone at or below $77.11\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"76.14\" data-to=\"221.19\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"77.11\"></span>\n        <span class=\"ruler-tick\" data-value=\"76.14\"></span>\n        <span class=\"ruler-tick\" data-value=\"150.36\"></span>\n        <span class=\"ruler-tick\" data-value=\"221.19\"></span>\n        <span class=\"ruler-price\" data-value=\"85.30\"><span>Price $85.30</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"76.14\">Bear<b>$76.14</b></span>\n        <span data-value=\"150.36\">Base<b>$150.36</b></span>\n        <span data-value=\"221.19\">Bull<b>$221.19</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $77.11.</figcaption>\n    </figure>",
+  "llms": "PDD Holdings (PDD) runs Pinduoduo and Temu. At $85.30 it trades at 4.0 times operating profit with 48% of the price in free net cash. Bear $76.14, Base $150.36, Bull $221.19. Verdict: hold, buy at $77.11 or lower, required margin of safety 42.5%."
+}
