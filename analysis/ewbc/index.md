@@ -6,7 +6,7 @@ EWBC, NASDAQ. Published December 4, 2026. Price: $120.45, the December 3, 2026 r
 
 ## Verdict: HOLD at $120.45, watchlist for new money
 
-Hold. At $120.45 the shares trade 2% above my Base value of $118.20, inside the fair range. The maximum buy price is $82.74, which rests on a required margin of safety of 30% (Confidence is B, 21.25/25). The business scores 71.25/100 and the valuation score is 38.8/100. The Bear value is $56.72. The Hold becomes a Buy at $82.74 or lower.
+Hold. At $120.45 the shares trade 2% above my Base value of $118.20, inside the fair range. The maximum buy price is $82.74, which rests on a required margin of safety of 30% (Confidence is B, 21.25/25). The business scores 71.25/100 and the valuation score is 35.0/100. The Bear value is $56.72. The Hold becomes a Buy at $82.74 or lower.
 
 - Bear value: $56.72
 - Base value: $118.20
@@ -25,7 +25,7 @@ Hold. At $120.45 the shares trade 2% above my Base value of $118.20, inside the 
 - Market value on 137.0 million shares: $16.50 billion
 - Dividend: $3.20 a year, 2.66% yield
 - Business quality: 71.25/100
-- Valuation score: 38.8/100
+- Valuation score: 35.0/100
 - Confidence: 21.25/25, grade B
 
 East West Bancorp earned a record $2.76 a share in the third quarter, with 3.49% net interest margin and a 34.4% efficiency ratio, and the shares fell 2.9% on December 3 to $120.45. That is 11.2 times my estimate of 2026 earnings and 1.93 times tangible book value, which makes the market value $16.5 billion on 137.0 million shares. My Base value is $118.20, so the price is about where the bank should be priced.
@@ -224,17 +224,14 @@ Business quality scores 71.25 out of 100, independent of price.
 | Dilution, governance and minority alignment | 5 | 3 | 3.75 | 137.0 million shares with no recent dilution and a common-only structure. |
 | Total | 100 |  | 71.25 |  |
 
-The valuation score is 38.8 out of 100, kept apart from business quality and Confidence.
+The valuation score is 35.0 out of 100, kept apart from business quality and Confidence.
 
 | Component | Weight | Grade 0 to 4 | Points | Evidence |
 | --- | --- | --- | --- | --- |
-| Discount to supported central value | 40 | 1 | 10.0 | Price is 2% above a Base of $118.20 |
-| Price against the adverse scenario | 20 | 0 | 0.0 | Bear value $56.72 is 53% below the price |
-| Agreement between methods | 15 | 4 | 15.0 | The two methods differ by 8% |
-| Valuation against own history | 10 | 2 | 5.0 | No reliable history of the multiple to compare, so a neutral grade |
-| What the price already assumes | 10 | 2 | 5.0 | The price implies a return path 0.2 points of ROE above Base, and a cost of equity of 9.8% |
-| Data and model penalty | 5 | 3 | 3.8 | Estimates are labeled, but no peer table or options data |
-| Total | 100 |  | 38.8 |  |
+| Discount to supported central value | 50 | 2 | 25.0 | Price is 2% above a Base of $118.20 |
+| Price against the adverse scenario | 30 | 0 | 0.0 | Bear value $56.72 is 53% below the price |
+| What the price already assumes | 20 | 2 | 10.0 | The price implies a return path 0.2 points of ROE above Base, and a cost of equity of 9.8%, which is consistent with the central assumptions |
+| Total | 100 |  | 35.0 |  |
 
 ## Confidence score
 

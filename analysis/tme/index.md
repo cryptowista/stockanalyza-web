@@ -6,7 +6,7 @@ TME, NYSE. Published December 4, 2026. Price: $9.78, the December 3, 2026 regula
 
 ## Verdict: HOLD at $9.78, watchlist for new money
 
-Hold. At $9.78 the shares trade 21% below my Base value of $12.36, but above the maximum buy price of $7.11, which rests on a required margin of safety of 42.5% (Confidence is C, 17.50/25). The business scores 63.75/100 and the valuation score is 57.5/100. The Bear value is $7.28. The Hold becomes a Buy at $7.11 or lower.
+Hold. At $9.78 the shares trade 21% below my Base value of $12.36, but above the maximum buy price of $7.11, which rests on a required margin of safety of 42.5% (Confidence is C, 17.50/25). The business scores 63.75/100 and the valuation score is 60.0/100. The Bear value is $7.28. The Hold becomes a Buy at $7.11 or lower.
 
 - Bear value: $7.28
 - Base value: $12.36
@@ -24,7 +24,7 @@ Hold. At $9.78 the shares trade 21% below my Base value of $12.36, but above the
 - Market value on 1.57 billion ADSs: $15.35 billion
 - Dividend: $0.24 a year, 2.5% yield
 - Business quality: 63.75/100
-- Valuation score: 57.5/100
+- Valuation score: 60.0/100
 - Confidence: 17.50/25, grade C
 
 Tencent Music's shares fell 5.4% on December 3 to $9.78, which is 48% below the 52-week high of $18.92 and about 44% below the price at the end of 2025. At that price the market value is $15.4 billion, and the company holds US$7.68 billion of cash and deposits against about US$3.25 billion of borrowings. The market is pricing the business as if its profit will fall by about two fifths.
@@ -222,17 +222,14 @@ Business quality scores 63.75 out of 100, independent of price.
 | Dilution, governance and minority alignment | 5 | 2 | 2.50 | Share count is falling through buybacks, but the company is controlled by Tencent and listed as a Cayman company with Chinese operations. |
 | Total | 100 |  | 63.75 |  |
 
-The valuation score is 57.5 out of 100, kept apart from business quality and Confidence.
+The valuation score is 60.0 out of 100, kept apart from business quality and Confidence.
 
 | Component | Weight | Grade 0 to 4 | Points | Evidence |
 | --- | --- | --- | --- | --- |
-| Discount to supported central value | 40 | 3 | 30.0 | Price is 21% below a Base of $12.36 |
-| Price against the adverse scenario | 20 | 1 | 5.0 | Bear value $7.28 is 26% below the price |
-| Agreement between methods | 15 | 2 | 7.5 | The two methods differ by 24% |
-| Valuation against own history | 10 | 2 | 5.0 | No reliable multiple history was available, so a neutral grade |
-| What the price already assumes | 10 | 3 | 7.5 | The price implies a starting profit of RMB 5.3 billion against my 9.0 billion |
-| Data and model penalty | 5 | 2 | 2.5 | Estimated tax, share count and capital spending, no peer table or options data |
-| Total | 100 |  | 57.5 |  |
+| Discount to supported central value | 50 | 3 | 37.5 | Price is 21% below a Base of $12.36 |
+| Price against the adverse scenario | 30 | 1 | 7.5 | Bear value $7.28 is 26% below the price |
+| What the price already assumes | 20 | 3 | 15.0 | The price implies a starting profit of RMB 5.3 billion against my 9.0 billion, between the adverse and central cases |
+| Total | 100 |  | 60.0 |  |
 
 ## Confidence score
 
