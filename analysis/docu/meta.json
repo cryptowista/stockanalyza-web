@@ -1,0 +1,20 @@
+{
+  "ticker": "DOCU",
+  "slug": "docu",
+  "name": "Docusign (DOCU)",
+  "company": "Docusign",
+  "companyShort": "Docusign",
+  "date": "2026-12-04",
+  "order": 280,
+  "verdict": "sell",
+  "verdictLabel": "Reduce",
+  "call": "<span class=\"call\">Reduce</span> at $88.23",
+  "price": "$88.23",
+  "base": "$65.60",
+  "upside": "-25.6",
+  "upsideText": "-25.6%",
+  "maxBuy": "$33.83",
+  "teaser": "Strong quarter, record margins, ARR guidance raised again. But stock pay runs near 19% of revenue: after it and a normal tax, owner cash flow is about $0.45 billion. Base $65.60, Reduce at $88.23.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $34, base $66, bull $91, current price $88.23, buy zone at or below $33.83\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"34\" data-to=\"91\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"33.83\"></span>\n        <span class=\"ruler-tick\" data-value=\"34\"></span>\n        <span class=\"ruler-tick\" data-value=\"66\"></span>\n        <span class=\"ruler-tick\" data-value=\"91\"></span>\n        <span class=\"ruler-price\" data-value=\"88.23\"><span>Price $88.23</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"34\">Bear<b>$34</b></span>\n        <span data-value=\"66\">Base<b>$66</b></span>\n        <span data-value=\"91\">Bull<b>$91</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $33.83.</figcaption>\n    </figure>",
+  "llms": "Docusign (DOCU) at $88.23 on December 4, 2026, after its third quarter of fiscal 2027: valued on owner free cash flow after stock-based compensation and a normal cash tax, with the deferred tax asset valued separately, discounted at 10.84%. The price implies revenue growth about 8 points a year above the Base path or stock pay near 4% of revenue. Bear $33.51, Base $65.60, Bull $91.03. Verdict Reduce at $88.23, maximum buy price $33.83."
+}
