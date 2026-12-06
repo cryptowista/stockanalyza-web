@@ -1,0 +1,20 @@
+{
+  "ticker": "AZK",
+  "slug": "azk",
+  "name": "Azkoyen (AZK)",
+  "company": "Azkoyen, S.A.",
+  "companyShort": "Azkoyen",
+  "date": "2026-12-06",
+  "order": 285,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €10.20, watchlist for new money",
+  "price": "€10.20",
+  "base": "€14.21",
+  "upside": "39.3",
+  "upsideText": "+39.3%",
+  "maxBuy": "€7.56 (range €7.56 to €10.82)",
+  "teaser": "Ohmnia offers €10 a share, the market pays €10.20 and Navarra's public investors keep buying. On its own, the debt-free maker of vending payments and access control is worth €14.21 in my Base.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €9.44, base €14.21, bull €17.05, current price €10.20, buy zone at or below €7.56\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"9.44\" data-to=\"17.05\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"7.56\"></span>\n        <span class=\"ruler-tick\" data-value=\"9.44\"></span>\n        <span class=\"ruler-tick\" data-value=\"14.21\"></span>\n        <span class=\"ruler-tick\" data-value=\"17.05\"></span>\n        <span class=\"ruler-price\" data-value=\"10.20\"><span>Price €10.20</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"9.44\">Bear<b>€9.44</b></span>\n        <span data-value=\"14.21\">Base<b>€14.21</b></span>\n        <span data-value=\"17.05\">Bull<b>€17.05</b></span>\n      </div>\n      <figcaption>Present fair values per share, without the offer. Hatched area: buy zone at or below €7.56.</figcaption>\n    </figure>",
+  "llms": "Azkoyen is a Spanish maker of vending payment systems (Coges, Vendon), professional coffee and vending machines and, through Primion, German access control and time recording systems; debt-free with 2025 sales of €211 million. It is the target of Ohmnia Electronics' €10.00 cash tender offer, open until December 11, 2026 and conditional on more than 50% acceptance. Valued on unlevered free cash flow at an 8.2% cost of capital; the price implies about 10.6% or a 12.8% EBITDA margin. Bear €9.44, Base €14.21, Bull €17.05. Verdict hold at €10.20, watchlist for new money; maximum buy price €7.56 (range €7.56 to €10.82)."
+}
