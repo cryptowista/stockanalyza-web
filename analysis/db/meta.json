@@ -1,0 +1,20 @@
+{
+  "ticker": "DB",
+  "slug": "db",
+  "name": "Deutsche Bank (DB)",
+  "company": "Deutsche Bank AG",
+  "companyShort": "Deutsche Bank",
+  "date": "2026-12-06",
+  "order": 288,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $32.52, watchlist for new money",
+  "price": "$32.52",
+  "base": "$45.79",
+  "upside": "40.7",
+  "upsideText": "+40.7%",
+  "maxBuy": "$26.33 (range $26.33 to $32.05)",
+  "teaser": "Three record quarters, an 11.5% return on tangible equity, and the shares still trade below tangible book. My Base is $45.79, but the buy range ends just below the $32.52 close.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $30.80, base $45.79, bull $52.98, current price $32.52, buy zone at or below $26.33\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"30.80\" data-to=\"52.98\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"26.33\"></span>\n        <span class=\"ruler-tick\" data-value=\"30.80\"></span>\n        <span class=\"ruler-tick\" data-value=\"45.79\"></span>\n        <span class=\"ruler-tick\" data-value=\"52.98\"></span>\n        <span class=\"ruler-price\" data-value=\"32.52\"><span>Price $32.52</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"30.80\">Bear<b>$30.80</b></span>\n        <span data-value=\"45.79\">Base<b>$45.79</b></span>\n        <span data-value=\"52.98\">Bull<b>$52.98</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below $26.33.</figcaption>\n    </figure>",
+  "llms": "Deutsche Bank is Germany's largest bank with a corporate bank, a global investment bank, a private bank and DWS asset management; the NYSE line DB and Xetra DBK are the same share. Nine-month 2026 return on tangible equity 11.5%, CET1 14.0%, price about 0.95 times tangible book; 2028 target above 13%. Valued 60% on residual income on tangible equity at a 9.5% cost of equity and 40% on 8.2 times 2028 earnings; the price implies a long-run return near 9.75%. Bear $30.80, Base $45.79, Bull $52.98 (EUR 28.52, 42.39, 49.05). Verdict hold at $32.52, watchlist for new money; maximum buy price $26.33 (range $26.33 to $32.05)."
+}
