@@ -1,0 +1,20 @@
+{
+  "ticker": "FTNT",
+  "slug": "ftnt",
+  "name": "Fortinet (FTNT)",
+  "company": "Fortinet, Inc.",
+  "companyShort": "Fortinet",
+  "date": "2026-12-06",
+  "order": 287,
+  "verdict": "sell",
+  "verdictLabel": "Reduce",
+  "call": "<span class=\"call\">Reduce</span> at $178.25",
+  "price": "$178.25",
+  "base": "$86.71",
+  "upside": "-51.4",
+  "upsideText": "-51.4%",
+  "maxBuy": "$49.86 (range $49.86 to $60.70)",
+  "teaser": "In February Fortinet cost $80.94. Since then it raised guidance three times and the stock doubled to $178.25. My Base is $86.71: the price needs a 6.3% cost of capital while Treasuries pay 5.08%.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $51.65, base $86.71, bull $119.76, current price $178.25, buy zone at or below $49.86\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"51.65\" data-to=\"119.76\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"49.86\"></span>\n        <span class=\"ruler-tick\" data-value=\"51.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"86.71\"></span>\n        <span class=\"ruler-tick\" data-value=\"119.76\"></span>\n        <span class=\"ruler-price\" data-value=\"178.25\"><span>Price $178.25</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"51.65\">Bear<b>$51.65</b></span>\n        <span data-value=\"86.71\">Base<b>$86.71</b></span>\n        <span data-value=\"119.76\">Bull<b>$119.76</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below $49.86.</figcaption>\n    </figure>",
+  "llms": "Fortinet sells FortiGate firewalls built on its own FortiASIC chips plus security subscriptions, SASE, OT security and security operations; 2026 revenue guidance $8.17 billion (+20%), billings $9.64 billion, net cash $4.76 billion. Valued on free cash flow to the firm after stock compensation, ten explicit years at a 10.0% cost of capital; the price implies a 6.3% cost of capital or growth about 10 points higher every year. Bear $51.65, Base $86.71, Bull $119.76. Verdict reduce at $178.25; maximum buy price $49.86 (range $49.86 to $60.70)."
+}
