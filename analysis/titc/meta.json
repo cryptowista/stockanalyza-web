@@ -1,0 +1,20 @@
+{
+  "ticker": "TITC",
+  "slug": "titc",
+  "name": "Titan Cement (TITC)",
+  "company": "Titan SA (Titan Cement International)",
+  "companyShort": "Titan Cement",
+  "date": "2026-12-06",
+  "order": 284,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €46.14, watchlist for new money",
+  "price": "€46.14",
+  "base": "€56.45",
+  "upside": "22.4",
+  "upsideText": "+22.4%",
+  "maxBuy": "€29.48 (range €29.48 to €43.76)",
+  "teaser": "Titan's 86.7% stake in Titan America is worth €21.85 a share at market, almost half of Titan's €46.14 price. My Base is €56.45, but the price already assumes this year's US slump is permanent.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €32.30, base €56.45, bull €70.24, current price €46.14, buy zone at or below €29.48\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"32.30\" data-to=\"70.24\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"29.48\"></span>\n        <span class=\"ruler-tick\" data-value=\"32.30\"></span>\n        <span class=\"ruler-tick\" data-value=\"56.45\"></span>\n        <span class=\"ruler-tick\" data-value=\"70.24\"></span>\n        <span class=\"ruler-price\" data-value=\"46.14\"><span>Price €46.14</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"32.30\">Bear<b>€32.30</b></span>\n        <span data-value=\"56.45\">Base<b>€56.45</b></span>\n        <span data-value=\"70.24\">Bull<b>€70.24</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below €29.48.</figcaption>\n    </figure>",
+  "llms": "Titan Cement International (Titan SA) is a cement, aggregates and ready-mix group with more than half of sales in the US through its 86.7% stake in NYSE-listed Titan America, plus Greece, Southeastern Europe, Egypt and Turkey; investment grade (BBB-) at 1.56 times net debt to EBITDA. Valued on unlevered free cash flow at an 8.9% cost of capital, with a sum of the parts using the listed US stake (€21.85 a share at market) at €49.72; the price implies a 20.4% EBITDA margin. Bear €32.30, Base €56.45, Bull €70.24. Verdict hold at €46.14, watchlist for new money; maximum buy price €29.48 (range €29.48 to €43.76)."
+}
