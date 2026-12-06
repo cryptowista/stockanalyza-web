@@ -1,0 +1,20 @@
+{
+  "ticker": "ZIM",
+  "slug": "zim",
+  "name": "ZIM Integrated Shipping (ZIM)",
+  "company": "ZIM Integrated Shipping Services",
+  "companyShort": "ZIM Integrated Shipping",
+  "date": "2026-12-06",
+  "order": 281,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $31.27, do not add",
+  "price": "$31.27",
+  "base": "$25.11",
+  "upside": "-19.7",
+  "upsideText": "-19.7%",
+  "maxBuy": "$11.64 (range $11.64 to $19.10)",
+  "teaser": "ZIM trades at $31.27 on a $35.00 Hapag-Lloyd cash offer that still needs Israel's approval. On its own, after $5.15 billion of charter liabilities, it is worth $25.11 in my Base.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $6, base $25, bull $67, current price $31.27, buy zone at or below $11.64\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6\" data-to=\"67\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"11.64\"></span>\n        <span class=\"ruler-tick\" data-value=\"6\"></span>\n        <span class=\"ruler-tick\" data-value=\"25\"></span>\n        <span class=\"ruler-tick\" data-value=\"67\"></span>\n        <span class=\"ruler-price\" data-value=\"31.27\"><span>Price $31.27</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6\">Bear<b>$6</b></span>\n        <span data-value=\"25\">Base<b>$25</b></span>\n        <span data-value=\"67\">Bull<b>$67</b></span>\n      </div>\n      <figcaption>Standalone values, without the takeover. Hatched area: buy zone at or below $11.64.</figcaption>\n    </figure>",
+  "llms": "ZIM Integrated Shipping Services is an Israeli container line (112 ships, 703,000 TEU, mostly chartered) that Hapag-Lloyd agreed to buy for $35.00 a share in cash, pending Israeli golden share approval. Valued standalone on free cash flow to shareholders after charter payments, with excess cash of about $23 a share and a long-run freight rate of $1,500 per TEU. Bear $5.97, Base $25.11, Bull $67.24. Verdict hold at $31.27, do not add; maximum buy price $11.64 (range $11.64 to $19.10). The price implies about a 66% chance the takeover closes."
+}
