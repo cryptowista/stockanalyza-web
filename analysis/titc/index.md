@@ -6,26 +6,26 @@ TITC, Euronext Brussels. Published December 6, 2026. Price as of the December 4,
 
 ## Verdict: HOLD at €46.14, watchlist for new money
 
-My Base is €56.45 a share, 22.4% above the price: a good business priced as if this year's US slump were permanent. That is not cheap enough for a buy. The maximum buy price is €29.48, and even the most generous one, €43.76, is below Friday's close.
+My Base is €55.44 a share, 20.2% above the price: a good business priced as if this year's US slump were permanent. That is not cheap enough for a buy. The maximum buy price is €28.91, and even the most generous one, €43.04, is below Friday's close.
 
-- Bear value: €32.30
-- Base value: €56.45
-- Bull value: €70.24
-- Upside to base value: +22.4%
-- Maximum buy price: €29.48 (range €29.48 to €43.76)
+- Bear value: €31.38
+- Base value: €55.44
+- Bull value: €69.18
+- Upside to base value: +20.2%
+- Maximum buy price: €28.91 (range €28.91 to €43.04)
 - Required margin of safety: 42.5% (30% at grade B)
-- Titan America stake at market: €21.85 a share
+- Titan America stake at market: €21.77 a share
 - Net debt / EBITDA, September 30: 1.56 times
 - Dividend: €1.10, a 2.4% yield
 - Business quality: 75/100
 - Valuation score: 60/100
 - Confidence: 18.75/25, grade B (C branch binding)
 
-Titan owns 159.8 million shares of Titan America, its US business, which trades on the New York Stock Exchange. At Friday's close of $10.99 that stake is worth €1.62 billion, or €21.85 for every Titan share. Titan itself closed at €46.14. So the market values everything else, the cement plants in Greece, the Balkans, Egypt and Turkey, a joint venture in Brazil and the parent's debt, at about €24 a share. The question this analysis answers is whether that's a bargain or a fair price for a year that went wrong in Florida.
+Titan owns 159.8 million shares of Titan America, its US business, which trades on the New York Stock Exchange. At Friday's close of $10.99 that stake is worth €1.62 billion, or €21.77 for every Titan share (74.6 million shares outstanding). Titan itself closed at €46.14. So the market values everything else, the cement plants in Greece, the Balkans, Egypt and Turkey, a joint venture in Brazil and the parent's debt, at about €24 a share. The question this analysis answers is whether that's a bargain or a fair price for a year that went wrong in Florida.
 
-At €46.14 Titan is worth €3.43 billion on the market. My Base value is **€56.45** a share, 22.4% above the price; the Bear value is €32.30 and the Bull value €70.24. Confidence is grade B, but one component can fairly be read a notch lower, and the stricter grade C binds: the required margin of safety (MOS), the discount to fair value I need before buying, is 42.5%, which puts the lowest defensible buy price at **€29.48**.
+At €46.14 Titan is worth €3.44 billion on the market. My Base value is **€55.44** a share, 20.2% above the price; the Bear value is €31.38 and the Bull value €69.18. Confidence is grade B, but one component can fairly be read a notch lower, and the stricter grade C binds: the required margin of safety (MOS), the discount to fair value I need before buying, is 42.5%, which puts the lowest defensible buy price at **€28.91**.
 
-Valuation route: unlevered free cash flow after all capital spending, five explicit years (2027 to 2031) and 2.5% growth after that, discounted at an 8.9% cost of capital, minus net debt and the market value of the Titan America minority, plus joint ventures. Check: a sum of the parts with the US stake at its market price and the rest at a peer multiple. Values are present fair-value estimates, not 12-month price targets.
+Valuation route: unlevered free cash flow after all capital spending, five explicit years (2027 to 2031) and 2.5% growth after that, discounted at an 8.9% cost of capital, minus net debt and the market value of the Titan America minority, plus joint ventures at book value. Check: a sum of the parts with the US stake at its market price and the rest at a peer multiple. Values are present fair-value estimates, not 12-month price targets.
 
 ## What Titan is
 
@@ -53,7 +53,11 @@ Titan reports an "operating free cash flow" of €504 million for 2025 and €29
 
 ## Balance sheet, minorities and the US listing
 
-Net debt rose from €214 million at the end of 2025 to €958 million in September after the acquisitions and the dividend; that's still only 1.56 times EBITDA, and S&P moved the rating to investment grade. I expect about €850 million at year end, as the fourth quarter usually brings in cash. There are 74.32 million shares, a small buyback is running until March 2027, and nothing dilutive is outstanding. Outside shareholders own 13.3% of Titan America; at market that's about €250 million, which I deduct. Titan's half of the Brazilian joint venture and other associates add about €180 million on my estimate.
+Net debt rose from €214 million at the end of 2025 to €958 million in September after the acquisitions and the dividend; that's still only 1.56 times EBITDA, and S&P moved the rating to investment grade. I expect about €875 million at year end: in 2025 net debt fell by €88 million in the fourth quarter, and a small buyback is still running. Net debt includes lease liabilities.
+
+Titan has 78,325,475 shares in issue; after transferring own shares to executives in April 2026 it and a subsidiary held 3,499,210 of them, and it has bought back a few more since, which leaves about 74.6 million outstanding. Nothing dilutive is outstanding.
+
+Outside shareholders own 13.3% of Titan America; at market that's €250 million, and other minorities are tiny (about €8 million on the balance sheet), so I deduct €258 million. Titan's half of the Brazilian joint venture and other associates are carried at €143 million, which I add at book value; valued on their 2026 profit they could add about €0.56 a share more.
 
 ## Primary valuation: free cash flow
 
@@ -69,34 +73,34 @@ Net debt rose from €214 million at the end of 2025 to €958 million in Septem
 
 I start from about €2.94 billion of sales and €625 million of EBITDA in 2026, slightly below what the guidance implies. Sales then grow 4.5% in 2027, partly from a full year of the acquisitions, slowing to 3% by 2031. That's well below management's TITAN Forward 2029 plan of €4 billion of sales and €1 billion of EBITDA, because the plan includes more than €3 billion of investment, acquisitions among them, that I don't count until it's done. The margin recovers from 21.2% to 22.5%, about where it was in 2025, helped by price increases Titan America has announced for January 2027. Capital spending falls from 9.5% of sales to 7.5% as the expansion projects finish.
 
-The cost of capital is **8.9%**, the same as my reference rate: the German 10-year yield of about 3.30%, a building materials beta of 0.96 relevered to 1.10 for Titan's modest debt, a 4.23% equity risk premium, and 2.3 points of country risk weighted by where Titan earns its EBITDA, from 0.2 points in the US to 9.7 in Egypt, with debt at 4% before tax. The five explicit years are worth €1.18 billion and everything after 2031 €3.95 billion, 77% of the €5.13 billion enterprise value. After €850 million of net debt, €260 million for minorities and €180 million of joint ventures, the equity is worth €4.20 billion, or **€56.45** a share.
+The cost of capital is **8.9%**, the same as my reference rate: the German 10-year yield of about 3.30%, a building materials beta of 0.96 relevered to 1.10 for Titan's modest debt, a 4.23% equity risk premium, and 2.3 points of country risk weighted by where Titan earns its EBITDA, from 0.2 points in the US to 9.7 in Egypt, with debt at 4% before tax. The five explicit years are worth €1.18 billion and everything after 2031 €3.95 billion, 77% of the €5.13 billion enterprise value. After €875 million of net debt, €258 million for minorities and €143 million of joint ventures, the equity is worth €4.14 billion, or **€55.44** a share.
 
-With net debt this low, the free cash flow pays the dividend and still cuts debt quickly. In the Base, with the dividend rising 8% a year, net debt falls to about €740 million in 2027 and €410 million in 2029, which leaves room for the next acquisitions without new shares.
+With net debt this low, the free cash flow pays the dividend and still cuts debt quickly. In the Base, with the dividend rising 8% a year, net debt falls to about €765 million in 2027 and €435 million in 2029, which leaves room for the next acquisitions without new shares.
 
 ### Sensitivity: Base value per share
 
 | Cost of capital \ growth after 2031 | 2.0% | 2.5% | 3.0% |
 | --- | --- | --- | --- |
-| 8.4% | €57.88 | €62.52 | €68.02 |
-| 8.9% (used) | €52.57 | €56.45 | €60.99 |
-| 9.4% | €47.99 | €51.27 | €55.06 |
-| 10.0% | €43.24 | €45.96 | €49.07 |
+| 8.4% | €56.86 | €61.49 | €66.97 |
+| 8.9% (used) | €51.58 | €55.44 | €59.96 |
+| 9.4% | €47.01 | €50.28 | €54.06 |
+| 10.0% | €42.28 | €44.99 | €48.09 |
 
-Half a point of cost of capital moves the value by about €5 to 6 a share, one point of EBITDA margin by about €5, and one point of sales spent on capital every year by about €7. Capital spending is the quiet driver: if Titan keeps spending at today's pace without the growth to show for it, the value drops toward €50.
+Half a point of cost of capital moves the value by about €5 to 6 a share, one point of EBITDA margin by about €5, and one point of sales spent on capital every year by about €7. Capital spending is the quiet driver: if Titan keeps spending at today's pace without the growth to show for it, the value drops toward €49.
 
 ## Secondary valuation: the sum of the parts
 
-The US stake has a price every day, so it makes a natural check. At $10.99, Titan's 86.7% of Titan America is worth €1.62 billion. That price values Titan America at about 7 times its 2026 EBITDA on my estimate. For the rest of the group, about €325 million of 2026 EBITDA (my estimate from €254 million in nine months), I use the same 7 times: Heidelberg Materials trades at about 7.6 times trailing EBITDA, and Titan's non-US mix has higher-risk Egypt and Turkey but also very profitable Greece and the Balkans. That gives €2.28 billion, minus about €370 million of non-US net debt, plus €180 million of joint ventures. Together: €3.70 billion, or **€49.72** a share, 12% below the primary value. The two methods share only the 2026 EBITDA split and the balance sheet; the market price of Titan America is an independent input.
+The US stake has a price every day, so it makes a natural check. At $10.99, Titan's 86.7% of Titan America is worth €1.62 billion. That price values Titan America at about 7 times its 2026 EBITDA on my estimate. For the rest of the group, about €325 million of 2026 EBITDA (my estimate from €254 million in nine months), I use the same 7 times: Heidelberg Materials trades at about 7.6 times trailing EBITDA, and Titan's non-US mix has higher-risk Egypt and Turkey but also very profitable Greece and the Balkans. That gives €2.28 billion, minus about €400 million of non-US net debt, plus €143 million of joint ventures. Together: €3.63 billion, or **€48.71** a share, 12% below the primary value. The two methods share only the 2026 EBITDA split and the balance sheet; the market price of Titan America is an independent input.
 
 | Same basis | Primary | Secondary | Market |
 | --- | --- | --- | --- |
-| Equity value (€ million) | 4,196 | 3,695 | 3,429 |
-| Enterprise value (€ million) | 5,126 | 4,625 | 4,359 |
-| EV / 2026E EBITDA (€625 million) | 8.2x | 7.4x | 7.0x |
-| EV / 2027E EBITDA (€661 million) | 7.8x | 7.0x | 6.6x |
-| P/E on 2026E profit (about €320 million) | 13.1x | 11.5x | 10.7x |
+| Equity value (€ million) | 4,136 | 3,634 | 3,442 |
+| Enterprise value (€ million) | 5,126 | 4,623 | 4,432 |
+| EV / 2026E EBITDA (€625 million) | 8.2x | 7.4x | 7.1x |
+| EV / 2027E EBITDA (€661 million) | 7.8x | 7.0x | 6.7x |
+| P/E on 2026E profit (about €320 million) | 12.9x | 11.4x | 10.8x |
 
-The sum of the parts lands only 8% above the price. That's the honest weak point of this analysis: the extra 14% in my Base comes from my view that margins recover, not from anything the market can confirm today.
+The sum of the parts lands only 6% above the price. That's the honest weak point of this analysis: the extra 14% in my Base comes from my view that margins recover, not from anything the market can confirm today.
 
 ## History and growth diagnostics
 
@@ -110,16 +114,16 @@ The sum of the parts lands only 8% above the price. That's the honest weak point
 
 | Method | Value per share |
 | --- | --- |
-| Primary: free cash flow at 8.9% (central value) | €56.45 |
-| Secondary: sum of the parts | €49.72 |
-| Primary at 8.4% | €62.52 |
-| Primary at 9.4% | €51.27 |
+| Primary: free cash flow at 8.9% (central value) | €55.44 |
+| Secondary: sum of the parts | €48.71 |
+| Primary at 8.4% | €61.49 |
+| Primary at 9.4% | €50.28 |
 
-I don't average these. The primary model is the central estimate, and €51.27 to €62.52 is the range I consider defensible for it.
+I don't average these. The primary model is the central estimate, and €50.28 to €61.49 is the range I consider defensible for it.
 
 ## What is the market already pricing in?
 
-Holding my cash flows fixed, €46.14 implies a 10.0% cost of capital, a point above mine. Holding my 8.9%, it implies an EBITDA margin of 20.4% from 2027 onward, below 2025's 22.7% and the 22.0% of the first nine months of 2026. Or it implies growth of 1.0% a year forever. The market is pricing this year's US problems as the new normal. That might be too gloomy, but it isn't absurd: the US is now more than half the business.
+Holding my cash flows fixed, €46.14 implies a 9.9% cost of capital, a point above mine. Holding my 8.9%, it implies an EBITDA margin of 20.6% from 2027 onward, below 2025's 22.7% and the 22.0% of the first nine months of 2026. Or it implies growth of 1.2% a year forever. The market is pricing this year's US problems as the new normal. That might be too gloomy, but it isn't absurd: the US is now more than half the business.
 
 ## Bear, base and bull scenarios
 
@@ -130,28 +134,28 @@ Holding my cash flows fixed, €46.14 implies a 10.0% cost of capital, a point a
 | EBITDA 2027 and 2031 (€ million) | 565, 621 | 661, 798 | 687, 920 |
 | Free cash flow 2027 and 2031 (€ million) | 177, 257 | 233, 375 | 245, 453 |
 | Growth after 2031 | 2.0% | 2.5% | 2.5% |
-| Value per share | €32.30 | €56.45 | €70.24 |
-| Against €46.14 | -30.0% | +22.4% | +52.2% |
+| Value per share | €31.38 | €55.44 | €69.18 |
+| Against €46.14 | -32.0% | +20.2% | +49.9% |
 
 **Bear** is the US slump lasting: weak housing in Florida, cheap imports, high energy costs, plus currency stress in Egypt and Turkey, holding the margin at 19%. **Base** is the path above. **Bull** is the January 2027 price increases sticking and the acquisitions delivering the €60 million of synergies the company expects by 2029, taking the margin toward the 25% in management's plan. All three use 8.9%. I don't assign probabilities.
 
 ## How the buy price is set
 
-Confidence is B, 18.75 out of 25: the numbers are clean and there's a market price for the biggest part. One component, model construction, can fairly be read lower, because growth in this business comes partly from acquisitions that sit outside my model and two balance sheet items are my estimates. That reading gives grade C, and when the same evidence supports both, the stricter one binds.
+Confidence is B, 18.75 out of 25: the numbers are clean and there's a market price for the biggest part. One component, model construction, can fairly be read lower, because growth in this business comes partly from acquisitions that sit outside my model and the 2026 EBITDA and year-end net debt are my estimates. That reading gives grade C, and when the same evidence supports both, the stricter one binds.
 
 | Cost of capital | Value | Buy price at 30% (B) | Buy price at 42.5% (C) |
 | --- | --- | --- | --- |
-| 8.4% | €62.52 | €43.76 | €35.95 |
-| 8.9% (central) | €56.45 | €39.52 | €32.46 |
-| 9.4% (binding) | €51.27 | €35.89 | €29.48 |
+| 8.4% | €61.49 | €43.04 | €35.35 |
+| 8.9% (central) | €55.44 | €38.81 | €31.88 |
+| 9.4% (binding) | €50.28 | €35.19 | €28.91 |
 
-The maximum buy price is **€29.48**, and the most generous corner, €43.76, is 5% below Friday's close.
+The maximum buy price is **€28.91**, and the most generous corner, €43.04, is 7% below Friday's close.
 
-| Entry price | To Base €56.45 | To Bear €32.30 | To Bull €70.24 |
+| Entry price | To Base €55.44 | To Bear €31.38 | To Bull €69.18 |
 | --- | --- | --- | --- |
-| €29.48 (maximum buy price) | +91.5% | +9.6% | +138.3% |
-| €43.76 (top of buy range) | +29.0% | -26.2% | +60.5% |
-| €46.14 (today) | +22.4% | -30.0% | +52.2% |
+| €28.91 (maximum buy price) | +91.8% | +8.5% | +139.3% |
+| €43.04 (top of buy range) | +28.8% | -27.1% | +60.7% |
+| €46.14 (today) | +20.2% | -32.0% | +49.9% |
 
 ## Dividend
 
@@ -159,8 +163,8 @@ Titan paid €1.10 a share for 2025 in July 2026, 10% more than the year before,
 
 ## Reasons to own Titan
 
-- **The price assumes the slump lasts.** It implies a 20.4% margin forever, below both 2025 and the first nine months of 2026.
-- **A US stake with a daily price.** €21.85 a share at market, 47% of Titan's price.
+- **The price assumes the slump lasts.** It implies a 20.6% margin forever, below both 2025 and the first nine months of 2026.
+- **A US stake with a daily price.** €21.77 a share at market, 47% of Titan's price.
 - **Investment-grade balance sheet.** BBB- after about €700 million of acquisitions, at 1.56 times EBITDA.
 - **High returns.** A return on average capital employed of 18.2% in 2025, about double the cost of capital.
 - **A record of delivery.** The 2026 targets were met a year early, and everything outside the US grew strongly in 2026.
@@ -174,7 +178,7 @@ Titan paid €1.10 a share for 2025 in July 2026, 10% more than the year before,
 
 ## Management execution
 
-Titan met the targets of its "Building for Green Growth 2026" plan a year early, posted record EBITDA of €606 million in 2025, listed the US business, and moved to an investment-grade rating. Not every move worked: the sale of Adoçim in eastern Turkey brought a €51.9 million loss, and the prices paid for this year's acquisitions weren't disclosed separately. Management kept its 2026 guidance after a weak third quarter and was open about the causes. I didn't check insider trades for this analysis.
+Titan met the targets of its "Building for Green Growth 2026" plan a year early, posted record EBITDA of €606 million in 2025, listed the US business, and moved to an investment-grade rating. Not every move worked: the sale of Adoçim in eastern Turkey brought a €51.9 million loss, and the prices paid for this year's acquisitions weren't disclosed separately. Management kept its 2026 guidance after a weak third quarter and was open about the causes. The founding families control the company: a group of family members, trusts, the E.D.Y.V.E.M. holding and the Paul and Alexandra Canellopoulos Foundation, acting in concert, held 48.97% of the votes in April 2026. Insider trades in 2026 were small: executives received shares under the pay plan in April, one senior executive sold 3,234 shares at €52.75 in August, and the Canellopoulos Foundation, linked to director Alexandra Papalexopoulou, bought 1,025 shares at €46.04 in May and 5,500 shares at €52 to €53 in September. None of the notices I could read shows a large sale by the families.
 
 ## Stock Analyza scorecard
 
@@ -191,8 +195,8 @@ Titan met the targets of its "Building for Green Growth 2026" plan a year early,
 
 | Valuation score | Score |
 | --- | --- |
-| Discount to central value (18.3%) | 37.5/50 |
-| Price against Bear (-30.0%) | 7.5/30 |
+| Discount to central value (16.8%) | 37.5/50 |
+| Price against Bear (-32.0%) | 7.5/30 |
 | What the market prices in (between Bear and Base) | 15/20 |
 | Total | 60/100 |
 
@@ -228,34 +232,34 @@ Economic classification: 8 of 12 points, quality growth. High returns and a soli
 - Price €46.14, above every buy price
 - Titan America shares near their lows, at $10.99 against a $16 IPO price
 
-**What the next results must show.** The 2026 annual results, due around March 2027, should confirm mid single-digit EBITDA growth for the year, and the first quarter of 2027 should show the US price increases sticking. **What would move me up.** A US margin back above 23%, or a price at or below €43.76 with grade B confirmed.
+**What the next results must show.** The 2026 annual results, due around March 2027, should confirm mid single-digit EBITDA growth for the year, and the first quarter of 2027 should show the US price increases sticking. **What would move me up.** A US margin back above 23%, or a price at or below €43.04 with grade B confirmed.
 
 ## The three most important thesis breakers
 
-1. The US margin stays at the 2026 level: the market's 20% margin case becomes the right one.
+1. The US margin stays at the 2026 level: the market's 20.6% margin case becomes the right one.
 2. A large acquisition at a high price that doesn't earn its cost of capital.
 3. A currency shock in Egypt or Turkey that wipes out the Eastern Mediterranean's growth.
 
 ## Stress test and independent check
 
-I built the model from the nine-month 2026 and full-year 2025 releases, the Titan America filings and the 2029 plan, and recomputed every table by hand and by script. Estimated inputs: the 2026 EBITDA of €625 million, the year-end net debt of €850 million, the value of joint ventures (€180 million) and minorities (€260 million), and the split of EBITDA between the US and the rest. The price is the December 4 close of €46.14, the same in two sources and in the broker app. The weakest point is the margin recovery; the second is capital spending.
+I built the model from the nine-month 2026 and full-year 2025 releases, the Titan America filings and the 2029 plan, and recomputed every table by hand and by script. Estimated inputs: the 2026 EBITDA of €625 million, the year-end net debt of €875 million and the split of EBITDA between the US and the rest. The share count (from Titan's April 2026 voting rights notification, less later buybacks), the minority value (Titan America at market plus €8 million of other minorities) and the joint ventures (€143 million at book) are now taken from filings. The price is the December 4 close of €46.14, the same in two sources and in the broker app. The weakest point is the margin recovery; the second is capital spending.
 
 | What moves the Base | Base value |
 | --- | --- |
-| Base as published | €56.45 |
-| Margin one point higher every year | €61.63 |
-| Cost of capital 9.4% | €51.27 |
-| Capital spending one point of sales higher | €49.73 |
-| Sum of the parts at market multiples | €49.72 |
-| Cost of capital 10.0% (what the price implies) | €45.96 |
+| Base as published | €55.44 |
+| Margin one point higher every year | €60.60 |
+| Cost of capital 9.4% | €50.28 |
+| Capital spending one point of sales higher | €48.74 |
+| Sum of the parts at market multiples | €48.71 |
+| Cost of capital 10.0% (about what the price implies) | €44.99 |
 
 Most of the harsh rows still sit above today's price, and none of the generous ones reaches a buy. Titan's price is fair for a pessimist and cheap for an optimist; my job is to need neither.
 
 ## Final verdict: hold at €46.14, watchlist for new money
 
-Titan is a well-run, high-return cement group with an investment-grade balance sheet, and its price assumes this year's American troubles are permanent. My Base says they aren't and puts the value at €56.45. But the market's own check, the listed US stake plus peer multiples for the rest, lands at €49.72, only 8% above the price, so the case for more upside rests on my margin recovery. Titan America's share price will tell investors before Titan's results do: almost half of Titan's value trades in New York every day.
+Titan is a well-run, high-return cement group with an investment-grade balance sheet, and its price assumes this year's American troubles are permanent. My Base says they aren't and puts the value at €55.44. But the market's own check, the listed US stake plus peer multiples for the rest, lands at €48.71, only 6% above the price, so the case for more upside rests on my margin recovery. Titan America's share price will tell investors before Titan's results do: almost half of Titan's value trades in New York every day.
 
-**VERDICT: HOLD at €46.14, watchlist for new money; Base €56.45; upside to Base +22.4%; required MOS 42.5% (grade C branch binding); maximum buy price €29.48 (range €29.48 to €43.76).** The main thesis breaker is a US margin that stays at the 2026 level.
+**VERDICT: HOLD at €46.14, watchlist for new money; Base €55.44; upside to Base +20.2%; required MOS 42.5% (grade C branch binding); maximum buy price €28.91 (range €28.91 to €43.04).** The main thesis breaker is a US margin that stays at the 2026 level.
 
 ## More analyses on Patreon
 
@@ -263,10 +267,10 @@ This analysis is free. Premium members get every in-depth analysis, the full arc
 
 ## Sources
 
-Primary sources are Titan's nine-month 2026 results of November 5, 2026 ([regulatory release](https://www.cityam.com/titan-sa-nine-month-2026-results/)), the full-year 2025 results of March 19, 2026 ([Euronext](https://live.euronext.com/en/products/equities/company-news/2026-03-19-titan-group-full-year-results-2025)), the 2025 Integrated Annual Report announcement ([Business Wire](https://www.businesswire.com/news/home/20260327715163/en/)), the TITAN Forward 2029 Investor Day ([Business Wire](https://www.businesswire.com/news/home/20251111249342/en/)), Titan America's IPO closing release ([Business Wire](https://www.businesswire.com/news/home/20250210529391/en)), its 2024 annual report on Form 20-F ([SEC](https://www.sec.gov/Archives/edgar/data/2035304/000203530425000006/ttam-20241231.htm)) and its third quarter 2026 release ([SEC Form 6-K](https://www.sec.gov/Archives/edgar/data/0002035304/000203530426000125/q32026earningsrelease.htm)). Peer multiples: [multiples.vc](https://multiples.vc/public-comps/heidelberg-materials-valuation-multiples). The beta, equity risk premium and country risk premiums come from [Aswath Damodaran's data](https://pages.stern.nyu.edu/~adamodar/); the German 10-year yield from [Trading Economics](https://tradingeconomics.com/germany/government-bond-yield). Share prices and the euro to dollar rate for December 4, 2026 are from market data providers and the broker app.
+Primary sources are Titan's nine-month 2026 results of November 5, 2026 ([regulatory release](https://www.cityam.com/titan-sa-nine-month-2026-results/)), the full-year 2025 results of March 19, 2026 ([Euronext](https://live.euronext.com/en/products/equities/company-news/2026-03-19-titan-group-full-year-results-2025)), the 2025 Integrated Annual Report announcement ([Business Wire](https://www.businesswire.com/news/home/20260327715163/en/)), the TITAN Forward 2029 Investor Day ([Business Wire](https://www.businesswire.com/news/home/20251111249342/en/)), Titan America's IPO closing release ([Business Wire](https://www.businesswire.com/news/home/20250210529391/en)), its 2024 annual report on Form 20-F ([SEC](https://www.sec.gov/Archives/edgar/data/2035304/000203530425000006/ttam-20241231.htm)) and its third quarter 2026 release ([SEC Form 6-K](https://www.sec.gov/Archives/edgar/data/0002035304/000203530426000125/q32026earningsrelease.htm)). Insider trades come from the Belgian regulator's register of manager transactions ([FSMA](https://www.fsma.be/en/manager-transaction/titan-76), notices published in 2025 and 2026); the share count and the family concert group from Titan's April 2026 voting rights and transparency notifications; minorities and joint ventures from the half-year 2026 report. Peer multiples: [multiples.vc](https://multiples.vc/public-comps/heidelberg-materials-valuation-multiples). The beta, equity risk premium and country risk premiums come from [Aswath Damodaran's data](https://pages.stern.nyu.edu/~adamodar/); the German 10-year yield from [Trading Economics](https://tradingeconomics.com/germany/government-bond-yield). Share prices and the euro to dollar rate for December 4, 2026 are from market data providers and the broker app.
 
-The reference price is the December 4, 2026 close of €46.14. Debt figures are as of September 30, 2026. The 2026 EBITDA, year-end net debt, the margin path, joint venture and minority values and the cost of capital are analytical estimates, not company guidance.
+The reference price is the December 4, 2026 close of €46.14. Debt figures are as of September 30, 2026. The 2026 EBITDA, year-end net debt, the margin path and the cost of capital are analytical estimates, not company guidance. Joint ventures are taken at their June 30, 2026 book value.
 
 **Disclaimer.** This analysis is a structured fundamental research output, not personalized investment advice. It is provided solely for research and educational purposes and is not financial, legal or tax advice. Cement demand is cyclical, and part of the business is exposed to emerging-market currencies. Investors can lose part or all of their invested capital.
 
-Method: Master Investment Analysis Framework v4.5. Approach: Unlevered free cash flow after all capital spending, five explicit years and 2.5% growth after 2031 discounted at 8.9%, minus net debt and minorities, plus joint ventures, with a sum of the parts using the listed Titan America stake. Confidence: B/18.75 (C branch binding). Data checks: passed with warnings. Conditional research only. Open data gaps: a month-end valuation history, insider trades and the prices of the 2026 acquisitions.
+Method: Master Investment Analysis Framework v4.5. Approach: Unlevered free cash flow after all capital spending, five explicit years and 2.5% growth after 2031 discounted at 8.9%, minus net debt and minorities, plus joint ventures, with a sum of the parts using the listed Titan America stake. Confidence: B/18.75 (C branch binding). Data checks: passed with warnings. Conditional research only. Open data gaps: a month-end valuation history and the prices of the 2026 acquisitions.
