@@ -1,0 +1,20 @@
+{
+  "ticker": "XRN",
+  "slug": "xrn",
+  "name": "Chiron Real Estate (XRN)",
+  "company": "Chiron Real Estate Inc.",
+  "companyShort": "Chiron Real Estate",
+  "date": "2026-12-06",
+  "order": 286,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $32.41, watchlist for new money",
+  "price": "$32.41",
+  "base": "$30.72",
+  "upside": "-5.2",
+  "upsideText": "-5.2%",
+  "maxBuy": "$17.66",
+  "teaser": "Insiders bought 27 times in a year and sold nothing, while Chiron cut its dividend and agreed to sell its medical buildings for $1.2 billion. At $32.41 the price already counts that sale as done; my Base NAV is $30.72.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $16.57, base $30.72, bull $38.25, current price $32.41, buy zone at or below $17.66\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"16.57\" data-to=\"38.25\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"17.66\"></span>\n        <span class=\"ruler-tick\" data-value=\"16.57\"></span>\n        <span class=\"ruler-tick\" data-value=\"30.72\"></span>\n        <span class=\"ruler-tick\" data-value=\"38.25\"></span>\n        <span class=\"ruler-price\" data-value=\"32.41\"><span>Price $32.41</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"16.57\">Bear<b>$16.57</b></span>\n        <span data-value=\"30.72\">Base<b>$30.72</b></span>\n        <span data-value=\"38.25\">Bull<b>$38.25</b></span>\n      </div>\n      <figcaption>Net asset value per unit today. Hatched area: buy zone at or below $17.66.</figcaption>\n    </figure>",
+  "llms": "Chiron Real Estate, formerly Global Medical REIT, owns 181 outpatient medical properties it has agreed in principle to sell for about $1.2 billion (non-binding letter of intent, November 30, 2026) and is building a seniors housing operating portfolio (Potomac Yard, The Pinnacle, Harmony in Nashville). Valued on net asset value with the medical portfolio at the letter-of-intent price, seniors housing at cost with lease-up discounts, pro forma debt of $1.21 billion, $229 million of preferred stock and capitalized overhead. Insiders bought 27 times with no sales in 12 months. Bear $16.57, Base $30.72, Bull $38.25. Verdict hold at $32.41, watchlist for new money; maximum buy price $17.66."
+}
