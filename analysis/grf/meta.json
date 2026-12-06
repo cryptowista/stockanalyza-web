@@ -1,0 +1,20 @@
+{
+  "ticker": "GRF",
+  "slug": "grf",
+  "name": "Grifols (GRF)",
+  "company": "Grifols S.A.",
+  "companyShort": "Grifols",
+  "date": "2026-12-06",
+  "order": 283,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €9.594, watchlist for new money",
+  "price": "€9.594",
+  "base": "€13.69",
+  "upside": "42.6",
+  "upsideText": "+42.6%",
+  "maxBuy": "€5.16 (range €5.16 to €9.40)",
+  "teaser": "Grifols earned 28% more in the third quarter and cut leverage below 4 times, yet the shares fell 13% in a month as the CEO announced his exit. My Base is €13.69; the price implies a 9% cost of capital.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €6.28, base €13.69, bull €17.27, current price €9.594, buy zone at or below €5.16\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6.28\" data-to=\"17.27\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"5.16\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.28\"></span>\n        <span class=\"ruler-tick\" data-value=\"13.69\"></span>\n        <span class=\"ruler-tick\" data-value=\"17.27\"></span>\n        <span class=\"ruler-price\" data-value=\"9.594\"><span>Price €9.594</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6.28\">Bear<b>€6.28</b></span>\n        <span data-value=\"13.69\">Base<b>€13.69</b></span>\n        <span data-value=\"17.27\">Bull<b>€17.27</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below €5.16.</figcaption>\n    </figure>",
+  "llms": "Grifols is a Spanish maker of plasma-derived medicines (immunoglobulins about 54% of revenue), one of three vertically integrated plasma fractionators, with 3.98 times leverage after two years of deleveraging and minority partners in its US plasma network and Biotest. Valued on unlevered free cash flow at an 8.0% cost of capital (reference 7.44%), minus net debt and minority stakes; the price implies about 9%. Bear €6.28, Base €13.69, Bull €17.27. Verdict hold at €9.594 (Class A), watchlist for new money; maximum buy price €5.16 (range €5.16 to €9.40). CEO Nacho Abia leaves on March 31, 2027."
+}
