@@ -1,0 +1,20 @@
+{
+  "ticker": "JFN",
+  "slug": "jfn",
+  "name": "Jungfraubahn Holding (JFN)",
+  "company": "Jungfraubahn Holding AG",
+  "companyShort": "Jungfraubahn",
+  "date": "2026-12-06",
+  "order": 282,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at CHF 256.50, watchlist for new money",
+  "price": "CHF 256.50",
+  "base": "CHF 258.68",
+  "upside": "0.8",
+  "upsideText": "+0.8%",
+  "maxBuy": "CHF 133.92 (range CHF 133.92 to 203.63)",
+  "teaser": "The same million people went up to the Jungfraujoch in 2019 and 2025, yet revenue rose by CHF 82 million. At CHF 256.50 the stock sits almost exactly on my Base of CHF 258.68, and the answer depends on the discount rate.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear CHF 171, base CHF 259, bull CHF 336, current price CHF 256.50, buy zone at or below CHF 133.92\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"171\" data-to=\"336\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"133.92\"></span>\n        <span class=\"ruler-tick\" data-value=\"171\"></span>\n        <span class=\"ruler-tick\" data-value=\"259\"></span>\n        <span class=\"ruler-tick\" data-value=\"336\"></span>\n        <span class=\"ruler-price\" data-value=\"256.50\"><span>Price CHF 256.50</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"171\">Bear<b>CHF 171</b></span>\n        <span data-value=\"259\">Base<b>CHF 259</b></span>\n        <span data-value=\"336\">Bull<b>CHF 336</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below CHF 133.92.</figcaption>\n    </figure>",
+  "llms": "Jungfraubahn Holding runs the Jungfrau region's mountain railways and cable cars in Switzerland, including the only railway to the Jungfraujoch, with a 45% EBITDA margin and no interest-bearing debt. Valued on unlevered free cash flow after a capital spending step-up, discounted at 6.0% (reference rate 3.71%), plus excess financial assets minus interest-free public loans; the price implies a 6.04% rate. Bear CHF 170.94, Base CHF 258.68, Bull CHF 335.85. Verdict hold at CHF 256.50, watchlist for new money; maximum buy price CHF 133.92 (range CHF 133.92 to 203.63). Includes the CHF 1,800 per share Schilthornbahn takeover."
+}
