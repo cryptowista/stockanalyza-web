@@ -1,0 +1,20 @@
+{
+  "ticker": "CBK",
+  "slug": "cbk",
+  "name": "Commerzbank (CBK)",
+  "company": "Commerzbank AG",
+  "companyShort": "Commerzbank",
+  "date": "2026-12-06",
+  "order": 289,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €31.44, watchlist for new money",
+  "price": "€31.44",
+  "base": "€42.25",
+  "upside": "34.4",
+  "upsideText": "+34.4%",
+  "maxBuy": "€24.29",
+  "teaser": "UniCredit takes the board in February. Shareholders who swapped hold stock worth €37.74; the rest own a share at €31.44. My Base is €42.25, but the next owner decides the payout.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €27.67, base €42.25, bull €55.98, current price €31.44, buy zone at or below €24.29\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"27.67\" data-to=\"55.98\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"24.29\"></span>\n        <span class=\"ruler-tick\" data-value=\"27.67\"></span>\n        <span class=\"ruler-tick\" data-value=\"42.25\"></span>\n        <span class=\"ruler-tick\" data-value=\"55.98\"></span>\n        <span class=\"ruler-price\" data-value=\"31.44\"><span>Price €31.44</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"27.67\">Bear<b>€27.67</b></span>\n        <span data-value=\"42.25\">Base<b>€42.25</b></span>\n        <span data-value=\"55.98\">Bull<b>€55.98</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below €24.29.</figcaption>\n    </figure>",
+  "llms": "Commerzbank is Germany's second-largest listed bank, the main lender to the Mittelstand, with mBank in Poland. Nine-month 2026 net result EUR 2.67bn, net RoTE 12.4%, CET1 14.2%, 100% payout. UniCredit holds about 47.6% of the votes after its 0.485-share exchange offer and will replace the supervisory board on February 4, 2027; the price is 16.7% below the exchange value. Valued 60% on residual income on tangible equity at a 9.5% cost of equity and 40% on 8.2 times 2028 earnings. Bear EUR 27.67, Base EUR 42.25, Bull EUR 55.98. Verdict hold at EUR 31.44, watchlist for new money; maximum buy price EUR 24.29."
+}
