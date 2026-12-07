@@ -1,0 +1,20 @@
+{
+  "ticker": "BLBD",
+  "slug": "blbd",
+  "name": "Blue Bird (BLBD)",
+  "company": "Blue Bird Corporation",
+  "companyShort": "Blue Bird",
+  "date": "2026-12-07",
+  "order": 290,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $43.01, watchlist for new money",
+  "price": "$43.01",
+  "base": "$56.58",
+  "upside": "31.5",
+  "upsideText": "+31.5%",
+  "maxBuy": "$32.53 (range $32.53 to $39.61)",
+  "teaser": "Blue Bird's best year ever, then a forecast that halved its profit and a 26% fall in a day. The price now assumes a 10.4% margin for good; my Base is $56.58, but the buy range starts at $39.61.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $31.51, base $56.58, bull $66.89, current price $43.01, buy zone at or below $32.53\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"31.51\" data-to=\"66.89\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"32.53\"></span>\n        <span class=\"ruler-tick\" data-value=\"31.51\"></span>\n        <span class=\"ruler-tick\" data-value=\"56.58\"></span>\n        <span class=\"ruler-tick\" data-value=\"66.89\"></span>\n        <span class=\"ruler-price\" data-value=\"43.01\"><span>Price $43.01</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"31.51\">Bear<b>$31.51</b></span>\n        <span data-value=\"56.58\">Base<b>$56.58</b></span>\n        <span data-value=\"66.89\">Bull<b>$66.89</b></span>\n      </div>\n      <figcaption>Present fair values per share. Hatched area: buy zone at or below $32.53.</figcaption>\n    </figure>",
+  "llms": "Blue Bird builds Type C and Type D school buses in Georgia and, since April 2026, Type A buses through the fully owned Micro Bird; 35% order share in fiscal 2026. Fiscal 2026 sales $1.81 billion, adjusted EBITDA $252 million; fiscal 2027 guidance $120 to $140 million after $80 million of one-time investments (Ford stripped chassis, ERP, Type C refresh, EV powertrain). Net cash $51.6 million. Valued on free cash flow to the firm for fiscal 2027 to 2031 at 9.75%; the price implies an EBITDA margin near 10.4% for good. Bear $31.51, Base $56.58, Bull $66.89. Verdict hold at $43.01, watchlist for new money; maximum buy price $32.53 (range $32.53 to $39.61)."
+}
