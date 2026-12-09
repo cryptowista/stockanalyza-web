@@ -1,0 +1,20 @@
+{
+  "ticker": "IESC",
+  "slug": "iesc",
+  "name": "IES Holdings (IESC)",
+  "company": "IES Holdings, Inc.",
+  "companyShort": "IES Holdings",
+  "date": "2026-12-10",
+  "order": 297,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $188.18, watchlist for new money",
+  "price": "$188.18",
+  "base": "$162.69",
+  "upside": "-13.5",
+  "upsideText": "-13.5%",
+  "maxBuy": "$93.54",
+  "teaser": "A record year, a nearly debt-free balance sheet and a cheap-looking acquisition, but the price of $188.18 already assumes margins above the 13.5% record, and my Base value is $162.69.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $83.75, base $162.69, bull $234.44, current price $188.18, buy zone at or below $93.54\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"83.75\" data-to=\"234.44\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"93.54\"></span>\n        <span class=\"ruler-tick\" data-value=\"83.75\"></span>\n        <span class=\"ruler-tick\" data-value=\"162.69\"></span>\n        <span class=\"ruler-tick\" data-value=\"234.44\"></span>\n        <span class=\"ruler-price\" data-value=\"188.18\"><span>Price $188.18</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"83.75\">Bear<b>$83.75</b></span>\n        <span data-value=\"162.69\">Base<b>$162.69</b></span>\n        <span data-value=\"234.44\">Bull<b>$234.44</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $93.54.</figcaption>\n    </figure>",
+  "llms": "IES Holdings is an electrical and technology contractor serving data centers, commercial, industrial and residential customers, and in October 2026 it bought DBM Global, a structural steel fabricator, for about $691 million. Fiscal 2026 revenue was $4.48 billion with a 13.5% operating margin and the backlog is $4.96 billion plus $2.6 billion at DBM. At $188.18 it trades about 16% above my Base value, with net debt of about $188 million after the acquisition. Bear $83.75, Base $162.69, Bull $234.44. Verdict hold at $188.18, watchlist for new money, maximum buy price $93.54."
+}
