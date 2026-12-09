@@ -1,0 +1,20 @@
+{
+  "ticker": "O",
+  "slug": "o",
+  "name": "Realty Income (O)",
+  "company": "Realty Income Corporation",
+  "companyShort": "Realty Income",
+  "date": "2026-12-09",
+  "order": 296,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $59.26, watchlist for new money",
+  "price": "$59.26",
+  "base": "$56.39",
+  "upside": "-4.8",
+  "upsideText": "-4.8%",
+  "maxBuy": "$32.42",
+  "teaser": "A covered 5.6% monthly dividend and steady AFFO growth, but rents grow only 1.1% and the price is already above my Base value of $56.39.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $48.42, base $56.39, bull $63.67, current price $59.26, buy zone at or below $32.42\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"48.42\" data-to=\"63.67\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"32.42\"></span>\n        <span class=\"ruler-tick\" data-value=\"48.42\"></span>\n        <span class=\"ruler-tick\" data-value=\"56.39\"></span>\n        <span class=\"ruler-tick\" data-value=\"63.67\"></span>\n        <span class=\"ruler-price\" data-value=\"59.26\"><span>Price $59.26</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"48.42\">Bear<b>$48.42</b></span>\n        <span data-value=\"56.39\">Base<b>$56.39</b></span>\n        <span data-value=\"63.67\">Bull<b>$63.67</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $32.42.</figcaption>\n    </figure>",
+  "llms": "Realty Income is a net lease REIT that owns more than 15,500 mostly single tenant properties in the U.S., the U.K. and Europe and pays a monthly dividend. At $59.26 it trades about 5% above my Base value, with a 5.6% dividend covered about 1.35 times by AFFO, 5.4 times net debt to EBITDAre and $2.9 billion due in 2027. Bear $48.42, Base $56.39, Bull $63.67. Verdict hold at $59.26, watchlist for new money, maximum buy price $32.42."
+}
