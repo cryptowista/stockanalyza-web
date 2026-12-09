@@ -1,0 +1,20 @@
+{
+  "ticker": "INTR",
+  "slug": "intr",
+  "name": "Inter&Co (INTR)",
+  "company": "Inter&Co Inc.",
+  "companyShort": "Inter&Co",
+  "date": "2026-12-09",
+  "order": 291,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $4.10",
+  "price": "$4.10",
+  "base": "$4.47",
+  "upside": "9.0",
+  "upsideText": "+9.0%",
+  "maxBuy": "$2.01",
+  "teaser": "Watchlist for new money. The Base value of $4.47 is only 9% above the price, because Inter earns about what its equity costs, and a 55% margin of safety puts the buy zone at $2.01 or below.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $2.32, base $4.47, bull $6.83, current price $4.10, buy zone at or below $2.01\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"2.32\" data-to=\"6.83\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"2.01\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.32\"></span>\n        <span class=\"ruler-tick\" data-value=\"4.47\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.83\"></span>\n        <span class=\"ruler-price\" data-value=\"4.10\"><span>Price $4.10</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"2.32\">Bear<b>$2.32</b></span>\n        <span data-value=\"4.47\">Base<b>$4.47</b></span>\n        <span data-value=\"6.83\">Bull<b>$6.83</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $2.01.</figcaption>\n    </figure>",
+  "llms": "Brazilian digital bank (46.8 million clients, R$58.1 billion credit book, R$81 billion funding, 15.8% return on equity in Q3 2026). Trades at 0.93x book value. Bear $2.32, Base $4.47, Bull $6.83. Verdict Hold at $4.10, maximum buy price $2.01."
+}
