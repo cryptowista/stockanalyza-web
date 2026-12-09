@@ -1,0 +1,20 @@
+{
+  "ticker": "PEP",
+  "slug": "pep",
+  "name": "PepsiCo (PEP)",
+  "company": "PepsiCo, Inc.",
+  "companyShort": "PepsiCo",
+  "date": "2026-12-09",
+  "order": 294,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $137.10, do not add",
+  "price": "$137.10",
+  "base": "$130.09",
+  "upside": "-5.1",
+  "upsideText": "-5.1%",
+  "maxBuy": "$74.80",
+  "teaser": "A reliable 4.3% dividend and a strong brand portfolio, but the price is 5% above my Base value of $130.09 and the North America margin plan is unproven.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $106.65, base $130.09, bull $153.99, current price $137.10, buy zone at or below $74.80\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"106.65\" data-to=\"153.99\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"74.80\"></span>\n        <span class=\"ruler-tick\" data-value=\"106.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"130.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"153.99\"></span>\n        <span class=\"ruler-price\" data-value=\"137.10\"><span>Price $137.10</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"106.65\">Bear<b>$106.65</b></span>\n        <span data-value=\"130.09\">Base<b>$130.09</b></span>\n        <span data-value=\"153.99\">Bull<b>$153.99</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $74.80.</figcaption>\n    </figure>",
+  "llms": "PepsiCo is a global snacks and beverages company. At $137.10 it trades above my Base value, with a 4.3% dividend yield covered about 1.2 times by normalized free cash flow, while North America margins stay under pressure. Bear $106.65, Base $130.09, Bull $153.99. Verdict hold at $137.10, do not add, maximum buy price $74.80."
+}
