@@ -1,0 +1,20 @@
+{
+  "ticker": "DOC",
+  "slug": "doc",
+  "name": "Healthpeak Properties (DOC)",
+  "company": "Healthpeak Properties, Inc.",
+  "companyShort": "Healthpeak",
+  "date": "2026-12-09",
+  "order": 295,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $20.13, watchlist for new money",
+  "price": "$20.13",
+  "base": "$20.25",
+  "upside": "0.6",
+  "upsideText": "+0.6%",
+  "maxBuy": "$11.65",
+  "teaser": "A covered 6.1% dividend and improving lab leasing, but the shares already trade at my Base value of $20.25 and cash flow per share is still falling.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $16.78, base $20.25, bull $22.80, current price $20.13, buy zone at or below $11.65\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"16.78\" data-to=\"22.80\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"11.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"16.78\"></span>\n        <span class=\"ruler-tick\" data-value=\"20.25\"></span>\n        <span class=\"ruler-tick\" data-value=\"22.80\"></span>\n        <span class=\"ruler-price\" data-value=\"20.13\"><span>Price $20.13</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"16.78\">Bear<b>$16.78</b></span>\n        <span data-value=\"20.25\">Base<b>$20.25</b></span>\n        <span data-value=\"22.80\">Bull<b>$22.80</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $11.65.</figcaption>\n    </figure>",
+  "llms": "Healthpeak Properties is a healthcare REIT with outpatient medical, life science lab and senior housing assets. At $20.13 it trades about at my Base value, with a 6.1% dividend covered about 1.25 times by estimated AFFO, while lab income is falling and 2027 refinancing is ahead. Bear $16.78, Base $20.25, Bull $22.80. Verdict hold at $20.13, watchlist for new money, maximum buy price $11.65."
+}
