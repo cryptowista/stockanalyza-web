@@ -1,0 +1,20 @@
+{
+  "ticker": "H4W",
+  "slug": "h4w",
+  "name": "Jardine Matheson (H4W)",
+  "company": "Jardine Matheson Holdings Limited",
+  "companyShort": "Jardine Matheson",
+  "date": "2026-12-09",
+  "order": 293,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $61.20, do not add",
+  "price": "$61.20",
+  "base": "$54.29",
+  "upside": "-11.3",
+  "upsideText": "-11.3%",
+  "maxBuy": "$31.22",
+  "teaser": "A rising dividend stream and a promised $2.45 payout, but at $61.20 the price already sits above my central value of $54.29 and close to the Bull case.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $36.46, base $54.29, bull $64.19, current price $61.20, buy zone at or below $31.22\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"36.46\" data-to=\"64.19\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"31.22\"></span>\n        <span class=\"ruler-tick\" data-value=\"36.46\"></span>\n        <span class=\"ruler-tick\" data-value=\"54.29\"></span>\n        <span class=\"ruler-tick\" data-value=\"64.19\"></span>\n        <span class=\"ruler-price\" data-value=\"61.20\"><span>Price $61.20</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"36.46\">Bear<b>$36.46</b></span>\n        <span data-value=\"54.29\">Base<b>$54.29</b></span>\n        <span data-value=\"64.19\">Bull<b>$64.19</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $31.22.</figcaption>\n    </figure>",
+  "llms": "Jardine Matheson is a Bermuda-listed Asian holding company (Hongkong Land, DFI Retail, Astra via Jardine Matheson Southeast Asia, I-MED) valued on the recurring dividends its parent receives, with recurring parent free cash flow of $933 million in 2025 and a 4.0% dividend yield. At $61.20 the shares trade 12.7% above my Base value. Bear $36.46, Base $54.29, Bull $64.19. Verdict Hold at $61.20, do not add, maximum buy price $31.22."
+}
