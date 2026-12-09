@@ -1,0 +1,20 @@
+{
+  "ticker": "WKL",
+  "slug": "wkl",
+  "name": "Wolters Kluwer (WKL)",
+  "company": "Wolters Kluwer N.V.",
+  "companyShort": "Wolters Kluwer",
+  "date": "2026-12-09",
+  "order": 292,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €93.30",
+  "price": "€93.30",
+  "base": "€102.03",
+  "upside": "9.4",
+  "upsideText": "+9.4%",
+  "maxBuy": "€58.67",
+  "teaser": "A steady 6% organic grower with 85% recurring revenue, priced about 9% below my central value while the AI debate stays unresolved.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €55.65, base €102.03, bull €135.17, current price €93.30, buy zone at or below €58.67\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"55.65\" data-to=\"135.17\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"58.67\"></span>\n        <span class=\"ruler-tick\" data-value=\"55.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"102.03\"></span>\n        <span class=\"ruler-tick\" data-value=\"135.17\"></span>\n        <span class=\"ruler-price\" data-value=\"93.30\"><span>Price €93.30</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"55.65\">Bear<b>€55.65</b></span>\n        <span data-value=\"102.03\">Base<b>€102.03</b></span>\n        <span data-value=\"135.17\">Bull<b>€135.17</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €58.67.</figcaption>\n    </figure>",
+  "llms": "Wolters Kluwer is a Dutch provider of professional information, software and services in health, tax and accounting, compliance and legal markets, with 85% recurring revenue, about 6% organic growth and an 18% return on invested capital. At €93.30 the shares trade 8.6% below my Base value. Bear €55.65, Base €102.03, Bull €135.17. Verdict Hold at €93.30, maximum buy price €58.67."
+}
