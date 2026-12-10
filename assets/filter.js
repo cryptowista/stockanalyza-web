@@ -11,6 +11,9 @@
   var chips = Array.prototype.slice.call(bar.querySelectorAll("[data-v]"));
   var status = bar.querySelector(".filter-status");
   var verdict = "all";
+  var radios = Array.prototype.slice.call(bar.querySelectorAll('input[name="vs-base"]'));
+  var baseMode = "all";
+  var belowBase = function (r) { return parseFloat(r.dataset.upside) > 0; };
 
   var fold = function (s) {
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -27,6 +30,10 @@
     if (n === 0 && v !== "all") c.disabled = true;
   });
 
+  // Count of analyses priced below their Base value (positive upside)
+  var belowCount = bar.querySelector('.filter-base .count');
+  if (belowCount) belowCount.textContent = rows.filter(belowBase).length;
+
   var empty = document.createElement("tr");
   empty.className = "filter-empty";
   empty.innerHTML = '<td colspan="' + table.tHead.rows[0].cells.length + '">No analysis matches. Try a ticker such as AMD, or clear the filter.</td>';
@@ -35,12 +42,14 @@
     var q = fold(input.value.trim());
     var shown = 0;
     rows.forEach(function (r) {
-      var ok = (verdict === "all" || r.dataset.verdict === verdict) && (!q || r._text.indexOf(q) !== -1);
+      var ok = (verdict === "all" || r.dataset.verdict === verdict) &&
+        (baseMode === "all" || belowBase(r)) &&
+        (!q || r._text.indexOf(q) !== -1);
       r.hidden = !ok;
       if (ok) shown++;
     });
     if (shown === 0) tbody.appendChild(empty); else if (empty.parentNode) empty.remove();
-    var filtered = q || verdict !== "all";
+    var filtered = q || verdict !== "all" || baseMode !== "all";
     status.textContent = filtered ? shown + " of " + rows.length + " analyses" : "";
   }
 
@@ -54,6 +63,12 @@
       verdict = c.dataset.v;
       chips.forEach(function (x) { x.setAttribute("aria-pressed", String(x === c)); });
       apply();
+    });
+  });
+
+  radios.forEach(function (rb) {
+    rb.addEventListener("change", function () {
+      if (rb.checked) { baseMode = rb.value; apply(); }
     });
   });
 
@@ -97,11 +112,15 @@
     });
   });
 
-  // Optional deep link: /?q=amd or /?v=buy
+  // Optional deep link: /?q=amd, /?v=buy or /?base=below
   var params = new URLSearchParams(location.search);
   if (params.get("q")) input.value = params.get("q");
   var pv = params.get("v");
   chips.forEach(function (c) { if (c.dataset.v === pv && !c.disabled) c.click(); });
+  if (params.get("base") === "below") {
+    radios.forEach(function (rb) { rb.checked = rb.value === "below"; });
+    baseMode = "below";
+  }
 
   bar.hidden = false;
   apply();

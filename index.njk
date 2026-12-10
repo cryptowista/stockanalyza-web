@@ -27,7 +27,7 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Montserrat:wght@700;800&family=Public+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="/assets/styles.css?v=5">
+<link rel="stylesheet" href="/assets/styles.css?v=6">
 
 <script type="application/ld+json">
 {
@@ -106,6 +106,11 @@ permalink: /index.html
       <button type="button" data-v="hold" aria-pressed="false">Hold <span class="count"></span></button>
       <button type="button" data-v="sell" aria-pressed="false">Sell <span class="count"></span></button>
     </div>
+    <fieldset class="filter-base">
+      <legend class="sr-only">Filter by price versus Base value</legend>
+      <label><input type="radio" name="vs-base" value="all" checked> Any price</label>
+      <label><input type="radio" name="vs-base" value="below"> Price below Base <span class="count"></span></label>
+    </fieldset>
     <p class="filter-status small" aria-live="polite"></p>
   </div>
   <p class="small">Can't find your ticker? <a href="https://www.patreon.com/posts/168921865">Run your own analysis</a> at home with AI. Educational use only, not investment advice.</p>
@@ -152,6 +157,6 @@ permalink: /index.html
 </footer>
 
 <script src="/assets/ruler.js?v=2" defer></script>
-<script src="/assets/filter.js?v=2" defer></script>
+<script src="/assets/filter.js?v=3" defer></script>
 </body>
 </html>
