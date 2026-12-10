@@ -20,7 +20,7 @@ The Base value of $20.25 is almost exactly the price, so the shares are fairly v
 - Net debt: $8.9 billion at September 30, 2026, 4.7 times adjusted EBITDAre (company figure)
 - Minority interests: $2.9 billion book value, mostly Janus Living and joint venture partners
 - Business quality: 49/100
-- Valuation score: 16/100
+- Valuation score: 50/100
 - Confidence: 16/25, grade C
 
 Healthpeak is a real estate investment trust that owns outpatient medical buildings, life science labs and a fast-growing senior housing business. The case for owning it is simple: a 6.1% dividend that is covered by cash flow, a company that has raised its profit outlook three times this year, and a lab business that finally shows signs of recovery. The case against is just as simple. Cash flow per share is still falling, the company has to refinance debt in 2027 at higher rates, and the share price has already climbed about 20% in a year. My central value of $20.25 is almost exactly where the shares trade. That makes this a hold, and not a purchase.
@@ -189,10 +189,10 @@ A REIT earns returns close to its cost of capital, which keeps the return score 
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, +0.6% (out of 50) | 1 |
-| Price versus the Bear value, -16.6% (out of 30) | 7 |
-| Expectations built into the price (out of 20) | 8 |
-| Total | 16/100 |
+| Discount to central value, +0.6% (out of 50) | 25 |
+| Price versus the Bear value, -16.6% (out of 30) | 15 |
+| Expectations built into the price (out of 20) | 10 |
+| Total | 50/100 |
 
 ## Confidence score
 

@@ -20,7 +20,7 @@ My Base value of $56.39 is 5% below the price, so a new buyer pays a little more
 - Net debt: $31.4 billion at September 30, 2026, 5.4 times adjusted EBITDAre (company figure)
 - Minority interests: $3.2 billion book value in funds and joint ventures
 - Business quality: 64/100
-- Valuation score: 10/100
+- Valuation score: 32.5 to 37.5 out of 100
 - Confidence: 17.5/25, grade C
 
 Realty Income raised its 2026 AFFO guidance for the third time on November 2 and cut its net income guidance in the same release. Both are true. AFFO (adjusted funds from operations, the cash flow measure real estate investment trusts report) ignores property impairments, and the quarter had $111.6 million of them. The business behind the numbers is simple: more than 15,500 properties, mostly net leased, 98.8% occupied, with a dividend paid every month. The question is what you pay for that, and at $59.26 the answer is slightly more than I think it is worth.
@@ -202,10 +202,10 @@ The cash flow and the moat score well: long leases, 98.8% occupancy, almost no m
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, -4.8% (out of 50) | 0 |
-| Price versus the Bear value, -18.3% (out of 30) | 6 |
-| Expectations built into the price (out of 20) | 4 |
-| Total | 10/100 |
+| Discount to central value, -5.1% (out of 50) | 12.5 |
+| Price versus the Bear value, -18.3% (out of 30) | 15 |
+| Expectations built into the price (out of 20) | 5 to 10 |
+| Total | 32.5 to 37.5/100 |
 
 ## Confidence score
 

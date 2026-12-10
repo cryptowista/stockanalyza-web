@@ -20,7 +20,7 @@ The Base value of $130.09 is 5% below the price, and the evidence supports a 42.
 - Net debt: $40.7 billion at September 5, 2026, about 2.2 times estimated EBITDA
 - Dividend: $5.92 per share a year, 4.3% yield, 54th straight annual increase
 - Business quality: 63/100
-- Valuation score: 12/100
+- Valuation score: 30/100
 - Confidence: 17/25, grade C
 
 PepsiCo is a very good business going through a bad year in its home market. Snacks and drinks sold around the world still earn about 18% on the capital invested, and the dividend has been raised 54 years in a row. What has changed is that North America, close to 60% of sales, keeps losing volume and margin, the company cut its profit outlook in October, and an activist investor is pushing for a rebuild. The shares have fallen from about $171 to $137, and the dividend yield is now 4.3%. That sounds like a bargain, but my central value is $130.09, a little below the price, and the cash the company produces only just covers what it pays out.
@@ -190,10 +190,10 @@ The return and moat scores are high because the brands earn well above the cost 
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, -5.4% (out of 50) | 0 |
-| Price versus the Bear value, -22.2% (out of 30) | 6 |
-| Expectations built into the price (out of 20) | 6 |
-| Total | 12/100 |
+| Discount to central value, -5.4% (out of 50) | 12.5 |
+| Price versus the Bear value, -22.2% (out of 30) | 7.5 |
+| Expectations built into the price (out of 20) | 10 |
+| Total | 30/100 |
 
 ## Confidence score
 

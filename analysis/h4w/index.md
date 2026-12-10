@@ -21,7 +21,7 @@ The Base value of $54.29 is 11% below the price, and the evidence supports a 42.
 - Parent company debt: About $2.0 billion net debt after the I-MED purchase (my estimate; net cash of $379 million in June 2026)
 - Dividend: $2.35 per share for 2025, at least $2.45 promised for 2026 (4.0% yield)
 - Business quality: 43.75/100
-- Valuation score: 0 to 5 out of 100
+- Valuation score: 12.5 to 17.5 out of 100
 - Confidence: 14.5/25, grade C
 
 Jardine Matheson is an Asian holding company: it owns Hongkong Land, DFI Retail, a controlling stake in the group that owns Astra in Indonesia, and a string of smaller businesses. What reaches the shareholders is the cash its subsidiaries pay up to the parent, and that stream has grown every year since 2021. I like that. What I do not like is the price. Even after falling from about $75 in February, the shares trade at $61.20, above my central value of $54.29 and only a few dollars below my Bull case. A cheap-looking 0.63 times book value is not a bargain when most of that book value sits in businesses that earn less than the cost of equity.
@@ -184,10 +184,10 @@ The moat score reflects a few strong franchises (Hongkong Land's Landmark portfo
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, -12.7% (out of 50) | 0 |
+| Discount to central value, -12.7% (out of 50) | 12.5 |
 | Price versus the Bear value, -40.4% (out of 30) | 0 |
 | Expectations built into the price (out of 20) | 0 to 5 |
-| Total | 0 to 5/100 |
+| Total | 12.5 to 17.5/100 |
 
 ## Confidence score
 
