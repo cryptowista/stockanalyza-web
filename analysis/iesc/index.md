@@ -20,7 +20,7 @@ My Base value of $162.69 is 13.5% below the price, and the price sits between Ba
 - Backlog: $4.96 billion at September 30, plus $2.6 billion at DBM Global
 - Controlling holder: Tontine, about 52% of the shares
 - Business quality: 62/100
-- Valuation score: 4/100
+- Valuation score: 17.5/100
 - Confidence: 14.5/25, grade C
 
 In fiscal 2026 IES Holdings turned $4.48 billion of revenue into $606 million of operating profit, and on October 5 it borrowed $525 million to buy a structural steel fabricator. The company wires data centers, factories, offices and homes, and the data center boom made last year its best. The shares have still fallen from a high of $408 to $188, because the market is asking how long margins this high can last.
@@ -200,10 +200,10 @@ The returns and the balance sheet score well. The cash flow score is held down b
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, -15.7% (out of 50) | 0 |
+| Discount to central value, -15.7% (out of 50) | 12.5 |
 | Price versus the Bear value, 2.25 times it (out of 30) | 0 |
-| Expectations built into the price (out of 20) | 4 |
-| Total | 4/100 |
+| Expectations built into the price (out of 20) | 5 |
+| Total | 17.5/100 |
 
 ## Confidence score
 

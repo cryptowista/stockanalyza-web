@@ -18,7 +18,7 @@ My Base value of $15.74 is 6.0% below the price, and the two methods behind it d
 - Adjusted EBITDA margin: 52.5% in the third quarter, 50.9% in the first nine months
 - Net debt: $1,831.9 million, 2.9 times adjusted EBITDA (company figure, includes finance leases)
 - Business quality: 66/100
-- Valuation score: 4/100
+- Valuation score: 17.5/100
 - Confidence: 14.5/25, grade C
 
 In the first nine months of 2026 Sotera Health turned $926.3 million of revenue into $471.1 million of adjusted EBITDA, and then spent $145.5 million of its $228.5 million operating cash flow on plants and equipment. The company sterilizes medical devices with gas and radiation, and almost every surgical kit passes through its kind of facility. The margin is among the best in healthcare services, but the free cash flow left for shareholders is a small part of it, and a pile of lawsuits over ethylene oxide emissions has no stated price tag.
@@ -201,10 +201,10 @@ The moat and the growth record score well. The cash flow score is held down beca
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, -6.4% (out of 50) | 0 |
+| Discount to central value, -6.4% (out of 50) | 12.5 |
 | Price versus the Bear value, 2.4 times it (out of 30) | 0 |
-| Expectations built into the price (out of 20) | 4 |
-| Total | 4/100 |
+| Expectations built into the price (out of 20) | 5 |
+| Total | 17.5/100 |
 
 ## Confidence score
 
