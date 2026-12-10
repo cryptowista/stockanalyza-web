@@ -1,0 +1,20 @@
+{
+  "ticker": "SNEX",
+  "slug": "snex",
+  "name": "StoneX Group (SNEX)",
+  "company": "StoneX Group Inc.",
+  "companyShort": "StoneX",
+  "date": "2026-12-10",
+  "order": 300,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $37.40, do not add",
+  "price": "$37.40",
+  "base": "$30.12",
+  "upside": "-19.5",
+  "upsideText": "-19.5%",
+  "maxBuy": "$13.55",
+  "teaser": "A record $525 million year, then a quarter that earns at a $337 million pace. The shares have fallen 60% but still price a 15% return on equity.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $18.85, base $30.12, bull $43.08, current price $37.40, buy zone at or below $13.55\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"18.85\" data-to=\"43.08\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"13.55\"></span>\n        <span class=\"ruler-tick\" data-value=\"18.85\"></span>\n        <span class=\"ruler-tick\" data-value=\"30.12\"></span>\n        <span class=\"ruler-tick\" data-value=\"43.08\"></span>\n        <span class=\"ruler-price\" data-value=\"37.40\"><span>Price $37.40</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"18.85\">Bear<b>$18.85</b></span>\n        <span data-value=\"30.12\">Base<b>$30.12</b></span>\n        <span data-value=\"43.08\">Bull<b>$43.08</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $13.55.</figcaption>\n    </figure>",
+  "llms": "StoneX is a financial services and clearing group: futures clearing, market-making, physical commodities, payments and retail currency trading. Fiscal 2026 net income was a record $525.4 million, but the fourth quarter earned at a $337 million annual pace. Bear $18.85, Base $30.12, Bull $43.08. Verdict hold at $37.40, do not add, maximum buy price $13.55."
+}
