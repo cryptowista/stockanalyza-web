@@ -1,0 +1,20 @@
+{
+  "ticker": "BMY",
+  "slug": "bmy",
+  "name": "Bristol Myers Squibb (BMY)",
+  "company": "Bristol-Myers Squibb Company",
+  "companyShort": "Bristol Myers Squibb",
+  "date": "2026-12-10",
+  "order": 304,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $61.00, do not add",
+  "price": "$61.00",
+  "base": "$50.96",
+  "upside": "-16.5",
+  "upsideText": "-16.5%",
+  "maxBuy": "$29.30",
+  "teaser": "A half-cent dividend raise, Eliquis generics in Europe and milvexian results due within weeks. At $61.00 the price already assumes a better pipeline than my risk-adjusted estimate. Hold, do not add.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $20.91, base $50.96, bull $87.87, current price $61.00, buy zone at or below $29.30\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"20.91\" data-to=\"87.87\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"29.30\"></span>\n        <span class=\"ruler-tick\" data-value=\"20.91\"></span>\n        <span class=\"ruler-tick\" data-value=\"50.96\"></span>\n        <span class=\"ruler-tick\" data-value=\"87.87\"></span>\n        <span class=\"ruler-price\" data-value=\"61.00\"><span>Price $61.00</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"20.91\">Bear<b>$20.91</b></span>\n        <span data-value=\"50.96\">Base<b>$50.96</b></span>\n        <span data-value=\"87.87\">Bull<b>$87.87</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $29.30.</figcaption>\n    </figure>",
+  "llms": "Bristol-Myers Squibb (BMY), the US drug maker behind Eliquis and Opdivo, valued with a product-by-product free cash flow model through the 2027 to 2029 patent expiries, a risk-adjusted pipeline including milvexian and Cobenfy, and a yearly deal budget, cross-checked with a patent-cliff cash flow multiple. Revenue falls from about USD 50 billion in 2026 to USD 37.6 billion in 2029 in the Base case; the dividend stays covered. The price implies pipeline revenue 1.27 times my risk-adjusted estimate. Bear $20.91, Base $50.96, Bull $87.87. Verdict hold at $61.00, do not add, maximum buy price $29.30."
+}
