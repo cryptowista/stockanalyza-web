@@ -1,0 +1,20 @@
+{
+  "ticker": "SIF",
+  "slug": "sif",
+  "name": "SIFCO Industries (SIF)",
+  "company": "SIFCO Industries, Inc.",
+  "companyShort": "SIFCO Industries",
+  "date": "2026-12-10",
+  "order": 302,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $20.55, do not add",
+  "price": "$20.55",
+  "base": "$17.33",
+  "upside": "-15.7",
+  "upsideText": "-15.7%",
+  "maxBuy": "$9.96",
+  "teaser": "My Base value is $17.33, which puts the price 18.6% above it. The shares have tripled in a year on a real turnaround, but the price already assumes an EBITDA margin near 14% against the 11.5% to 12.5% I model, and the company has a $20 million credit facility that expires in October 2027. A buy would need a price of $9.96 or lower.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $7.55, base $17.33, bull $26.06, current price $20.55, buy zone at or below $9.96\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"7.55\" data-to=\"26.06\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"9.96\"></span>\n        <span class=\"ruler-tick\" data-value=\"7.55\"></span>\n        <span class=\"ruler-tick\" data-value=\"17.33\"></span>\n        <span class=\"ruler-tick\" data-value=\"26.06\"></span>\n        <span class=\"ruler-price\" data-value=\"20.55\"><span>Price $20.55</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"7.55\">Bear<b>$7.55</b></span>\n        <span data-value=\"17.33\">Base<b>$17.33</b></span>\n        <span data-value=\"26.06\">Bull<b>$26.06</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $9.96.</figcaption>\n    </figure>",
+  "llms": "SIFCO Industries (SIF) forges and machines aerospace and defense components in Cleveland. Fiscal 2026 net income of $13.3 million included an $8.1 million tax allowance release while operating cash flow was -$0.2 million, and the revolver matures October 17, 2027. Bear $7.55, Base $17.33, Bull $26.06. Verdict hold at $20.55, do not add, maximum buy price $9.96."
+}
