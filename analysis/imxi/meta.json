@@ -1,0 +1,20 @@
+{
+  "ticker": "IMXI",
+  "slug": "imxi",
+  "name": "International Money Express (IMXI)",
+  "company": "International Money Express, Inc.",
+  "companyShort": "Intermex",
+  "date": "2026-12-10",
+  "order": 299,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $5.29, watchlist for new money",
+  "price": "$5.29",
+  "base": "$8.93",
+  "upside": "68.9",
+  "upsideText": "+68.9%",
+  "maxBuy": "$4.02",
+  "teaser": "The shares trade at a third of a $16 takeover price that is now in court. On its own the business is worth more than the price, but volume is falling 14%.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $2.64, base $8.93, bull $16.58, current price $5.29, buy zone at or below $4.02\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"2.64\" data-to=\"16.58\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4.02\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.64\"></span>\n        <span class=\"ruler-tick\" data-value=\"8.93\"></span>\n        <span class=\"ruler-tick\" data-value=\"16.58\"></span>\n        <span class=\"ruler-price\" data-value=\"5.29\"><span>Price $5.29</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"2.64\">Bear<b>$2.64</b></span>\n        <span data-value=\"8.93\">Base<b>$8.93</b></span>\n        <span data-value=\"16.58\">Bull<b>$16.58</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $4.02.</figcaption>\n    </figure>",
+  "llms": "Intermex sends money from the United States to Latin America and the Caribbean. Western Union agreed to buy it for $16.00 a share, terminated on November 10, 2026, and Intermex is suing in Delaware. Standalone Bear $2.64, Base $8.93, Bull $16.58. Verdict hold at $5.29, maximum buy price $4.02."
+}
