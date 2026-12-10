@@ -1,0 +1,20 @@
+{
+  "ticker": "SHC",
+  "slug": "shc",
+  "name": "Sotera Health (SHC)",
+  "company": "Sotera Health Company",
+  "companyShort": "Sotera Health",
+  "date": "2026-12-10",
+  "order": 298,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $16.74, watchlist for new money",
+  "price": "$16.74",
+  "base": "$15.74",
+  "upside": "-6.0",
+  "upsideText": "-6.0%",
+  "maxBuy": "$9.05",
+  "teaser": "Margins above 50%, but capital spending and open lawsuits leave little free cash flow. The two valuation methods disagree by 34%.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $7.00, base $15.74, bull $21.01, current price $16.74, buy zone at or below $9.05\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"7.00\" data-to=\"21.01\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"9.05\"></span>\n        <span class=\"ruler-tick\" data-value=\"7.00\"></span>\n        <span class=\"ruler-tick\" data-value=\"15.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"21.01\"></span>\n        <span class=\"ruler-price\" data-value=\"16.74\"><span>Price $16.74</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"7.00\">Bear<b>$7.00</b></span>\n        <span data-value=\"15.74\">Base<b>$15.74</b></span>\n        <span data-value=\"21.01\">Bull<b>$21.01</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $9.05.</figcaption>\n    </figure>",
+  "llms": "Sotera Health sterilizes medical devices with ethylene oxide, gamma and electron beams, supplies cobalt-60 and tests devices. Adjusted EBITDA margin above 50%, net debt 2.9 times EBITDA, ethylene oxide lawsuits unpriced. Bear $7.00, Base $15.74, Bull $21.01. Verdict hold at $16.74, maximum buy price $9.05."
+}
