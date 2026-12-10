@@ -1,0 +1,20 @@
+{
+  "ticker": "BIRK",
+  "slug": "birk",
+  "name": "Birkenstock (BIRK)",
+  "company": "Birkenstock Holding plc",
+  "companyShort": "Birkenstock",
+  "date": "2026-12-10",
+  "order": 303,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $27.54, watchlist for new money",
+  "price": "$27.54",
+  "base": "$46.35",
+  "upside": "68.3",
+  "upsideText": "+68.3%",
+  "maxBuy": "$22.36",
+  "teaser": "My Base value is $46.35, so the shares trade 40.6% below it after this morning's drop. That is not yet a buy. The answer depends heavily on the discount rate, so my buy level is a range of $22.36 to $31.45, and I only buy at the conservative end. At $27.54 the market prices Birkenstock about 16% above what it would be worth if it never grew again.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $24.11, base $46.35, bull $59.67, current price $27.54, buy zone at or below $22.36\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"24.11\" data-to=\"59.67\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"22.36\"></span>\n        <span class=\"ruler-tick\" data-value=\"24.11\"></span>\n        <span class=\"ruler-tick\" data-value=\"46.35\"></span>\n        <span class=\"ruler-tick\" data-value=\"59.67\"></span>\n        <span class=\"ruler-price\" data-value=\"27.54\"><span>Price $27.54</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"24.11\">Bear<b>$24.11</b></span>\n        <span data-value=\"46.35\">Base<b>$46.35</b></span>\n        <span data-value=\"59.67\">Bull<b>$59.67</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $22.36.</figcaption>\n    </figure>",
+  "llms": "Birkenstock Holding (BIRK) makes and sells footbed sandals, clogs and shoes, mostly produced in its own German factories. Fiscal 2026 revenue was EUR 2,350 million (+15% in constant currency) with 31.0% adjusted EBITDA margin, but fiscal 2027 growth is guided at 5% to 6% with the Americas flat after a US clog inventory problem; net debt including leases is 2.2 times EBITDA after EUR 661 million of buybacks. Bear $24.11, Base $46.35, Bull $59.67. Verdict hold at $27.54 (December 10, 2026 pre-market), watchlist for new money, maximum buy price $22.36 (buy range $22.36 to $31.45)."
+}
