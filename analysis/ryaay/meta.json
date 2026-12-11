@@ -1,0 +1,20 @@
+{
+  "ticker": "RYAAY",
+  "slug": "ryaay",
+  "name": "Ryanair (RYAAY)",
+  "company": "Ryanair Holdings plc",
+  "companyShort": "Ryanair",
+  "date": "2026-12-11",
+  "order": 305,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $60.73, watchlist for new money",
+  "price": "$60.73",
+  "base": "$63.36",
+  "upside": "4.3",
+  "upsideText": "+4.3%",
+  "maxBuy": "$36.43",
+  "teaser": "Oil fell 4% and the ADSs jumped 9% in a morning. After the move Ryanair trades near my Base value, with a fuel year ahead and net cash behind it. Hold, watchlist for new money.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $36.64, base $63.36, bull $90.55, current price $60.73, buy zone at or below $36.43\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"36.64\" data-to=\"90.55\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"36.43\"></span>\n        <span class=\"ruler-tick\" data-value=\"36.64\"></span>\n        <span class=\"ruler-tick\" data-value=\"63.36\"></span>\n        <span class=\"ruler-tick\" data-value=\"90.55\"></span>\n        <span class=\"ruler-price\" data-value=\"60.73\"><span>Price $60.73</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"36.64\">Bear<b>$36.64</b></span>\n        <span data-value=\"63.36\">Base<b>$63.36</b></span>\n        <span data-value=\"90.55\">Bull<b>$90.55</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $36.43.</figcaption>\n    </figure>",
+  "llms": "Ryanair Holdings (RYAAY ADS, 1 ADS = 2 ordinary shares), Europe's largest low-cost airline, valued with a free cash flow model through the fiscal 2028 fuel shock (fuel bill up about EUR 2 billion) and the Boeing MAX-10 program to about 300 million passengers, using a 13.5% mid-cycle operating margin, cross-checked with a mid-cycle EV/EBITDA multiple. Net cash EUR 2.0 billion. The price implies a 12.6% mid-cycle margin. Bear $36.64, Base $63.36, Bull $90.55 per ADS. Verdict hold at $60.73, watchlist for new money, maximum buy price $36.43 (range $36.43 to $44.35)."
+}
