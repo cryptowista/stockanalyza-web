@@ -1,0 +1,20 @@
+{
+ "ticker": "GLXY",
+ "slug": "glxy",
+ "name": "Galaxy Digital (GLXY)",
+ "company": "Galaxy Digital Inc.",
+ "companyShort": "Galaxy Digital",
+ "date": "2026-12-11",
+ "order": 306,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $9.43, do not add",
+ "price": "$9.43",
+ "base": "$7.99",
+ "upside": "-15.2",
+ "upsideText": "-15.2%",
+ "maxBuy": "$3.60",
+ "teaser": "Galaxy Digital's best asset is a Texas data center leased to CoreWeave; the crypto book is worth little after bitcoin's slide. Base $7.99 a unit, below the $9.43 price.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0.66, base $7.99, bull $19.75, current price $9.43, buy zone at or below $3.60\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.66\" data-to=\"19.75\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"3.60\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.66\"></span>\n        <span class=\"ruler-tick\" data-value=\"7.99\"></span>\n        <span class=\"ruler-tick\" data-value=\"19.75\"></span>\n        <span class=\"ruler-price\" data-value=\"9.43\"><span>Price $9.43</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.66\">Bear<b>$0.66</b></span>\n        <span data-value=\"7.99\">Base<b>$7.99</b></span>\n        <span data-value=\"19.75\">Bull<b>$19.75</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $3.60.</figcaption>\n    </figure>",
+ "llms": "Galaxy Digital is a crypto financial firm (trading, lending, asset management, staking, proprietary tokens and venture stakes) whose largest asset is now Helios, a West Texas data center campus leased to CoreWeave for 15 years (526 MW, about $990 million a year of base rent from Phases I and II). Valued as a sum of the parts: Helios by discounted contracted cash flow at 12.8%, the yield on its own secured notes, less $4.8 billion of Helios debt; the digital assets business on book equity; crypto and venture holdings marked to December 11, 2026 prices; head office costs deducted. Bear $0.66, Base $7.99, Bull $19.75 per unit. Verdict hold at $9.43, do not add, maximum buy price $3.60 (confidence D, 55% margin of safety)."
+}
