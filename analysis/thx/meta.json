@@ -1,0 +1,20 @@
+{
+  "ticker": "THX",
+  "slug": "thx",
+  "name": "Thor Explorations (THX)",
+  "company": "Thor Explorations Ltd",
+  "companyShort": "Thor Explorations",
+  "date": "2026-12-12",
+  "order": 310,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at 54.6p, do not add",
+  "price": "54.6p",
+  "base": "38.9p",
+  "upside": "-28.7",
+  "upsideText": "-28.7%",
+  "maxBuy": "19.7p",
+  "teaser": "Thor trades at about 2.3 times earnings with half its market value in cash. The earnings come from a Segilola open pit that is ending; with Douta valued at Senegal's risk, my Base is 38.9p against a 54.6p price.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear 22.3p, base 38.9p, bull 74.8p, current price 54.6p, buy zone at or below 19.7p\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"22.3\" data-to=\"74.8\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"19.7\"></span>\n        <span class=\"ruler-tick\" data-value=\"22.3\"></span>\n        <span class=\"ruler-tick\" data-value=\"38.9\"></span>\n        <span class=\"ruler-tick\" data-value=\"74.8\"></span>\n        <span class=\"ruler-price\" data-value=\"54.6\"><span>Price 54.6p</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"22.3\">Bear<b>22.3p</b></span>\n        <span data-value=\"38.9\">Base<b>38.9p</b></span>\n        <span data-value=\"74.8\">Bull<b>74.8p</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below 19.7p.</figcaption>\n    </figure>",
+  "llms": "Thor Explorations Ltd (AIM and TSXV: THX) owns the Segilola gold mine in Nigeria, whose open pit is running down to low-grade stockpiles, and 83% of the Douta project in Senegal, approved for construction on December 1, 2026 with first gold targeted for Q3 2028. Valued asset by asset at spot gold (US$3,730) with country risk in the discount rates (Nigeria 17.2%, Senegal 18.5%), plus about US$230 million of net cash. Trailing P/E of about 2.3 reflects a high-grade pit and a tax holiday that are both ending. The price implies Douta at an 8.85% discount rate or gold of about US$4,260. Bear 22.3p, Base 38.9p, Bull 74.8p. Verdict Hold at 54.6p, do not add; maximum buy price 19.7p."
+}
