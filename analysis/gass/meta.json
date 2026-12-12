@@ -1,0 +1,20 @@
+{
+ "ticker": "GASS",
+ "slug": "gass",
+ "name": "StealthGas (GASS)",
+ "company": "StealthGas Inc.",
+ "companyShort": "StealthGas",
+ "date": "2026-12-12",
+ "order": 311,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $6.95, watchlist for new money",
+ "price": "$6.95",
+ "base": "$13.57",
+ "upside": "95.2",
+ "upsideText": "+95.2%",
+ "maxBuy": "$5.60",
+ "teaser": "Shareholders just approved buying four ships from the CEO's family with most of the cash. At $6.95 the stock sits on my Bear case; Base $13.57, but the buy line is $5.60.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $6.91, base $13.57, bull $18.97, current price $6.95, buy zone at or below $5.60\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6.91\" data-to=\"18.97\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"5.60\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.91\"></span>\n        <span class=\"ruler-tick\" data-value=\"13.57\"></span>\n        <span class=\"ruler-tick\" data-value=\"18.97\"></span>\n        <span class=\"ruler-price\" data-value=\"6.95\"><span>Price $6.95</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6.91\">Bear<b>$6.91</b></span>\n        <span data-value=\"13.57\">Base<b>$13.57</b></span>\n        <span data-value=\"18.97\">Bull<b>$18.97</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $5.60.</figcaption>\n    </figure>",
+ "llms": "StealthGas (GASS) owns 23 small and medium LPG carriers with no debt and $269.2 million of cash at September 30, 2026, and has agreed to buy four modern ships for $254.6 million from companies affiliated with the family of CEO Harry Vafias. Valued ship by ship until scrapping at a 10% rate, with year one at the Q3 2026 fleet rate of $13,886 a day and a long-run rate 10% lower growing with inflation; the family deal is deducted at full price. The price implies long-run rates of about $9,150 a day, below the bear case. Bear $6.91, Base $13.57, Bull $18.97. Verdict hold at $6.95, maximum buy price $5.60."
+}
