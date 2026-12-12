@@ -1,0 +1,20 @@
+{
+  "ticker": "SBI",
+  "slug": "sbi",
+  "name": "Serabi Gold (SBI)",
+  "company": "Serabi Gold plc",
+  "companyShort": "Serabi Gold",
+  "date": "2026-12-12",
+  "order": 309,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at C$2.92, watchlist for new money",
+  "price": "C$2.92",
+  "base": "C$3.95",
+  "upside": "35.2",
+  "upsideText": "+35.2%",
+  "maxBuy": "C$1.14",
+  "teaser": "On a screener Serabi trades at 2.6 times earnings with US$63 million of cash. Those earnings came at US$4,449 gold and full Coringa trucking; at spot and with the permit pending, my Base is C$3.95 and the maximum buy price C$1.14.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear C$0.80, base C$3.95, bull C$11.12, current price C$2.92, buy zone at or below C$1.14\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.80\" data-to=\"11.12\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1.14\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.80\"></span>\n        <span class=\"ruler-tick\" data-value=\"3.95\"></span>\n        <span class=\"ruler-tick\" data-value=\"11.12\"></span>\n        <span class=\"ruler-price\" data-value=\"2.92\"><span>Price C$2.92</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.80\">Bear<b>C$0.80</b></span>\n        <span data-value=\"3.95\">Base<b>C$3.95</b></span>\n        <span data-value=\"11.12\">Bull<b>C$11.12</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below C$1.14.</figcaption>\n    </figure>",
+  "llms": "Serabi Gold plc (TSX: SBI, AIM: SRB) mines gold in Para, Brazil, from the Palito and Coringa underground mines through one plant. Valued mine by mine to closure at spot gold (US$3,730), with Coringa idle until an operating licence expected in mid-2027, plus US$60.8 million of net cash. Trailing P/E of about 2.6 reflects 2026 gold of US$4,449; at spot and with the permit gap the Base is C$3.95. The price implies flat gold of about US$3,450. Bear C$0.80 (wind-down), Base C$3.95, Bull C$11.12. Verdict Hold at C$2.92, maximum buy price C$1.14."
+}
