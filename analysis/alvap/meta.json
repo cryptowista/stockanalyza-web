@@ -1,0 +1,20 @@
+{
+  "ticker": "ALVAP",
+  "slug": "alvap",
+  "name": "Kumulus Vape (ALVAP)",
+  "company": "Kumulus Vape SA",
+  "companyShort": "Kumulus Vape",
+  "date": "2026-12-12",
+  "order": 308,
+  "verdict": "buy",
+  "verdictLabel": "Buy",
+  "call": "<span class=\"call\">Buy</span> at €2.90, below my maximum buy price of €3.13",
+  "price": "€2.90",
+  "base": "€5.90",
+  "upside": "103.4",
+  "upsideText": "+103.4%",
+  "maxBuy": "€3.13",
+  "teaser": "EU finance ministers agreed a €0.36 per milliliter e-liquid tax on the day Kumulus Vape closed at €2.90. My Bear case already has revenue down 40% and still gives €3.52; Base €5.90, maximum buy price €3.13.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €3.52, base €5.90, bull €8.87, current price €2.90, buy zone at or below €3.13\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"3.52\" data-to=\"8.87\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"3.13\"></span>\n        <span class=\"ruler-tick\" data-value=\"3.52\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.90\"></span>\n        <span class=\"ruler-tick\" data-value=\"8.87\"></span>\n        <span class=\"ruler-price\" data-value=\"2.90\"><span>Price €2.90</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"3.52\">Bear<b>€3.52</b></span>\n        <span data-value=\"5.90\">Base<b>€5.90</b></span>\n        <span data-value=\"8.87\">Bull<b>€8.87</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €3.13.</figcaption>\n    </figure>",
+  "llms": "Kumulus Vape SA (ALVAP, Euronext Growth Paris) is a French distributor of vaping products, mainly wholesale to independent vape shops and tobacconists, with an online shop and the Cigaverte store network. Valued with a discounted free cash flow model in which revenue falls every year to 2031 as French and EU e-liquid excise taxes arrive, plus EUR 3.9 million of net cash; cross-checked with 4x 2027 EBITDA, tangible book (EUR 4.31) and an orderly wind-down value (EUR 2.18). The price implies an EBITDA margin of about 2% forever. Bear EUR 3.52, Base EUR 5.90, Bull EUR 8.87. Verdict Buy at EUR 2.90, maximum buy price EUR 3.13."
+}
