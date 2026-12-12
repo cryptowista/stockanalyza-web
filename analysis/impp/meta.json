@@ -1,0 +1,20 @@
+{
+  "ticker": "IMPP",
+  "slug": "impp",
+  "name": "Imperial Petroleum (IMPP)",
+  "company": "Imperial Petroleum Inc.",
+  "companyShort": "Imperial Petroleum",
+  "date": "2026-12-12",
+  "order": 307,
+  "verdict": "buy",
+  "verdictLabel": "Buy",
+  "call": "<span class=\"call\">Buy</span> at $4.19, below my maximum buy price of $4.27",
+  "price": "$4.19",
+  "base": "$8.01",
+  "upside": "91.1",
+  "upsideText": "+91.1%",
+  "maxBuy": "$4.27",
+  "teaser": "Imperial Petroleum's market value is about the cash it holds after paying for every ship; the 25 debt-free vessels come almost free. Base $8.01 a diluted share; buy at $4.19, just under $4.27.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $4.89, base $8.01, bull $10.48, current price $4.19, buy zone at or below $4.27\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"4.89\" data-to=\"10.48\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4.27\"></span>\n        <span class=\"ruler-tick\" data-value=\"4.89\"></span>\n        <span class=\"ruler-tick\" data-value=\"8.01\"></span>\n        <span class=\"ruler-tick\" data-value=\"10.48\"></span>\n        <span class=\"ruler-price\" data-value=\"4.19\"><span>Price $4.19</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"4.89\">Bear<b>$4.89</b></span>\n        <span data-value=\"8.01\">Base<b>$8.01</b></span>\n        <span data-value=\"10.48\">Bull<b>$10.48</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $4.27.</figcaption>\n    </figure>",
+  "llms": "Imperial Petroleum is a debt-free Greek-managed shipowner (Nasdaq, Marshall Islands) with 25 ships: 8 MR product tankers, 1 Suezmax and 16 dry bulk carriers, average age 15.6 years, controlled by the Vafias family. Valued ship by ship as finite cash flows until scrapping (two years at current charter rates fading to 10-year averages, 10% discount rate), plus about $183 million of cash after paying for all ships, less the Series A preferred, $45 million of expected value leakage to the controller and dilution from 19 million warrants at $6.30. Bear $4.89, Base $8.01, Bull $10.48 per diluted share. Cross-check: fleet at 10-year average ship prices $9.22. Verdict buy at $4.19 (December 11, 2026 close), maximum buy price $4.27 (buy range $4.27 to $5.27, lower limit binds), required margin of safety 42.5%, confidence C."
+}
