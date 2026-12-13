@@ -1,0 +1,20 @@
+{
+  "ticker": "AUGO",
+  "slug": "augo",
+  "name": "Aura Minerals (AUGO)",
+  "company": "Aura Minerals Inc.",
+  "companyShort": "Aura Minerals",
+  "date": "2026-12-13",
+  "order": 315,
+  "verdict": "sell",
+  "verdictLabel": "Reduce",
+  "call": "<span class=\"call\">Reduce</span> at $70.42",
+  "price": "$70.42",
+  "base": "$52.04",
+  "upside": "-26.1",
+  "upsideText": "-26.1%",
+  "maxBuy": "$29.92",
+  "teaser": "Aura just had a record year, earned at $4,436 gold. With gold at $3,731, the mines are worth $52.04 a share; the price needs about $4,400 gold for good.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $21.07, base $52.04, bull $94.18, current price $70.42, buy zone at or below $29.92\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"21.07\" data-to=\"94.18\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"29.92\"></span>\n        <span class=\"ruler-tick\" data-value=\"21.07\"></span>\n        <span class=\"ruler-tick\" data-value=\"52.04\"></span>\n        <span class=\"ruler-tick\" data-value=\"94.18\"></span>\n        <span class=\"ruler-price\" data-value=\"70.42\"><span>Price $70.42</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"21.07\">Bear<b>$21.07</b></span>\n        <span data-value=\"52.04\">Base<b>$52.04</b></span>\n        <span data-value=\"94.18\">Bull<b>$94.18</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $29.92.</figcaption>\n    </figure>",
+  "llms": "Aura Minerals Inc. (AUGO) produces gold, with copper and silver at Aranzazu, from six mines in Brazil, Mexico and Honduras and is building the high-grade Era Dorada mine in Guatemala. Reserves 7.2 million GEO, net debt 179 million dollars, dividend 0.72 dollars a quarter. Valued mine by mine to the end of published reserves at the gold futures curve and then 3,750 dollars in today's money, discounted at 11%, with an EBITDA multiple cross-check. Bear $21.07, Base $52.04, Bull $94.18. The price needs gold near 4,400 dollars for good. Verdict Reduce at $70.42, maximum buy price $29.92."
+}
