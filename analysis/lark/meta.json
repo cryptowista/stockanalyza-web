@@ -1,0 +1,20 @@
+{
+  "ticker": "LARK",
+  "slug": "lark",
+  "name": "Landmark Bancorp (LARK)",
+  "company": "Landmark Bancorp, Inc.",
+  "companyShort": "Landmark Bancorp",
+  "date": "2026-12-13",
+  "order": 312,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $30.12, watchlist for new money",
+  "price": "$30.12",
+  "base": "$32.06",
+  "upside": "6.4",
+  "upsideText": "+6.4%",
+  "maxBuy": "$16.15",
+  "teaser": "Landmark's 4.35% margin is the best in years, and the price already assumes it fades. Base $32.06 is 6.4% above $30.12; the buy line is $16.15.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $22.99, base $32.06, bull $37.72, current price $30.12, buy zone at or below $16.15\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"22.99\" data-to=\"37.72\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"16.15\"></span>\n        <span class=\"ruler-tick\" data-value=\"22.99\"></span>\n        <span class=\"ruler-tick\" data-value=\"32.06\"></span>\n        <span class=\"ruler-tick\" data-value=\"37.72\"></span>\n        <span class=\"ruler-price\" data-value=\"30.12\"><span>Price $30.12</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"22.99\">Bear<b>$22.99</b></span>\n        <span data-value=\"32.06\">Base<b>$32.06</b></span>\n        <span data-value=\"37.72\">Bull<b>$37.72</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $16.15.</figcaption>\n    </figure>",
+  "llms": "Landmark Bancorp (LARK) is a Kansas community bank with 28 branches, $1.60 billion of assets and a 4.35% net interest margin in Q3 2026, funded by a deposit base that is 29.3% non-interest-bearing. Valued with a ten-year residual income model on tangible equity of $144.8 million before unrealized bond losses, a normalized return on tangible equity of 14.7% fading to 12% and a 10% cost of equity. The price implies a flat return of about 12.15%. Bear $22.99, Base $32.06, Bull $37.72. Verdict hold at $30.12, maximum buy price $16.15."
+}
