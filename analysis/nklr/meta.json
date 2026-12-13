@@ -1,0 +1,20 @@
+{
+  "ticker": "NKLR",
+  "slug": "nklr",
+  "name": "Terra Innovatum Global (NKLR)",
+  "company": "Terra Innovatum Global N.V.",
+  "companyShort": "Terra Innovatum",
+  "date": "2026-12-13",
+  "order": 314,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $1.20, watchlist for new money",
+  "price": "$1.20",
+  "base": "$2.34",
+  "upside": "95.1",
+  "upsideText": "+95.1%",
+  "maxBuy": "None",
+  "teaser": "Terra Innovatum reported a $61 million profit without selling a reactor: the gain came from its own falling share price. My central case is $2.34, but it rests on orders nobody has signed, so there is no buy price.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Conditional valuation range: bear $0.20, base $2.34, bull $15.95, current price $1.20, no buy zone\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.20\" data-to=\"15.95\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.20\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.34\"></span>\n        <span class=\"ruler-tick\" data-value=\"15.95\"></span>\n        <span class=\"ruler-price\" data-value=\"1.20\"><span>Price $1.20</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.20\">Bear<b>$0.20</b></span>\n        <span data-value=\"2.34\">Base<b>$2.34</b></span>\n        <span data-value=\"15.95\">Bull<b>$15.95</b></span>\n      </div>\n      <figcaption>No buy zone. The value depends on reactor volumes that no customer has committed to.</figcaption>\n    </figure>",
+  "llms": "Terra Innovatum Global N.V. (NKLR) is a pre-revenue developer of the SOLO micro-modular nuclear reactor (about 1 MWe), listed on Nasdaq in October 2025. It had 82.4 million dollars of cash and no debt at September 30, 2026, no revenue and no binding orders. Valued with a path model from cash through a first reactor, a licence, reactor sales, a share sale and a 2034 exit value, discounted at 20%. Bear $0.20, Base $2.34, Bull $15.95. Verdict Hold at $1.20, watchlist for new money, no maximum buy price because the value depends on reactor volumes no customer has committed to."
+}
