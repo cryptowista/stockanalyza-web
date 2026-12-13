@@ -1,0 +1,20 @@
+{
+  "ticker": "RIG",
+  "slug": "rig",
+  "name": "Transocean (RIG)",
+  "company": "Transocean Ltd.",
+  "companyShort": "Transocean",
+  "date": "2026-12-13",
+  "order": 313,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $4.47, do not add",
+  "price": "$4.47",
+  "base": "$4.14",
+  "upside": "-7.4",
+  "upsideText": "-7.4%",
+  "maxBuy": "$1.86",
+  "teaser": "2027 is about 95% booked, yet RIG fell 6.9% when oil slid. After Valaris, $4.47 already pays for more than my $4.14 Base; buy line $1.86.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $1.81, base $4.14, bull $6.15, current price $4.47, buy zone at or below $1.86\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"1.81\" data-to=\"6.15\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1.86\"></span>\n        <span class=\"ruler-tick\" data-value=\"1.81\"></span>\n        <span class=\"ruler-tick\" data-value=\"4.14\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.15\"></span>\n        <span class=\"ruler-price\" data-value=\"4.47\"><span>Price $4.47</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"1.81\">Bear<b>$1.81</b></span>\n        <span data-value=\"4.14\">Base<b>$4.14</b></span>\n        <span data-value=\"6.15\">Bull<b>$6.15</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $1.86.</figcaption>\n    </figure>",
+  "llms": "Transocean (RIG) is an offshore contract driller that closed its all-stock acquisition of Valaris on December 1, 2026, creating a 68-unit fleet with about $12.7 billion of backlog, $6.1 billion of debt and 2.25 billion fully diluted shares. Valued with a five-year free cash flow model for the combined company at a 10% cost of capital and a 5.5x exit multiple on mid-cycle EBITDA of $2.1 billion. The price implies combined EBITDA of about $2.22 billion a year after 2027. Bear $1.81, Base $4.14, Bull $6.15. Verdict hold at $4.47, do not add, maximum buy price $1.86."
+}
