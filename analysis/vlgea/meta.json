@@ -1,0 +1,20 @@
+{
+  "ticker": "VLGEA",
+  "slug": "vlgea",
+  "name": "Village Super Market (VLGEA)",
+  "company": "Village Super Market, Inc.",
+  "companyShort": "Village Super Market",
+  "date": "2026-12-14",
+  "order": 316,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $33.20, watchlist for new money",
+  "price": "$33.20",
+  "base": "$38.15",
+  "upside": "14.9",
+  "upsideText": "+14.9%",
+  "maxBuy": "$21.90",
+  "teaser": "Village holds $13.09 a share of cash and Wakefern notes, but the ShopRite name it trades under belongs to the cooperative it is suing. Base $38.15 is 14.9% above $33.20; the buy line is $21.90.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $30.18, base $38.15, bull $46.85, current price $33.20, buy zone at or below $21.90\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"30.18\" data-to=\"46.85\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"21.90\"></span>\n        <span class=\"ruler-tick\" data-value=\"30.18\"></span>\n        <span class=\"ruler-tick\" data-value=\"38.15\"></span>\n        <span class=\"ruler-tick\" data-value=\"46.85\"></span>\n        <span class=\"ruler-price\" data-value=\"33.20\"><span>Price $33.20</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"30.18\">Bear<b>$30.18</b></span>\n        <span data-value=\"38.15\">Base<b>$38.15</b></span>\n        <span data-value=\"46.85\">Bull<b>$46.85</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $21.90.</figcaption>\n    </figure>",
+  "llms": "Village Super Market (VLGEA) runs 34 ShopRite, Fairway and Gourmet Garage supermarkets in New Jersey and New York with $2.41 billion of sales, and owns about 13% of the Wakefern cooperative it is suing. Valued with a ten-year free cash flow model of the stores after rent at a 10.35% discount rate, with $193.8 million ($13.09 per share) of cash and Wakefern notes net of debt added separately; the price implies a 2.06% operating margin against 2.50% in the Base. Bear $30.18, Base $38.15, Bull $46.85. Verdict hold at $33.20, maximum buy price $21.90."
+}
