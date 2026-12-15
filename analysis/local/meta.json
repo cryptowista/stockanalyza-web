@@ -1,0 +1,20 @@
+{
+  "ticker": "LOCAL",
+  "slug": "local",
+  "name": "Solocal (LOCAL)",
+  "company": "Solocal Group SA",
+  "companyShort": "Solocal",
+  "date": "2026-12-15",
+  "order": 317,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €3.99, watchlist for new money",
+  "price": "€3.99",
+  "base": "€5.83",
+  "upside": "46.0",
+  "upsideText": "+46.0%",
+  "maxBuy": "€2.98",
+  "teaser": "Screeners show €50 million of net cash. The same balance sheet owes about €87 million in pensions and provisions. Even after those, Solocal is cheap on cash flow, but not cheap enough for a C grade: hold at €3.99, buy below €2.98.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €2.09, base €5.83, bull €9.19, current price €3.99, buy zone at or below €2.98\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"2.09\" data-to=\"9.19\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"2.98\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.83\"></span>\n        <span class=\"ruler-tick\" data-value=\"9.19\"></span>\n        <span class=\"ruler-price\" data-value=\"3.99\"><span>Price €3.99</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"2.09\">Bear<b>€2.09</b></span>\n        <span data-value=\"5.83\">Base<b>€5.83</b></span>\n        <span data-value=\"9.19\">Bull<b>€9.19</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €2.98.</figcaption>\n    </figure>",
+  "llms": "Solocal Group (LOCAL, Euronext Paris) is the French local digital marketing company behind PagesJaunes, selling subscription online presence, local search advertising and websites to about 195,000 small businesses. Revenue keeps falling (EUR 324.5 million in 2025, organic -8.7% in Q3 2026) but costs were cut to a 20% EBITDA margin and the order book is growing. Valued with a discounted free cash flow model after deducting debt, earn-out, about EUR 44 million of pensions, expected payouts on EUR 43.1 million of provisions and operating cash. Bear EUR 2.09, Base EUR 5.83, Bull EUR 9.19. Verdict Hold at EUR 3.99 (December 14, 2026 close), maximum buy price EUR 2.98 (buy range EUR 2.98 to 3.68)."
+}
