@@ -1,0 +1,20 @@
+{
+  "ticker": "MED",
+  "slug": "med",
+  "name": "Medifast (MED)",
+  "company": "Medifast, Inc.",
+  "companyShort": "Medifast",
+  "date": "2026-12-16",
+  "order": 318,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $10.37, watchlist for new money",
+  "price": "$10.37",
+  "base": "$17.33",
+  "upside": "67.1",
+  "upsideText": "+67.1%",
+  "maxBuy": "$8.25",
+  "teaser": "Medifast holds $172.5 million of cash and no debt, and the market values the whole company at $116 million. The price assumes the cost cuts change nothing: hold at $10.37, buy at or below $8.25.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $8.61, base $17.33, bull $29.44, current price $10.37, buy zone at or below $8.25\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"8.61\" data-to=\"29.44\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"8.25\"></span>\n        <span class=\"ruler-tick\" data-value=\"8.61\"></span>\n        <span class=\"ruler-tick\" data-value=\"17.33\"></span>\n        <span class=\"ruler-tick\" data-value=\"29.44\"></span>\n        <span class=\"ruler-price\" data-value=\"10.37\"><span>Price $10.37</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"8.61\">Bear<b>$8.61</b></span>\n        <span data-value=\"17.33\">Base<b>$17.33</b></span>\n        <span data-value=\"29.44\">Bull<b>$29.44</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $8.25.</figcaption>\n    </figure>",
+  "llms": "Medifast (MED) sells meal replacements and coaching programs (OPTAVIA, now Trilivy) through independent coaches in the US. Revenue fell from $1.6 billion in 2022 to about $290 million in 2026 as GLP-1 drugs took its customers, but it holds $172.5 million of cash and investments and no debt, more than its $116 million market value. Discounted free cash flow valuation after stock compensation, plus spare cash, cross-checked with an orderly wind-down value of $9.29. The price implies a steady adjusted EBITDA margin of 2.45%. Bear $8.61, Base $17.33, Bull $29.44. Verdict hold at $10.37 (December 16, 2026), maximum buy price $8.25."
+}
