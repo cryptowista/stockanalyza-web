@@ -1,0 +1,20 @@
+{
+  "ticker": "JILL",
+  "slug": "jill",
+  "name": "J.Jill (JILL)",
+  "company": "J.Jill, Inc.",
+  "companyShort": "J.Jill",
+  "date": "2026-12-16",
+  "order": 319,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $10.15, watchlist for new money",
+  "price": "$10.15",
+  "base": "$10.74",
+  "upside": "5.8",
+  "upsideText": "+5.8%",
+  "maxBuy": "$4.81",
+  "teaser": "J.Jill trades at under six times earnings, but about 68 cents a share of those earnings were one-off tariff refunds, and the fourth quarter is guided to an EBITDA loss. Hold at $10.15, buy at or below $4.81.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $1.12, base $10.74, bull $24.39, current price $10.15, buy zone at or below $4.81\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"1.12\" data-to=\"24.39\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4.81\"></span>\n        <span class=\"ruler-tick\" data-value=\"1.12\"></span>\n        <span class=\"ruler-tick\" data-value=\"10.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"24.39\"></span>\n        <span class=\"ruler-price\" data-value=\"10.15\"><span>Price $10.15</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"1.12\">Bear<b>$1.12</b></span>\n        <span data-value=\"10.74\">Base<b>$10.74</b></span>\n        <span data-value=\"24.39\">Bull<b>$24.39</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $4.81.</figcaption>\n    </figure>",
+  "llms": "J.Jill (JILL) is a US specialty apparel retailer for women, with 257 stores and a direct channel. Fiscal 2026 profit includes about $14 million of one-off tariff refunds, comparable sales are falling and the company guides to a fourth-quarter EBITDA loss. Discounted free cash flow valuation after stock compensation and recurring adjustments, less a $73.6 million term loan, cross-checked with an EBITDA multiple near its own history. The price implies steady adjusted EBITDA of about $54.7 million. Bear $1.12, Base $10.74, Bull $24.39. Verdict hold at $10.15 (December 16, 2026), maximum buy price $4.81."
+}
