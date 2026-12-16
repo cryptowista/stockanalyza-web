@@ -1,0 +1,20 @@
+{
+  "ticker": "DLTH",
+  "slug": "dlth",
+  "name": "Duluth Trading (DLTH)",
+  "company": "Duluth Holdings Inc.",
+  "companyShort": "Duluth Trading",
+  "date": "2026-12-16",
+  "order": 320,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $2.55, do not add",
+  "price": "$2.55",
+  "base": "$2.09",
+  "upside": "-18.0",
+  "upsideText": "-18.0%",
+  "maxBuy": "$0.83",
+  "teaser": "Duluth Trading expects to roughly break even this year, and that already includes a 16.6 million dollar tariff refund gain. The price needs EBITDA about 45% above this year's level without refunds. Hold at $2.55, buy at or below $0.83.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0.15, base $2.09, bull $5.24, current price $2.55, buy zone at or below $0.83\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0.15\" data-to=\"5.24\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"0.83\"></span>\n        <span class=\"ruler-tick\" data-value=\"0.15\"></span>\n        <span class=\"ruler-tick\" data-value=\"2.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.24\"></span>\n        <span class=\"ruler-price\" data-value=\"2.55\"><span>Price $2.55</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0.15\">Bear<b>$0.15</b></span>\n        <span data-value=\"2.09\">Base<b>$2.09</b></span>\n        <span data-value=\"5.24\">Bull<b>$5.24</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $0.83.</figcaption>\n    </figure>",
+  "llms": "Duluth Holdings (Duluth Trading Company) is a US workwear and casual apparel retailer selling online, by catalog and through 66 stores. Fiscal 2026 breaks even only thanks to a 16.6 million dollar tariff refund gain; underlying adjusted EBITDA is about 23.4 million dollars. The price implies adjusted EBITDA of about 34 million dollars by fiscal 2031. Bear $0.15, Base $2.09, Bull $5.24. Verdict Hold, do not add, at $2.55, maximum buy price $0.83."
+}
