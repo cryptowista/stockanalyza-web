@@ -1,0 +1,20 @@
+{
+  "ticker": "NVDA",
+  "slug": "nvda",
+  "name": "NVIDIA (NVDA)",
+  "company": "NVIDIA Corporation",
+  "companyShort": "NVIDIA",
+  "date": "2026-12-17",
+  "order": 323,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $123.28, do not add",
+  "price": "$123.28",
+  "base": "$108.09",
+  "upside": "-12.3",
+  "upsideText": "-12.3%",
+  "maxBuy": "$48.64",
+  "teaser": "Nvidia's revenue doubled while its shares halved. At 13 times earnings the price still assumes the AI spending cycle never pauses; my Base with one ordinary slowdown is $108.09.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $49.52, base $108.09, bull $197.15, current price $123.28, buy zone at or below $48.64\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"49.52\" data-to=\"197.15\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"48.64\"></span>\n        <span class=\"ruler-tick\" data-value=\"49.52\"></span>\n        <span class=\"ruler-tick\" data-value=\"108.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"197.15\"></span>\n        <span class=\"ruler-price\" data-value=\"123.28\"><span>Price $123.28</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"49.52\">Bear<b>$49.52</b></span>\n        <span data-value=\"108.09\">Base<b>$108.09</b></span>\n        <span data-value=\"197.15\">Bull<b>$197.15</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $48.64.</figcaption>\n    </figure>",
+  "llms": "NVIDIA designs the GPUs, networking and software behind most AI data centers. Valued with a through-cycle cash flow model after the CEO crisis, a late 10-Q with control weaknesses and $118 billion of partner guarantees. At $123.28 the price needs operating margins near 60% for good, or no spending downturn. Bear $49.52, Base $108.09, Bull $197.15. Verdict hold, do not add, at $123.28, maximum buy price $48.64."
+}
