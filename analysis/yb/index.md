@@ -23,7 +23,7 @@ My Base value is $26.97 per ADS, more than twice the price, even though it count
 
 At $11.98, Yuanbao's ADS add up to about $567 million on a diluted basis. On September 30 the company held $794 million of cash and short-term investments and owed $282 million in total liabilities, none of it debt. Subtract one from the other and the market is paying about $56 million for an insurance distribution business that earned $237 million in the last twelve months.
 
-Prices like that are rarely an accident. The cash sits in mainland China, the founder controls 90.6% of the votes, regulators have spent the autumn rewriting the rules for selling health insurance online, and the third quarter showed the core business almost stalling. My Base value of $26.97 per ADS already assumes that shareholders see only part of the cash. My Bear case is $6.92, my Bull case $63.00, and with a D confidence grade At $11.98 the price is below my maximum buy price of $12.14, so the verdict is Buy, sized for a holding whose cash sits outside the shareholders' reach.
+Prices like that are rarely an accident. The cash sits in mainland China, the founder controls 90.6% of the votes, regulators have spent the autumn rewriting the rules for selling health insurance online, and the third quarter showed the core business almost stalling. My Base value of $26.97 per ADS already assumes that shareholders see only part of the cash. My Bear case is $6.92, my Bull case $63.00, and with a D confidence grade my maximum buy price is $12.14. At $11.98 the price is just below it.
 
 Valuation route: an asset-light online insurance distributor with Chinese operations held through a contractual structure, valued on what reaches ADS holders: dividends and buybacks after a 10% withholding tax, plus a partial, delayed recovery of retained cash. Cross-checked with a multiple of operating profit plus a discounted share of today's cash.
 
@@ -87,7 +87,7 @@ Revenue falls 5% in 2027 from my 2026 estimate of RMB5.61 billion, as system ser
 | 11% | $18.21 | $21.28 | $27.37 | $33.40 |
 | 13% | $15.14 | $17.68 | $22.70 | $27.68 |
 
-Each 10 points of payout is worth about $3.65 per ADS, more than the price difference between my buy limit and today's quote. Even at a 13% cost of equity and a 30% payout, the model gives $15.14. The price falls inside this table only if the business itself shrinks a lot, which is why the next section looks at what the price implies.
+Each 10 points of payout is worth about $3.65 per ADS, far more than the gap between today's quote and my buy limit. Even at a 13% cost of equity and a 30% payout, the model gives $15.14. The price falls inside this table only if the business itself shrinks a lot, which is why the next section looks at what the price implies.
 
 ## Secondary valuation: cash plus a low multiple
 
@@ -123,7 +123,7 @@ The July 2026 dividend of $1.26 per ADS is a 10.5% yield at $11.98, and it was c
 
 ## Reasons to own
 
-The arithmetic is unusual: once cash minus every liability is subtracted, the price values the operating business at about 0.4 times last year's profit. The company has no debt, converts profit to cash and needs little investment. It has already paid one large dividend and bought back about 2% of its ADS, which shows that money can leave China when the founder wants it to. And the cash still growing on the balance sheet is a lever: a 60% payout instead of 40% adds about $7 per ADS in my primary method.
+The arithmetic is unusual: once cash minus every liability is subtracted, the price values the operating business at about 0.2 times last year's profit. The company has no debt, converts profit to cash and needs little investment. It has already paid one large dividend and bought back about 2% of its ADS, which shows that money can leave China when the founder wants it to. And the cash still growing on the balance sheet is a lever: a 60% payout instead of 40% adds about $7 per ADS in my primary method.
 
 ## What could go wrong?
 
@@ -223,7 +223,7 @@ My estimates are the 2027 revenue decline, the margin path, the tax rate, the pa
 
 ## Final verdict: buy at $11.98
 
-Yuanbao is worth $26.97 per ADS on my Base case, with scenarios from $6.92 to $63.00. The discount is real, but so are the reasons for it, and my value already pays for them only partly. At $11.98 the price is below my maximum buy price of $12.14, so the verdict is Buy, sized for a holding whose cash sits outside the shareholders' reach. The two things that would change my mind are a payout policy in writing and two quarters of system service fees that hold up under the new rules.
+Yuanbao is worth $26.97 per ADS on my Base case, with scenarios from $6.92 to $63.00. The discount is real, but so are the reasons for it, and my value already pays for them only partly. At $11.98 the price is below my maximum buy price of $12.14, so the verdict is Buy, with the cash still outside the shareholders' reach. The two things that would change my mind are a payout policy in writing and two quarters of system service fees that hold up under the new rules.
 
 Yuanbao sells protection against a large bill that may arrive later. What its ADS holders need is the opposite product: a policy that pays out on schedule.
 

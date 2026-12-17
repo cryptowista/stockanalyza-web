@@ -90,7 +90,7 @@ The shares cost $14.25 in early April 2026, $12.50 in late July and about $11 at
 
 ## What is the market already pricing in?
 
-Take the cash and the studio stakes at face value and the price says the game business is worth less than nothing: minus $45 million. Keep my 15% annual decline and solve for 2027: the price needs free cash flow of about minus $11 million in 2027 a year, falling from there. In plain terms, the market expects Hero Wars to start consuming cash, or expects management to spend the cash pile on studios and marketing that never pay back. Both have happened at other game companies. Neither has happened here yet: GDEV has generated positive operating cash flow in every year since 2023.
+Take the cash and the studio stakes at face value and the price says the game business is worth less than nothing: minus $45 million. Keep my 15% annual decline and solve for 2027: the price needs free cash flow of about minus $11 million in 2027, shrinking from there. In plain terms, the market expects Hero Wars to start consuming cash, or expects management to spend the cash pile on studios and marketing that never pay back. Both have happened at other game companies. Neither has happened here yet: GDEV has generated positive operating cash flow in every year since 2023.
 
 ## Bear, base and bull scenarios
 
