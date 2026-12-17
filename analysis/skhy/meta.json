@@ -1,0 +1,20 @@
+{
+  "ticker": "SKHY",
+  "slug": "skhy",
+  "name": "SK hynix (SKHY)",
+  "company": "SK hynix Inc.",
+  "companyShort": "SK hynix",
+  "date": "2026-12-17",
+  "order": 324,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $128.35, watchlist for new money",
+  "price": "$128.35",
+  "base": "$137.75",
+  "upside": "7.3",
+  "upsideText": "+7.3%",
+  "maxBuy": "$61.99",
+  "teaser": "One SK hynix share costs 47% more as ADRs in New York than in Seoul. My Base of $137.75 per ADR sits between the two prices.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $72.29, base $137.75, bull $273.50, current price $128.35, buy zone at or below $61.99\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"72.29\" data-to=\"273.50\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"61.99\"></span>\n        <span class=\"ruler-tick\" data-value=\"72.29\"></span>\n        <span class=\"ruler-tick\" data-value=\"137.75\"></span>\n        <span class=\"ruler-tick\" data-value=\"273.50\"></span>\n        <span class=\"ruler-price\" data-value=\"128.35\"><span>Price $128.35</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"72.29\">Bear<b>$72.29</b></span>\n        <span data-value=\"137.75\">Base<b>$137.75</b></span>\n        <span data-value=\"273.50\">Bull<b>$273.50</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $61.99 per ADR.</figcaption>\n    </figure>",
+  "llms": "SK hynix makes DRAM, NAND and HBM memory for AI accelerators; its Nasdaq ADRs (10 per Seoul share) trade about 47% above the Seoul shares. Valued in won through one full memory downturn. Per ADR: Bear $72.29, Base $137.75, Bull $273.50. Verdict hold at $128.35, watchlist for new money, maximum buy price $61.99 per ADR (833,374 won per share)."
+}
