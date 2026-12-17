@@ -1,185 +1,201 @@
 <!-- Markdown version of https://stockanalyza.com/analysis/slm/ -->
 
-# Sallie Mae: priced for a 20% return on equity
+# Sallie Mae at $14.82: the market now prices a 15% return on equity
 
-SLM, Nasdaq. Published October 14, 2026. Price as of the October 13, 2026 regular session close.
+SLM, Nasdaq. Published December 17, 2026. Price as of the December 17, 2026 regular session close. Latest results: third quarter 2026. This analysis replaces my October 14, 2026 analysis (https://stockanalyza.com/analysis/slm/2026-10-14/).
 
-## Verdict: HOLD at $22.70
+## Verdict: HOLD at $14.82, watchlist for new money
 
-Sallie Mae has earned more than 30% on common equity in each of the last three years. At $22.70 the stock prices in about 20%, forever, so my Base value of $25.40 sits 11.9% above the price. That is not a big enough gap for a single-product lender whose next test, the peak lending season, reports on October 22. Hold, watchlist for new money. The buy zone starts at $13.97.
+The stock fell 35% since my October analysis, but the third quarter also cut my Base value from $25.40 to $18.70. At $14.82 the market prices a permanent return on equity of about 15%, below the 19% to 20% I expect once loan sales resume. The price is 20.8% below that value, short of the 42.5% margin a grade C confidence requires. The buy zone starts at $10.75.
 
-- Bear value: $13.66
-- Base value: $25.40
-- Bull value: $35.05
-- Upside to base value: +11.9%
-- Maximum buy price: $13.97
-- Required margin of safety: 45%
-- Price / tangible common book value: 1.97x
-- Return on equity implied by the price: about 20.5% a year, forever
-- Business quality: 69/100
-- Valuation score: 43/100
-- Confidence: 16/25, grade C
+- Bear value: $9.63
+- Base value: $18.70
+- Bull value: $25.54
+- Upside to base value: +26.2%
+- Maximum buy price: $10.75
+- Required margin of safety: 42.5%
+- Market value: $2.75 billion on 185.2 million diluted shares
+- Book value: $10.96 per share, $10.65 tangible, on September 30, 2026
+- Price / common book value: 1.37x
+- Return on equity implied by the price: 15.3% a year, forever
+- Dividend: $0.52 a year, 3.5%
+- Business quality: 61.3/100
+- Valuation score: 60.0/100
+- Confidence: 16.25/25, grade C
 
-The borrowers behind Sallie Mae's latest charge-off problem are not the weak ones. At a June investor conference, the finance chief said a small group of borrowers with strong credit profiles was defaulting out of proportion, steered by debt-resolution firms that market themselves as refinancing and then negotiate discounted settlements after the loan goes bad. The stock fell 7.6% on the news. Four months later it trades at the lowest multiple of tangible book value in at least five years.
+In October I called Sallie Mae a hold at $22.70 and put the buy zone at $13.97. The stock now trades at $14.82, which looks like a plan working out. It isn't quite: the third quarter took value out of the business as well as out of the share price, and my maximum buy price has moved down to $10.75.
 
-At the October 13, 2026 close of $22.70, the shares trade 10.6% below my triangulated Base value of $25.40, an upside of 11.9%. The Bear value of $13.66 is 39.8% below the price and the Bull value of $35.05 is 54.4% above it. Confidence is grade C (16/25), the required margin of safety (MOS) is 45%, and the maximum buy price is **$13.97**. My broker showed $22.68 before the US open on October 14, in line with the close. Third-quarter results are due on October 22, 2026, eight days after this analysis.
+At the December 17, 2026 close of $14.82, the shares trade 20.8% below my Base value of $18.70, an upside of 26.2%. The Bear value of $9.63 is 35.0% below the price and the Bull value of $25.54 is 72.4% above it. Confidence is grade C (16.25/25), the required margin of safety (MOS) is 42.5%, and the maximum buy price is **$10.75**. My broker showed $14.80 after the close, in line with it. Fourth-quarter results are expected around January 21, 2027.
 
-Valuation route: Bank holding company and specialist consumer lender, valued on the equity that belongs to common shareholders, after $251.1 million of preferred stock. Classification: Quality Growth (8/12). Primary method: residual income, which values a bank as its book value plus the present value of profits above the cost of equity. Secondary method: price to next year's earnings. Cross-check: the stock's own price to tangible book history. Values are present fair value estimates, not 12 month price targets.
+Valuation route: bank holding company and private student lender, valued on the equity that belongs to common shareholders after $251.1 million of preferred stock. Primary method: residual income, which values a bank as its book value plus the present value of profit above the cost of equity. Independent check: what the loan book would be worth at the prices Sallie Mae actually sold loans for in 2026. Cross-check: the stock's own price to book history. Values are present fair value estimates, not 12 month price targets.
 
 ## What Sallie Mae is
 
-SLM Corporation is the part of the old Sallie Mae that kept the brand and the bank when the federal loan servicing business was split off as Navient in 2014. What is left is a pure private student lender. Sallie Mae Bank, a Utah industrial bank, made $7.4 billion of private education loans in 2025, held $19.5 billion of them net of reserves at June 30, 2026, and funds them with $19.9 billion of deposits gathered online, without branches.
+SLM Corporation is the Sallie Mae that kept the brand and the bank when the federal loan business was split off as Navient in 2014. It makes private student loans through Sallie Mae Bank, a Utah industrial bank with no branches. On September 30, 2026 it held $21.97 billion of private education loans before a $1.45 billion reserve for lifetime losses, funded mainly by $20.76 billion of deposits.
 
-The loans are underwritten like consumer credit but sold through colleges. In the second quarter of 2026, 84% of new loans had a cosigner, usually a parent, and the average origination FICO score was 755. Because students do not pay while in school, most of the risk shows up years later, when a loan enters repayment. That timing matters for everything below.
+The model now has two legs. Sallie Mae keeps part of what it lends and sells the rest to private credit funds: KKR has committed to buy at least $2 billion of new loans a year, and Sixth Street, signed in September, at least $1.5 billion a year, each for an initial three years. Sallie Mae keeps the customer, services the loans and collects fees. The demand side changed in its favor on July 1, 2026, when new graduate students lost access to federal Grad PLUS loans and Parent PLUS was capped. Third-quarter graduate originations were up 119%.
 
-Since November 2025 the model has a second leg. KKR agreed to buy at least $2 billion of newly made Sallie Mae loans a year for an initial three years, while Sallie Mae keeps the customer and the servicing and collects fees. Selling loans at a premium frees capital, which the company then hands back through buybacks. In 2025 it sold $4.95 billion of loans and booked $368.9 million of gains.
+## What changed since October
+
+| Item | October 14, 2026 | December 17, 2026 |
+| --- | --- | --- |
+| Share price | $22.70 | $14.82 |
+| 2026 earnings per share guidance | $3.10 to $3.20 | $1.95 to $2.05 |
+| 2026 net charge-off guidance | $365M to $385M | $400M to $420M |
+| Delinquent loans, share of loans in repayment | 3.72% (June 30) | 4.2% (September 30) |
+| Net interest margin | 4.75% (Q2) | 4.85% (Q3) |
+| Bank CET1 ratio | 11.8% | 11.2% |
+| My Base value | $25.40 | $18.70 |
+| My maximum buy price | $13.97 | $10.75 |
+
+Two things went wrong at once. Charge-offs from a group of otherwise creditworthy borrowers steered by debt-resolution firms cost more than expected, and management chose not to sell a batch of loans in October because buyers bid less than its minimum premium after interest rates rose. The second explains most of the guidance cut: the gain from that sale simply moves out of 2026.
 
 ## The latest quarter
 
-| Q2 2026 (three months to June 30, 2026) | Result |
+| Q3 2026 (three months to September 30, 2026) | Result |
 | --- | --- |
-| Diluted earnings per share | $0.29 (Q2 2025: $0.32). First half: $1.85 (H1 2025: $1.72) |
-| Net income to common shareholders | $54.9 million (Q1 2026: $304.4 million) |
-| Net interest income | $332.8 million, down $44 million year on year |
-| Net interest margin | 4.75% (Q1 2026: 5.29%, Q2 2025: 5.31%) |
-| Provision for credit losses | $125.7 million (Q2 2025: $148.7 million) |
-| Net charge-offs | $113 million (Q2 2025: $94 million), about $16 million of the increase from debt-resolution practices |
-| Loans in repayment that are delinquent | 3.72% (Q2 2025: 3.51%, March 31, 2026: about 4.0%) |
-| Non-interest income | $68.3 million, including $14.9 million of gains on $420 million of loans sold |
-| Non-interest expenses | $195.0 million, up $28 million; efficiency ratio 48.6% |
-| Private education loan originations | $716 million, up 4.5% |
-| Return on common equity | 9.9% (Q1 2026: 56.4%) |
-| Bank capital | Common equity tier 1 (CET1) 11.8%, total risk-based capital 13.1% |
-| 2026 guidance | Diluted earnings per share $3.10 to $3.20 (January guidance: $2.70 to $2.80), originations up 12% to 14%, net charge-offs $365 million to $385 million, expenses $750 million to $780 million |
-| Next report | Third quarter, October 22, 2026 |
+| Diluted earnings per share | -$0.19 (Q3 2025: $0.63). Nine months: $1.68 (2025: $2.35) |
+| Net income to common shareholders | -$35.9 million (Q3 2025: $131.9 million) |
+| Net interest income | $339.3 million, down $34 million year on year |
+| Net interest margin | 4.85% (Q2 2026: 4.75%, Q1 2026: 5.29%) |
+| Provision for credit losses | $213.7 million (Q3 2025: $179 million) |
+| Net charge-offs | $90.4 million, 2.32% of loans in repayment, annualized |
+| Delinquent loans / forbearance | 4.2% / 2.3% of loans in repayment |
+| Non-interest income | $36 million, of which $4 million gains on loan sales (Q3 2025: $136 million of gains) |
+| Non-interest expenses | $220.7 million, up $40 million |
+| Private education loan originations | $3.4 billion, up 15%; graduate loans up 119% |
+| Share repurchases | 5.1 million shares for $132.2 million |
+| Bank capital | CET1 11.2%, total risk-based capital 12.5%, Tier 1 leverage 10.3% |
+| 2026 guidance | Earnings per share $1.95 to $2.05, charge-offs $400M to $420M, expenses $750M to $780M, originations up 12% to 14% |
+| Next report | Fourth quarter, expected around January 21, 2027 |
 
-The chief executive called it "a strong second quarter." The return on common equity was 9.9%, and earnings per share were lower than a year earlier. Management's own explanation is more useful than the adjective: the net interest margin hit its low point for the year because cash from the March loan sale sat idle before the autumn lending season, and the company expects it to recover toward its long-term target of about 5%, though not far above it this year.
+The loss is mostly calendar. Sallie Mae makes most of its loans in the third quarter, before the academic year, and under the current expected credit loss rules (CECL) it books each loan's lifetime expected loss the day it commits to it. A record $3.4 billion of originations meant a record reserve build, with almost no sale gains to offset it. The tax line also helped: the effective rate on the pre-tax loss was 45.2%, mainly from releasing an uncertain tax position, which made the loss smaller than it would otherwise have been.
+
+What is not calendar is the credit picture. Management now puts the 2026 cost of the debt-resolution problem at $45 million, up from $25 million, and says 2027 should be "meaningfully less" without giving a number. Delinquent loans rose to 4.2% of loans in repayment. Expenses will land near the top of the $750 million to $780 million range, including a restructuring announced in October that cuts under 5% of the workforce.
 
 ## How much of the profit is repeatable
 
-A quarterly return on equity that swings from 56.4% to 9.9% is mostly accounting, not luck. Under the current expected credit loss rules (CECL), a lender books the lifetime expected loss on a loan the day it makes it. Sallie Mae makes most of its loans in the third quarter, before the academic year, so that quarter carries the reserve build. When it sells loans, as it did with $3.33 billion in the first quarter, the reserve on those loans is released and the sale gain lands at the same time. First-quarter provision was a credit of $11.5 million.
+Sallie Mae earned 34.4% on common equity in 2025. I don't use that number as a starting point, because a large part of it came from selling loans at premiums that the market no longer pays:
 
-Gains on loan sales were 37.2% of 2025 pre-tax income. Take them out entirely and 2025 would still have earned about 22% on average common equity (my estimate, at the 2025 tax rate). That is the floor I keep in mind: the lending spread alone clears any reasonable cost of equity by a wide margin. The gains themselves are thinner than they were. The 2025 sales brought about 7.5% over par. The first-quarter 2026 sale, which seeded the KKR program, brought about 4.4%.
+| Year | Loans sold | Gains | Premium over par |
+| --- | --- | --- | --- |
+| 2024 | $3.69 billion | $254.9 million | 6.9% |
+| 2025 | $4.95 billion | $368.9 million | 7.5% |
+| 2026, nine months | $4.07 billion | $165 million | 4.1% |
 
-The guidance arithmetic is simple. First-half earnings per share were $1.85, so the second half needs $1.25 to $1.35. On my numbers that is achievable without heroics, but it assumes the margin recovers, the peak-season reserve build stays normal and some further loans are sold. My Base uses $600 million of profit to common shareholders over the next 12 months, a 27% return on today's common equity, or $3.15 per diluted share before counting future buybacks. Analyst consensus is $3.12 for 2026 and $3.37 for 2027, and per share figures there include the falling share count.
+When a loan is sold, its reserve is released as well, so a sale year looks better twice: once in the gain and once in a lower provision. My normalized year (around 2029) uses net interest income of about $1.40 billion, which is a margin near 5% on $28 billion to $29 billion of earning assets, other fee income of about $125 million, $4.5 billion of loans sold at a 4.5% premium, about $400 million of credit losses, about $790 million of expenses, a 25% tax rate and $14.5 million of preferred dividends (all my estimates). That gives about $434 million of profit and a return on equity of 20%. It is the 2026 premium, not the 2025 one, and still a return that clears any reasonable cost of equity.
 
 ## Capital, funding and shares
 
-Total equity at June 30, 2026 was $2,474.7 million. After $251.1 million of Series B preferred stock, common equity was $2,223.6 million, and after $58.5 million of goodwill and intangibles, tangible common equity was $2,165.1 million. On 188.0 million shares outstanding that is $11.83 of book value and $11.52 of tangible book value per share. On the 190.4 million diluted shares used for second-quarter earnings, it is $11.68 and $11.37. I value the shares on the diluted count.
+Total equity at September 30, 2026 was $2,255.5 million. After $251.1 million of Series B preferred stock, common equity was $2,004.4 million, and after $57.9 million of goodwill and intangibles, tangible common equity was $1,946.5 million. On 182.8 million shares outstanding that is $10.96 of book value and $10.65 of tangible book value per share. I value on 185.2 million diluted shares, adding 2.4 million for existing stock awards (my estimate from the gap between basic and diluted shares in the second quarter).
 
-The bank reported a CET1 ratio of 11.8% and total risk-based capital of 13.1%, with liquidity at 18.6% of total assets. Those ratios are adequate rather than generous. The real cushion is the reserve: the allowance for loan losses was $1,354.0 million, a reserve rate of 5.89% by the company's measure, which is already about 61% of common equity sitting on the balance sheet against future losses. Deposits are online savings and certificates, and they cost money: the cost of funds was 4.13% in both of the first two quarters.
+Shares outstanding fell 8.5% in a year. In the first nine months of 2026 Sallie Mae bought 18.1 million shares for $425.3 million, about $23.55 each on the 10-Q's own figures, and $111 million of the $500 million authorization was left. Management calls the buybacks disciplined. On my current numbers most of this year's were bought above what the shares are worth, which is not the same thing.
 
-The share count is where the story is told. Management says shares outstanding are down about 59% since 2020, bought back at an average of $17.19. This year it has bought about 13 million shares, 6.5% of the end-2025 count, at an average of $21.95, including a $200 million accelerated repurchase that retired 9.3 million shares and finished in June. Another $242 million of authorization was left at June 30, and the company expects to use most of it in 2026.
+Funding is the part that got more expensive. Brokered deposits rose to $9.3 billion from $8.8 billion at the end of 2025 while retail deposits fell to $11.5 billion from $12.3 billion, and the cost of funds was 4.21% in the third quarter. The holding company also carries $988.5 million of senior notes, including $500 million at 6.495% due 2032, so the bank's capital ($2.96 billion of CET1) is larger than the group's tangible common equity. The bank reported CET1 of 11.2%, total risk-based capital of 12.5% and liquidity at 15% of assets. Adequate, not generous.
 
 ## Primary valuation: residual income
 
-For a bank, capital is the raw material, so I value the equity directly. Residual income says the shares are worth today's common book value plus the present value of every dollar earned above the cost of equity. A lender that earns exactly its cost of equity is worth book value and nothing more. Sallie Mae earns far more, which is why the result is roughly twice book.
+For a lender, capital is the raw material, so I value the equity directly: book value plus the present value of every dollar earned above the cost of equity. A bank that earns exactly its cost of equity is worth book value. Sallie Mae earns more, so it is worth more, but much less more than in October.
 
-Base case inputs, all my estimates:
-
-- Return on beginning common equity of 27% in year 1, fading one point a year to 23% in year 5, then 20% in the terminal period. That fade assumes thinner loan sale gains and some competition for PLUS-related borrowers, and the terminal 20% is close to the 22% the lending spread earned in 2025 without any sale gains.
-- Cost of equity of 12%. That is above a typical US bank on purpose: one product, credit risk that peaks years after the loan is made, and a business whose size depends on federal student aid policy.
-- Common equity grows 4% a year. Almost everything else is paid out, mostly through buybacks.
-- Terminal growth of 3%.
-- Starting common equity of $2,223.6 million at June 30, 2026, after preferred stock, on 190.4 million diluted shares.
-
-| Base case | Return on equity | Common equity at start of year | Profit to common shareholders | Profit above a 12% cost of equity |
+| Base case, $ million | Return on equity | Book at start of year | Profit | Profit above 12% cost of equity |
 | --- | --- | --- | --- | --- |
-| Year 1 (to June 2027) | 27% | $2,224 million | $600 million | $334 million |
-| Year 2 | 26% | $2,313 million | $601 million | $324 million |
-| Year 3 | 25% | $2,405 million | $601 million | $313 million |
-| Year 4 | 24% | $2,501 million | $600 million | $300 million |
-| Year 5 | 23% | $2,601 million | $598 million | $286 million |
-| Terminal period | 20% | $2,705 million | grows 3% | $216 million |
+| Year 1 (to September 2027) | 17.5% | 2,004 | 351 | 110 |
+| Year 2 | 19.5% | 2,085 | 407 | 156 |
+| Year 3 | 20.0% | 2,168 | 434 | 173 |
+| Year 4 | 20.0% | 2,255 | 451 | 180 |
+| Year 5 | 19.0% | 2,345 | 446 | 164 |
+| Terminal period | 17.0% | 2,439 | grows 3% | 122 |
 
-The excess profit in years 1 to 5 is worth $1,132 million in today's money and the terminal period another $1,365 million. Added to common equity, that is $4,720 million at June 30, 2026, or **$25.48** per diluted share on October 13 after rolling forward at the cost of equity and deducting the $0.13 dividend that went ex on September 4. Profit stays flat at about $600 million in this path, so all the per share growth would come from buybacks.
+Year 1 runs from October 2026 to September 2027 and includes the weak fourth quarter implied by guidance (earnings per share of $0.27 to $0.37) and the delayed sale. The return recovers to 20% by year 3 and fades to 17% after year 5, which assumes thinner sale gains, more competition for graduate borrowers and no repeat of 2023 to 2025. Book value grows 4% a year and the rest is paid out, mostly in buybacks. Cash flows are discounted from September 30 at mid-year, the result is rolled forward to December 17 at the cost of equity, and the $0.13 dividend that went ex on December 4 is deducted.
 
-### Sensitivity: value per share (flat return on equity, 4% equity growth, 3% terminal growth)
+The excess profit in years 1 to 5 is worth $586.6 million today and the terminal period $813.6 million, 58% of the value above book. Added to common equity, that is $3,404.6 million, or **$18.70** per diluted share.
 
-| Cost of equity \ return on equity | 16% | 18% | 20% | 22% | 24% | 26% |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10% | $22.58 | $26.15 | $29.72 | $33.29 | $36.86 | $40.43 |
-| 11% | $19.72 | $22.85 | $25.98 | $29.11 | $32.24 | $35.37 |
-| 12% | $17.51 | $20.29 | $23.08 | $25.86 | $28.65 | $31.43 |
-| 13% | $15.73 | $18.24 | $20.75 | $23.26 | $25.77 | $28.29 |
-| 14% | $14.28 | $16.57 | $18.86 | $21.14 | $23.43 | $25.71 |
+The 12% cost of equity is the same as in October and higher than the textbook figure. A 10-year Treasury yield of 4.84% (December 15, 2026), a five-year beta of 1.03 and an implied US equity risk premium of 4.62% (Damodaran, December 1, 2026) give 9.6%. I add 2.4 points for a business with one product, credit losses that arrive years after the loan is made, a growth model that depends on private credit buyers and a market whose size is set by federal policy. At 9.6% the value would be $25.42.
 
-At a 12% cost of equity, the price of $22.70 sits just below the 20% column. Each point of permanent return on equity is worth about $1.40 a share, and each point of cost of equity about $2.30 to $2.90 a share near the middle of the grid. The second number is the one that should make you careful: small changes in how risky you think this lender is move the value more than anything the company reports in a quarter.
+### Sensitivity: value per share
 
-## Secondary valuation: forward earnings
+| Cost of equity | ROE 14% | 16% | 18% | 20% | 22% |
+| --- | --- | --- | --- | --- | --- |
+| 10% | $17.80 | $21.25 | $24.69 | $28.14 | $31.58 |
+| 11% | $15.48 | $18.51 | $21.54 | $24.57 | $27.60 |
+| 12% | $13.67 | $16.37 | $19.08 | $21.79 | $24.50 |
+| 13% | $12.20 | $14.65 | $17.11 | $19.56 | $22.01 |
+| 14% | $11.00 | $13.24 | $15.48 | $17.72 | $19.96 |
 
-The cross-check is a plain earnings multiple on the same next-12-month profit: $3.15 per diluted share. At 8 times that is **$25.23**. The 8 times is my estimate, anchored on the stock's own history: the price was between 5.5 and 10.3 times earnings at the last five year ends, with a median of 7.9 times. I could not verify a peer table for monoline consumer lenders on the same period, so the multiple is tested at 6 and 10 times below.
+Return on equity held flat forever, book growth 4%, terminal growth 3%. One point of permanent return on equity is worth about $1.35 a share at a 12% cost of equity, and one point of cost of equity about $1.70 to $2.50 near the middle of the grid. The price of $14.82 sits between the 14% and 16% columns at 12%.
 
-For the scenarios the same method uses $2.10 at 6 times in the Bear (an 18% return on equity) and $3.39 at 10 times in the Bull (29%). That gives $12.61 and $33.87.
+## Independent check: what the loan book would fetch
 
-## Price to book history and growth diagnostics
+The second method does not depend on my return forecasts. It asks what common shareholders would have if the loans were sold at the prices buyers have actually paid. Book value already deducts the $1.45 billion lifetime reserve, while buyers pay par or more for the same loans, because the interest rate compensates them for expected losses. So the check adds back the reserve and a premium on $21.97 billion of loans, subtracts 1% for transaction and wind-down costs, and taxes the gain at 25%.
 
-On tangible common book value, my arithmetic from year-end prices and balance sheets gives 2.89 times at the end of 2021, 2.94 times in 2022, 2.70 times in 2023, 3.14 times in 2024 and 2.52 times in 2025. Today's 1.97 times on outstanding shares is the lowest in that set by a wide margin. Applied to today's diluted tangible book value of $11.37, the range from 2.52 to 2.89 times gives $28.65 to $32.86. I do not weight it, because the returns that justified those multiples, 31% to 36% on common equity in 2023 to 2025, included large loan sale gains that are now smaller.
+| Loan book sold at | Premium over par | Value per share |
+| --- | --- | --- |
+| Bear | -2% | $13.89 |
+| Par | 0% | $15.67 |
+| Base | 3% | $18.34 |
+| Bull | 5% | $20.12 |
 
-The growth-adjusted check (PEG) is a diagnostic only. The price is 7.3 times 2026 consensus earnings per share of $3.12. Consensus has 2028 at $3.81, a growth rate of 10.5% a year, which gives a PEG of about 0.7. Most of that growth is a shrinking share count rather than more profit, which is why I do not treat the low PEG as evidence of cheapness. Growth durability: normalizing, with flat profit and per share growth from buybacks, plus a possible lift from federal loan changes. Cyclical distortion: medium, for a real reason. Student loan losses follow graduate employment with a lag, and delinquencies are higher than a year ago. A free cash flow growth check does not apply to a bank.
+The 3% Base premium sits below the 4.1% average of the 2026 sales, because the October bid was below management's floor. Even at par the result, $15.67, is above today's price. This is a benchmark, not a floor: nobody can sell $22 billion of student loans in one go, and the calculation ignores deposit and securitization breakage and the value of the lending franchise itself.
+
+## History and growth checks
+
+At the last 20 quarter-ends from December 2021 to September 2026 the stock traded between 1.64 and 2.90 times book value, with a median of 2.26 times (stockanalysis.com data). Today's 1.37 times on my diluted count is below every one of them. Five years of quarter-ends is not a full monthly history, and the returns behind those multiples included large sale gains, so I use this as context only.
+
+The growth-adjusted check (PEG) is not meaningful here. The price is 7.4 times the midpoint of 2026 earnings guidance, but 2025 earnings were lifted by sale gains and 2026 earnings are depressed by the skipped sale, so any growth rate between them says more about loan sale timing than about the business.
 
 ## Valuation triangulation
 
-| Method | Bear | Base | Bull | Weight |
-| --- | --- | --- | --- | --- |
-| Residual income | $14.11 | $25.48 | $35.56 | 70% |
-| Forward earnings | $12.61 | $25.23 | $33.87 | 30% |
-| Triangulated value | $13.66 | $25.40 | $35.05 | 100% |
-| Price to tangible book history (not weighted) |  | $28.65 to $32.86 |  |  |
+| Method | Bear | Base | Bull |
+| --- | --- | --- | --- |
+| Residual income (primary) | $9.63 | $18.70 | $25.54 |
+| Loan book sale value (independent check) | $13.89 | $18.34 | $20.12 |
+| Forward earnings, 8 times year 2 (shares the same profit forecast) |  | $16.13 |  |
 
-The two Base values differ by only 1.0% measured against their midpoint. I take that as a warning rather than comfort. Both methods start from the same $600 million of next-year profit, and an 8 times multiple on a lender earning 27% is roughly what residual income produces anyway. The disagreement that matters is between both of them and the price to book history, which says the market used to pay 2.5 to 3 times tangible book for this franchise and now pays 2.
+The residual income and loan-sale Base values differ by 1.9% measured against their midpoint, and they get there by different routes: one from projected returns, the other from observed loan prices. I keep the residual income value as the Base and do not average in the sale value, because a going concern is not a liquidation. The forward earnings line uses year 2 earnings per share of $2.19 at 8 times, discounted one year, plus the dividend. It shares the profit forecast with the primary method, so its agreement adds nothing independent.
 
 ## What is the market already pricing in?
 
-At $22.70 and 190.4 million diluted shares, the market value is **$4,322 million**, or 1.94 times common book value of $2,223.6 million. In a bank, price to book equals (return on equity minus growth) divided by (cost of equity minus growth). With 3% growth and a 12% cost of equity, 1.94 times means a permanent return on equity of **20.5%**. At an 11% cost of equity it is 18.5%, at 13% it is 22.4%.
+At $14.82 and 185.2 million diluted shares, the market value is **$2,745 million**, 1.37 times common book value. For a bank, price to book equals return on equity minus growth, divided by cost of equity minus growth. With 3% growth and a 12% cost of equity, 1.37 times means a permanent return on equity of **15.3%**. At an 11% cost of equity it is 14.0%, at 13% it is 16.7%.
 
-So the market is not pricing a collapse. It is pricing roughly what Sallie Mae would earn if loan sale gains disappeared and nothing else changed. That is a reasonable, slightly cautious place to be with a lender whose delinquencies rose this year and whose next quarter carries the heaviest reserve build. It is also the main reason my upside is modest: my Base fades the return toward that level rather than holding it at 27%.
+In October the same calculation gave 20.5%. The market has moved from pricing Sallie Mae as a lender that loses its sale gains to pricing it as one that also loses part of its lending spread. My Base sits between those two views.
 
 ## Bear, base and bull scenarios
 
-|  | Bear | Base | Bull |
-| --- | --- | --- | --- |
-| Main assumptions | Graduate unemployment rises, net charge-offs climb well above $500 million a year, loan sale gains shrink and the margin stays near 4.75%; profit falls to about $400 million | Margin back near 5%, charge-offs near guidance, the KKR program and a second partner sell loans at modest gains, profit flat near $600 million | Federal loan limits push $4.5 billion to $5 billion of extra yearly demand to private lenders over several years, sale gains hold up, profit rises toward $750 million |
-| Return on equity, years 1 to 5 / terminal | 18% to 15% / 14% | 27% to 23% / 20% | 29% to 26% / 23% |
-| Cost of equity / terminal growth / equity growth | 13% / 2% / 2% | 12% / 3% / 4% | 11% / 3.5% / 6% |
-| Next-year earnings per share and multiple | $2.10 at 6x | $3.15 at 8x | $3.39 at 10x |
-| Value per share | $13.66 | $25.40 | $35.05 |
-| Versus $22.70 | -39.8% | +11.9% | +54.4% |
+| Scenario | Return on equity, years 1 to 5 | Terminal return on equity | Value per share | Versus $14.82 |
+| --- | --- | --- | --- | --- |
+| Bear | 8%, 6%, 9%, 11%, 12% | 12% | $9.63 | -35.0% |
+| Base | 17.5%, 19.5%, 20%, 20%, 19% | 17% | $18.70 | +26.2% |
+| Bull | 20%, 24%, 26%, 26%, 25% | 21% | $25.54 | +72.4% |
 
-I assign no probabilities. The skew looks favorable at first glance, 54.4% up against 39.8% down. But the Bear is not exotic. It is a normal credit downturn for a consumer lender, priced at the kind of multiple this stock already traded at in 2021, and the Bull needs both the federal loan changes and the loan sale market to work in Sallie Mae's favor at the same time.
+The Bear case is a normal consumer credit downturn: graduate unemployment rises, charge-offs go above $500 million a year, sale premiums fall to zero and the margin slips to about 4.6%. Return on equity drops to 6% to 9% for two years and recovers only to the cost of equity, with book growing 2% a year. The Bull case needs the federal changes to add volume and sale premiums to recover toward 2025 levels, with charge-offs near $340 million; book grows 6% a year. The cost of equity is 12% in all three cases, so the scenarios move cash flows rather than the discount rate. I assign no probabilities.
 
 ## How the buy price is set
 
-A Confidence C score carries a base margin of safety of 35% to 50%, and I start at 35%. I add 5 points for credit cyclicality (losses on student loans show up years after origination and rise with graduate unemployment) and 5 points for concentration: one product, one funding model, and a market whose size is set in Washington. No positive modifier applies. The required MOS is **45%**, and the maximum buy price is $25.40 times 0.55, or **$13.97**.
-
-That is just above the Bear value of $13.66, and it looks severe for a company that earned 34.4% on common equity last year. At $13.97 the stock would trade at 1.23 times tangible book value and about 4.4 times my next-year earnings. The margin is meant to cover the case where my Base return on equity is wrong, and for a lender, that case tends to arrive all at once.
+Confidence grade C carries a 42.5% margin of safety: $18.70 times 0.575 gives **$10.75**. In October I started from 35% and added 5 points each for credit cycle and concentration. My current method no longer adds such surcharges, because those risks are already in the Bear case and in the cost of equity. At $10.75 the shares would trade at about 1.0 times tangible book value. No single change in the confidence components would move the grade, so the buy price is a single number rather than a range.
 
 ## Dividend
 
-Sallie Mae pays $0.13 a quarter, $0.52 a year, a 2.3% yield at $22.70 and about 17% of the midpoint of 2026 earnings guidance. The most recent dividend went ex on September 4, 2026. The preferred stock gets paid first, about $14 million a year at the current run rate.
-
-The dividend is not the point of owning this stock. In 2026 so far, buybacks have returned about $285 million against about $50 million of common dividends. If you are buying for income, you are buying the wrong part of the capital return.
+Sallie Mae pays $0.13 a quarter, $0.52 a year, a 3.5% yield at $14.82. On my year 1 profit of $351 million the dividend of about $96 million is covered 3.6 times. The preferred stock gets paid first, about $14.5 million a year. Buybacks, not dividends, are how this company returns capital.
 
 ## Reasons to own SLM
 
-- **The market prices a much lower return than the business earns.** 1.94 times book implies about 20.5% on equity. The company reported a 34.4% return on common equity in 2025, and about 22% even without loan sale gains.
-- **Federal loan limits changed in its favor.** From July 1, 2026, new graduate students cannot take Grad PLUS loans, and Parent PLUS is capped at $20,000 a year and $65,000 per student. Management estimates $4.5 billion to $5 billion of extra yearly originations over several years, against $7.4 billion made in 2025.
-- **The share count keeps falling.** About 59% of shares retired since 2020 at an average of $17.19, and 6.5% more this year at $21.95.
-- **A capital-light outlet for growth.** KKR's commitment to buy at least $2 billion a year lets Sallie Mae grow originations without growing its balance sheet at the same pace, and keeps servicing fees.
-- **The reserve is already large.** An allowance of $1,354.0 million, 5.89% by the company's measure, is booked for lifetime losses before they happen.
+- **The price assumes a 15% return, the business has earned twice that.** 1.37 times book implies 15.3% forever. My Base, built on 2026 sale premiums rather than 2025 ones, averages about 19% over five years.
+- **Book value is conservative.** A $1.45 billion reserve, 5.89% of exposure, is already deducted, and the 2026 loan sales still averaged 4.1% over par.
+- **Federal policy moved demand its way.** Graduate originations were up 119% in the third quarter, the first one after the Grad PLUS cutoff.
+- **Committed buyers for growth.** KKR and Sixth Street together must buy at least $3.5 billion of new loans a year, so originations can grow faster than the balance sheet.
+- **Distribution is the advantage.** Sallie Mae works with more than 2,100 schools and says it appears on 98% of the lender lists that colleges publish. That is a sales advantage, not proven pricing power.
 
 ## What could go wrong?
 
-- **Thesis breaker: credit losses rise with graduate unemployment.** Delinquent loans were 3.72% of loans in repayment at June 30, up from 3.51% a year earlier. Charge-offs are guided at $365 million to $385 million for 2026, against $345.7 million in 2025. Each extra $100 million of charge-offs is roughly $75 million after tax, about 12% of my Base profit.
-- **Debt-resolution firms.** The segment tied to them was 6.4% of gross charge-offs in April. The company has cut back on outside recovery sales and estimated about $25 million of extra 2026 charge-offs if normal practices do not resume. Management calls it timing. If these firms keep growing, it becomes a cost of doing business.
-- **Margin.** The net interest margin fell to 4.75% in the second quarter. The company expects it to recover toward about 5%, not far above. A further 25 basis points lower on roughly $27 billion of interest-earning assets is close to $70 million a year before tax.
-- **Loan sale gains.** They were 37.2% of 2025 pre-tax income, and the premium fell from about 7.5% in 2025 to about 4.4% in the first-quarter 2026 sale. A second partnership was expected in the third or early fourth quarter. If buyers of student loan pools demand higher yields, the gains shrink first.
-- **Policy runs both ways.** The 2025 federal law helped Sallie Mae, but student lending is politically exposed. Rate caps, bankruptcy changes for private student loans or tougher consumer finance oversight could all reverse part of that gain.
-- **Funding.** Online deposits are rate-sensitive and cost 4.13%. If competition for deposits rises, the margin pays for it.
+- **Thesis breaker: credit losses keep rising.** Delinquent loans were 4.2% of loans in repayment at September 30. Each extra $100 million of charge-offs costs about $75 million after tax, about 21% of my year 1 profit.
+- **The loan sale market stays shut.** The October sale was cancelled on price. If premiums stay below 2%, capital stays on the balance sheet, gains shrink and buybacks slow.
+- **Funding costs.** 45% of deposits are brokered certificates that reprice at maturity, and the cost of funds was 4.21%.
+- **Policy runs both ways.** The 2025 federal law helped Sallie Mae, but student lending is politically exposed: rate caps, bankruptcy changes or tighter consumer finance rules could reverse part of it.
+- **Graduate loans are untested.** The new borrowers carry larger balances and will not be in full repayment for years, so the losses on this year's growth are an estimate until then.
 
 ## Management execution
 
-Jonathan Witter has been chief executive since 2020. The capital record is the strongest part of his tenure: buying back more than half the company at an average of $17.19 has been worth far more to shareholders than any dividend, and the KKR deal turned loan sales from a one-off into a program. The communication record is weaker. The 2026 earnings guidance moved from $2.70 to $2.80 in January to $3.10 to $3.20, helped by a large first-quarter sale, and the debt-resolution problem, flagged at an investor conference in June, cost the stock 7.6% in one session. **Assessment: 14/20, excellent with capital, less predictable on credit.**
+Jonathan Witter has run Sallie Mae since 2020. More than half of the shares have been retired since then, at an average of $17.19 by management's count, which has been good for shareholders. 2026 was weaker: earnings guidance was raised to $3.10 to $3.20 in April and cut to $1.95 to $2.05 in October, and the estimated cost of the debt-resolution problem grew from $25 million to $45 million. Directors and officers made no open-market purchases or sales of the stock in the 12 months to December 17, 2026, according to their Form 4 filings, only stock awards, tax withholding and gifts. **Assessment: 15/20.**
 
 ## Stock Analyza scorecard
 
@@ -191,92 +207,119 @@ Jonathan Witter has been chief executive since 2020. The capital record is the s
 | Capital strength | 1/1 |
 | Credit quality | 0/1 |
 | Recurring economics | 1/2 |
-| Reinvestment runway at returns above the cost of equity | 1/2 |
+| Reinvestment runway | 1/2 |
 | Total: Quality Growth | 8/12 |
 
-Return on common equity has been above 30% for three years, double any reasonable cost of equity. Common book value per share rose from about $6.80 at the end of 2021 to $11.83 at June 30, 2026, about 13.1% a year before dividends (my arithmetic). Funding gets 1 point because the deposits are stable but expensive, and capital gets its point because a 5.89% lifetime reserve sits on top of 11.8% CET1. Credit quality gets nothing while delinquencies and charge-offs are rising. The runway point is half earned: the federal loan changes are real, but the extra volume has not yet shown up, since second-quarter originations grew only 4.5%. Character change: changing, from a lender that holds its loans toward one that makes and sells them. The direction is neutral to positive, so it does not lower the verdict.
+The return and book growth points are earned on history and on my Base. Funding gets 1 point because the deposits are insured but increasingly brokered. Credit quality gets nothing while delinquencies and charge-off guidance are rising. The runway point is half earned: demand is there, but the balance sheet is guided to grow only 1% to 2% a year.
 
-Business quality is **69/100**: moat and pricing power 13/20, return versus cost of capital 16/20, balance sheet and resilience 9/15, earnings quality 8/15, growth and runway 10/15, management and capital allocation 8/10, dilution and governance 5/5. The valuation score is **43/100**: discount to Base 12/40, protection against the Bear case 3/20, agreement between methods 9/15, price to book history 8/10, market-implied expectations 8/10 and data and model quality 3/5.
+| Business quality | Points |
+| --- | --- |
+| Moat and pricing power | 10/20 |
+| Return versus cost of capital | 15/20 |
+| Balance sheet and resilience | 11.25/15 |
+| Earnings quality | 7.5/15 |
+| Growth and runway | 7.5/15 |
+| Management and capital allocation | 5/10 |
+| Dilution and governance | 5/5 |
+| Total | 61.3/100 |
+
+| Valuation score | Points |
+| --- | --- |
+| Discount to Base value (20.8%) | 37.5/50 |
+| Price versus the Bear case (-35.0%) | 7.5/30 |
+| What the price assumes versus my scenarios | 15/20 |
+| Total | 60.0/100 |
+
+The discount to Base is real, but the Bear case sits 35% below the price, which costs most of the protection points. The market's implied 15% return lies between my Bear and Base paths.
 
 ## Confidence score
 
-| Confidence | Score |
+| Component | Points |
 | --- | --- |
-| Data quality / source provenance | 4/5 |
-| Predictability | 3/5 |
-| Valuation robustness | 3/5 |
-| Accounting transparency | 4/5 |
-| Scenario dispersion | 2/5 |
-| Total | 16/25, grade C |
+| Historical data and sources | 3.75/5 |
+| Accounting and ownership | 3.75/5 |
+| Evidence for forward assumptions | 2.5/5 |
+| Model construction | 3.75/5 |
+| Independent checks | 2.5/5 |
+| Total | 16.25/25, grade C |
 
-The headline figures come from the company's releases and balance sheets, and the capital ratios from the earnings call. Predictability suffers from the lumpy loan sale gains and the reserve timing. The value depends mainly on where the return on equity settles after year 5, and the Bear and Bull values sit $21 apart.
+Balance sheet, capital and credit figures come from the third-quarter 10-Q and earnings release. The forward assumptions lose points because the credit problem is not resolved and the 2026 guidance was cut by more than a third. Independent checks lose points because my October forecast of the next 12 months missed badly.
 
 ## What I would watch from here
 
 ### Green
 
 - Net interest margin of 5.0% or more
-- 2026 net charge-offs at or below $385 million, the top of guidance
+- 2027 charge-off guidance at or below $380 million
 - Delinquent loans below 3.8% of loans in repayment
-- Full-year 2026 originations up 12% or more
+- Loan sales in the first half of 2027 at premiums of 5% or more
 - CET1 of 11.5% or more
-- A second loan sale partnership signed by year end
+- Brokered deposits below 40% of deposits
 
 ### Yellow
 
 - Margin of 4.6% to 5.0%
-- Charge-offs of $385 million to $425 million
+- Charge-off guidance of $380 million to $450 million
 - Delinquencies of 3.8% to 4.5%
-- Originations up 5% to 12%
+- Sale premiums of 2% to 5%
 - CET1 of 10.5% to 11.5%
-- No second partner, but KKR purchases on plan
+- Brokered deposits at 40% to 50%
 
 ### Red
 
 - Margin below 4.6%
-- Charge-offs above $425 million
+- Charge-off guidance above $450 million
 - Delinquencies above 4.5%
-- Originations up less than 5%
+- Premiums below 2%, or no loan sale in the first half of 2027
 - CET1 below 10.5%
-- Loan sales at gains below 3%, or the KKR program scaled back
+- KKR or Sixth Street buying less than their minimums
 
-Today's readings: green on delinquencies (3.72%), charge-off guidance and CET1 (11.8%). The margin is yellow at 4.75%. Originations are **red today** on the second quarter alone, up 4.5% against a 12% to 14% target, but the second quarter is the smallest of the year. The third-quarter report on October 22, 2026 covers the peak season and will settle most of these lines at once.
+Today's readings: yellow on margin (4.85%), delinquencies (4.2%), sale premiums (4.1% for the first nine months of 2026), CET1 (11.2%) and brokered deposits (45%). The fourth-quarter report, expected around January 21, 2027, should bring 2027 guidance. It needs to show charge-off guidance with a smaller debt-resolution effect, a plan for loan sales in the first half of 2027, a margin near 4.9% or better, and 2027 earnings guidance consistent with a return on equity in the high teens.
 
 ## The three most important thesis breakers
 
-1. Delinquent loans rise above 4.5% of loans in repayment and 2027 charge-off guidance moves above $450 million, taking the return on equity toward 18%.
-2. The federal loan changes fail to lift originations: full-year 2026 growth below 5% and no acceleration in 2027.
-3. The loan sale market closes or reprices: gains below 3% of loans sold, or KKR buys less than its $2 billion minimum, which would leave capital trapped on the balance sheet and slow the buybacks.
+1. 2027 charge-off guidance above $450 million, or delinquencies above 4.5% of loans in repayment.
+2. No loan sale in the first half of 2027, or premiums below 2%, which would lock capital on the balance sheet.
+3. A policy change that hits private student lending, such as rate caps or easier discharge in bankruptcy.
 
 ## Stress test and independent check
 
-I recomputed the residual income model, the sensitivity grid, both secondary values, the triangulation, the reverse valuation, the price to book history and the margin of safety in a separate script. Reported inputs were checked against the second-quarter 2026 release and its financial tables, the 2025 annual results release, the second-quarter call summary and the June conference coverage. The price is the October 13, 2026 close from stockanalysis.com.
+I wrote a second calculation from the table of inputs, with end-of-year discounting shifted half a year instead of the mid-year factors of the first model. It gives $9.63, $18.70 and $25.54. That confirms the arithmetic, not the assumptions. Reported figures were checked against the third-quarter 10-Q, the October 22, 2026 earnings release, the 2025 annual results release and the third-quarter call. The price is the December 17, 2026 close from stockanalysis.com.
 
-| Robustness check (Base case) | Triangulated value | Versus $22.70 |
+| Robustness test (residual income) | Value per share | Versus $14.82 |
 | --- | --- | --- |
-| Triangulated Base | $25.40 | +11.9% |
-| Cost of equity 11% and 13% | $27.47 and $23.75 | +21.0% and +4.6% |
-| Terminal return on equity 17% and 23% | $23.46 and $27.35 | +3.3% and +20.5% |
-| Flat 22% return on equity, no loan sale gains | $24.27 | +6.9% |
-| Flat 20% return on equity | $21.76 | -4.1% |
-| Consensus-like path, 28% to 30%, terminal 22% | $27.79 | +22.4% |
-| Outstanding instead of diluted shares | $25.73 | +13.3% |
-| Forward earnings at 6x and 10x | $23.51 and $27.30 | +3.6% and +20.2% |
-| Most generous combination: terminal 23%, 11% cost of equity, 10x | $31.64 | +39.4% |
+| Base | $18.70 | +26.2% |
+| Cost of equity 11% / 13% | $21.02 / $16.83 | +41.9% / +13.6% |
+| Textbook cost of equity 9.6% | $25.42 | +71.5% |
+| Terminal return on equity 14% / 20% | $16.00 / $21.40 | +8.0% / +44.4% |
+| Year 1 return on equity 12% instead of 17.5% | $18.13 | +22.3% |
+| Flat 15% return on equity forever | $15.02 | +1.3% |
+| Terminal growth 2% / 4% | $18.25 / $19.26 | +23.2% / +30.0% |
+| Outstanding instead of diluted shares | $18.95 | +27.9% |
+| Most generous: Bull path, 20% terminal, 11% cost of equity | $26.44 | +78.4% |
 
-Only one test puts the value below the price: a permanent 20% return on equity, which is what the market already assumes. Everything else lands between 3% and 40% above $22.70. The result is consistently positive but rarely large, and the two most important inputs, the terminal return and the cost of equity, are both mine.
+Only a permanent return on equity near 15% brings the value down to the price, which is roughly what the market already assumes. The most generous combination would put the maximum buy price at about $15.20, just above today's price, but it needs Bull returns and a lower cost of equity at the same time. My estimates are the return on equity path, the cost of equity, the diluted share add-on, the sale premium in the independent check and the normalized year.
 
-The strongest counter-thesis, for the bulls: this is a franchise that has earned more than 30% on equity for three straight years, that just got a federal policy change pushing billions of dollars of demand its way, and that is shrinking its share count by 6% a year, priced at 7 times earnings and the lowest multiple of tangible book in at least five years. My own consensus-like case gives $27.79. The response is about timing. Every one of those advantages is visible only after the peak season, the debt-resolution charge-offs and the second partnership are resolved, and all three report within the next two quarters. At a 45% required margin, being early costs less than being wrong.
+The strongest case against my value: 2023 to 2025 returns were inflated by premiums that are gone, and the credit problem is an early sign of deeper trouble as borrowers with larger graduate balances enter repayment. A flat 14% to 15% return on equity gives $13.67 to $15.02, right around today's price. My answer is that the Base already uses 2026 premiums, not 2025 ones, and the reserve already covers 5.89% of lifetime losses. But that case is the reason this is a hold and not a buy.
 
-Main data limits: the net charge-off rate as a percentage of loans in repayment for the second quarter was not published in the release, so I use dollar amounts. The 30-day definition of the delinquency figure is not stated. Year-end share counts for the price to book history are derived from market value and price. The return on equity paths, the cost of equity, the multiples and the 2025 return without sale gains are my estimates.
+Against October, my Base fell from $25.40 to $18.70. Dropping the forward earnings weighting added $0.08, the third-quarter loss, buybacks and dividends cut starting book value per share and took $2.08, mid-year discounting added $0.73, the lower return path for years 1 to 5 took $2.73 and the lower terminal return took $2.70.
 
-## Final verdict: hold at $22.70
+## Final verdict: hold at $14.82, watchlist for new money
 
-Sallie Mae is a highly profitable lender with a disciplined capital return and a new tailwind from federal loan limits, and the market prices it as if its return on equity drops to about 20% for good. That discount is not foolish. It reflects credit losses that are rising, a margin at its low point for the year and profits that lean on selling loans to private credit buyers.
+Sallie Mae is worth $18.70 a share on my Base case, with scenarios from $9.63 to $25.54 and an independent loan-sale check that lands at $18.34. The shares are cheaper than at any quarter-end in five years, and the market now prices a 15% return on equity. That is cheap, but not cheap enough for a lender whose credit problem and sale market both have to come right in 2027.
 
-**Verdict: HOLD at $22.70, watchlist for new money. Triangulated Base value $25.40, upside 11.9%, Confidence C (16/25), required margin of safety 45%, maximum buy price $13.97.**
+**Verdict: HOLD at $14.82, watchlist for new money. Base value $18.70, upside 26.2%, Confidence C (16.25/25), required margin of safety 42.5%, maximum buy price $10.75.**
 
-The main risk to this verdict is a third quarter that brings the margin back near 5%, originations up double digits and charge-offs inside guidance, which would put the consensus-like $27.79 within reach. The best borrowers going bad is a strange problem to have. Until it shrinks, expect the market to keep pricing Sallie Mae like an ordinary lender.
+In October the gap between the price and my buy zone was $8.73. It is now $4.07. The price fell $7.88; my lower value took back $3.22 of that.
+
+## Analysis history
+
+| Date | Price | Verdict | Base value | Maximum buy price |
+| --- | --- | --- | --- | --- |
+| December 17, 2026 | $14.82 | Hold | $18.70 | $10.75 |
+| [October 14, 2026](https://stockanalyza.com/analysis/slm/2026-10-14/) | $22.70 | Hold | $25.40 | $13.97 |
+
+The October maximum buy price used a 45% margin of safety including two 5-point surcharges, which my current method no longer applies. The Base fell because of the third-quarter results and guidance, not because of the change in method.
 
 ## More analyses on Patreon
 
@@ -284,10 +327,10 @@ This analysis is free. Premium members get every in-depth analysis, the full arc
 
 ## Sources
 
-Primary sources include Sallie Mae's [second-quarter 2026 earnings release](https://www.salliemae.com/content/dam/slm/writtencontent/Reports/investors/2Q26_Sallie_Mae_Earnings_Release.pdf) and the [8-K exhibit of July 23, 2026](https://www.sec.gov/Archives/edgar/data/0001032033/000103203326000041/slm072326ex991.htm), the [fourth-quarter and full-year 2025 earnings release](https://www.salliemae.com/content/dam/slm/writtencontent/Reports/investors/SLM-Corp_Q4-and-Full-Year-2025-Earnings-Release.pdf) (2025 results, original 2026 guidance, capital ratios) and the [KKR partnership release of November 12, 2025](https://news.salliemae.com/news-releases/news-releases-details/2025/Sallie-Mae-Launches-Private-Credit-Strategic-Partnership-with-KKR/default.aspx). Capital ratios, buyback details, originations and the margin outlook for the second quarter come from a [summary of the July 23, 2026 earnings call](https://www.marketbeat.com/instant-alerts/slm-q2-earnings-call-highlights-2026-07-23/). The June 2026 conference remarks on debt-resolution firms are from [Zacks via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/sallie-mae-stock-tumbles-7-192400614.html). Federal loan limit changes are summarized from the [University of Delaware financial aid office](https://www.udel.edu/students/student-financial-services/ob3/). The October 22 report date is from [the company's announcement](https://www.stocktitan.net/news/SLM/sallie-mae-to-release-third-quarter-financial-1so9rgbb7sw3.html). The closing price, dividend dates and year-end prices come from [stockanalysis.com](https://stockanalysis.com/stocks/slm/). Annual statements and earnings per share consensus come from a data provider via [Bigdata.com](https://bigdata.com). Broker price targets and ratings are not used.
+Primary sources include Sallie Mae's [third-quarter 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/0001032033/000103203326000052/slm-20260930.htm) (balance sheet, capital ratios, loan sales, deposits, borrowings, shares), the [8-K exhibit of October 22, 2026](https://www.sec.gov/Archives/edgar/data/0001032033/000103203326000051/slm102226ex991.htm) (results and revised guidance), the [fourth-quarter and full-year 2025 earnings release](https://www.salliemae.com/content/dam/slm/writtencontent/Reports/investors/SLM-Corp_Q4-and-Full-Year-2025-Earnings-Release.pdf), the [KKR partnership release](https://news.salliemae.com/news-releases/news-releases-details/2025/Sallie-Mae-Launches-Private-Credit-Strategic-Partnership-with-KKR/default.aspx), the third-quarter 2026 earnings call and the November 17, 2026 TD Cowen conference remarks as reported in transcripts, SEC Form 4 filings, FRED Treasury yields and Damodaran's December 2026 equity risk premium. Price history and price to book history are from stockanalysis.com.
 
-The reference market price is the regular session close of $22.70 on October 13, 2026. Balance sheet figures are as of June 30, 2026. Values per share use 190.4 million diluted shares. Return on equity paths, scenario values, multiples and robustness tests are analytical estimates, not company guidance.
+The reference market price is the regular session close of $14.82 on December 17, 2026. Balance sheet figures are as of September 30, 2026 unless stated.
 
-**Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Sallie Mae is exposed to consumer credit losses, interest rate and funding costs, changes in federal student aid and consumer finance regulation, and the market for loan sales, and the dividend and buybacks are not guaranteed. Investors can lose part or all of their invested capital.
+**Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Values are estimates, not forecasts or trading instructions. SLM Corporation is exposed to student loan credit losses, federal education policy, deposit and capital market funding, the market for loan sales and valuation risk. Investors can lose part or all of their invested capital.
 
-Method: Master Investment Analysis Framework v3.3. Approach: Residual income on common equity after preferred stock, with a forward earnings cross-check and the stock's own price to tangible book history. Confidence: C/16. Open data gaps: the quarterly charge-off rate, the delinquency bucket definition and peer multiples.
+Method: Master Investment Analysis Framework v4.6.1. Approach: common book equity after preferred stock plus the value of returns above a 12% cost of equity, with return on equity of 17.5% recovering to 20% and fading to 17%, checked against the value of the loan book at prices observed in 2026 loan sales. Confidence: C/16.25. Data checks: passed with warnings. Open data gaps: fourth-quarter 2026 buybacks and options market data.
