@@ -1,0 +1,20 @@
+{
+ "ticker": "RH",
+ "slug": "rh",
+ "name": "RH (RH)",
+ "company": "RH",
+ "companyShort": "RH",
+ "date": "2026-12-17",
+ "order": 325,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $59.01, do not add",
+ "price": "$59.01",
+ "base": "$30.89",
+ "upside": "-47.7",
+ "upsideText": "-47.7%",
+ "maxBuy": "$13.90",
+ "teaser": "Screeners show RH at 17 times earnings. The balance sheet shows shareholders owning the last quarter of a $4.2 billion company, with $2.4 billion of loans due in October 2028.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $0, base $30.89, bull $135.22, current price $59.01, buy zone at or below $13.90\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"0\" data-to=\"135.22\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"13.90\"></span>\n        <span class=\"ruler-tick\" data-value=\"0\"></span>\n        <span class=\"ruler-tick\" data-value=\"30.89\"></span>\n        <span class=\"ruler-tick\" data-value=\"135.22\"></span>\n        <span class=\"ruler-price\" data-value=\"59.01\"><span>Price $59.01</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"0\">Bear<b>$0</b></span>\n        <span data-value=\"30.89\">Base<b>$30.89</b></span>\n        <span data-value=\"135.22\">Bull<b>$135.22</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $13.90.</figcaption>\n    </figure>",
+ "llms": "RH sells luxury furniture and home furnishings through Design Galleries in the US and Europe and is highly exposed to the housing market. After its third guidance cut of 2026 and with $2.38 billion of term loans due in October 2028 plus $903 million of finance leases, the equity is about a quarter of enterprise value. Cash flow model to fiscal 2031 with margins recovering to 12%, cross-checked with normalized earnings power. Bear $0, Base $30.89, Bull $135.22. Verdict Hold at $59.01, do not add, maximum buy price $13.90."
+}
