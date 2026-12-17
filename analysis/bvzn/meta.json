@@ -1,0 +1,20 @@
+{
+  "ticker": "BVZN",
+  "slug": "bvzn",
+  "name": "BVZ Holding (BVZN)",
+  "company": "BVZ Holding AG",
+  "companyShort": "BVZ Holding",
+  "date": "2026-12-17",
+  "order": 328,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at CHF 1,400, watchlist for new money",
+  "price": "CHF 1,400",
+  "base": "CHF 1,541",
+  "upside": "10.1",
+  "upsideText": "+10.1%",
+  "maxBuy": "CHF 886",
+  "teaser": "The Gornergrat railway earned 58% of BVZ's 2025 profit, yet the whole group trades at about book value. Base CHF 1,541, maximum buy CHF 886.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear CHF 948, base CHF 1,541, bull CHF 2,159, current price CHF 1,400, buy zone at or below CHF 886\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"948\" data-to=\"2159\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"886\"></span>\n        <span class=\"ruler-tick\" data-value=\"948\"></span>\n        <span class=\"ruler-tick\" data-value=\"1541\"></span>\n        <span class=\"ruler-tick\" data-value=\"2159\"></span>\n        <span class=\"ruler-price\" data-value=\"1400\"><span>Price CHF 1,400</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"948\">Bear<b>CHF 948</b></span>\n        <span data-value=\"1541\">Base<b>CHF 1,541</b></span>\n        <span data-value=\"2159\">Bull<b>CHF 2,159</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below CHF 886.</figcaption>\n    </figure>",
+  "llms": "BVZ Holding owns the Gornergrat railway above Zermatt and 75% of the operator of the Matterhorn Gotthard Bahn (regional transport, Furka car shuttle, Glacier Express with Rhaetian Railway), plus property, in Switzerland. Valued on book equity plus returns above a 9.0% cost of equity (reference 7.59%), with return on equity of 10.5% fading to 9%, cross-checked with a sum of the parts by business line. Net debt CHF 309 million, mostly federally guaranteed train financing. Bear CHF 948, Base CHF 1,541, Bull CHF 2,159. Verdict hold at CHF 1,400, watchlist for new money; maximum buy price CHF 886."
+}
