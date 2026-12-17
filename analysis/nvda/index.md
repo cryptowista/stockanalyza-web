@@ -20,7 +20,7 @@ My Base value is $108.09 a share, 12% below the price, built on one ordinary slo
 - Dividend: $0.25 a quarter, a 0.8% yield
 - Business quality: 67.5/100
 - Valuation score: 5/100
-- Confidence: 11.5/25, grade D
+- Confidence: 11.25/25, grade D
 
 In the quarter to October 25, Nvidia's revenue more than doubled. In the ten weeks after October 6, its share price nearly halved. Screeners now show a company earning $77.5 billion of operating profit in three months at about 13 times trailing earnings, below any of its fiscal year-end multiples of the last five years. The multiple is low for a plain reason: the earnings sit at what is very likely the top of a spending cycle, with a 67% operating margin.
 
@@ -160,12 +160,12 @@ A price above the central value and a Bear case 60% lower leave almost nothing; 
 
 | Component | Points |
 | --- | --- |
-| Historical data and sources | 3/5 |
-| Accounting and ownership claims | 1.5/5 |
-| Evidence for the forecast | 2/5 |
+| Historical data and sources | 3.75/5 |
+| Accounting and ownership claims | 1.25/5 |
+| Evidence for the forecast | 1.25/5 |
 | Model construction | 2.5/5 |
 | Independent challenge | 2.5/5 |
-| Total | 11.5/25, grade D |
+| Total | 11.25/25, grade D |
 
 The figures come from the 10-Q filed on December 9 and the November 17 results, so the history is solid. The accounting component is low because controls are formally not effective, the guarantees are valued with unobservable inputs and the private stakes are carried at funding-round prices. The forecast depends on a cycle nobody can date.
 
@@ -235,4 +235,4 @@ The reference market price is $123.28, the Nasdaq close on December 16, 2026. Ba
 
 **Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Values are estimates, not forecasts or trading instructions. NVIDIA is exposed to cyclical demand for AI data center equipment, customer concentration, export controls, competition from custom chips, guarantees and commitments to partners, ongoing investigations and litigation, weaknesses in internal control and valuation risk. Investors can lose part or all of their invested capital.
 
-Method: Master Investment Analysis Framework v4.6.1. Approach: cash flow of the operating business from October 2026 through one full spending cycle to fiscal 2036, with revenue falling 20% in fiscal 2030 and operating margins settling near 49%, plus cash, bonds and stakes in other companies, less debt, fines and expected guarantee losses, cross-checked with normalized earnings power. Confidence: D/11.5. Data checks: passed with warnings. Conditional research only. Open data gaps: possible export fines, the value of private stakes, and losses under guarantees.
+Method: Master Investment Analysis Framework v4.6.1. Approach: cash flow of the operating business from October 2026 through one full spending cycle to fiscal 2036, with revenue falling 20% in fiscal 2030 and operating margins settling near 49%, plus cash, bonds and stakes in other companies, less debt, fines and expected guarantee losses, cross-checked with normalized earnings power. Confidence: D/11.25. Data checks: passed with warnings. Conditional research only. Open data gaps: possible export fines, the value of private stakes, and losses under guarantees.
