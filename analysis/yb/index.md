@@ -1,29 +1,29 @@
 <!-- Markdown version of https://stockanalyza.com/analysis/yb/ -->
 
-# Yuanbao at $12.77: a cash pile the shareholders do not control
+# Yuanbao at $11.98: a cash pile the shareholders do not control
 
-Yuanbao Inc. (YB), NASDAQ. Published December 17, 2026. Price as of the December 16, 2026 regular session close: $12.77 per ADS. Latest results: third quarter of 2026, to September 30, 2026, released before the market opened on December 17.
+Yuanbao Inc. (YB), NASDAQ. Published December 17, 2026. Price as of the December 17, 2026 regular session close: $11.98 per ADS. Latest results: third quarter of 2026, to September 30, 2026, released before the market opened on December 17.
 
-## Verdict: HOLD at $12.77, watchlist for new money
+## Verdict: BUY at $11.98, below my maximum buy price of $12.14
 
-My Base value is $26.97 per ADS, more than twice the price, even though it counts only the profit that is paid out plus half of the cash the company keeps, recovered in ten years. Confidence grade D requires a 55% margin of safety, so my maximum buy price is $12.14. The ADS traded around $11.86 on the morning after the results; this article uses the December 16 close.
+My Base value is $26.97 per ADS, more than twice the price, even though it counts only the profit that is paid out plus half of the cash the company keeps, recovered in ten years. Confidence grade D requires a 55% margin of safety, so my maximum buy price is $12.14. The ADS closed at $11.98 on the day of the results, 6% below the previous close.
 
 - Bear value: $6.92
 - Base value: $26.97
 - Bull value: $63.00
-- Upside to base value: +111.2%
+- Upside to base value: +125.1%
 - Maximum buy price: $12.14 (up to $15.51 if confidence were one grade higher)
 - Required margin of safety: 55%
-- Market value: About $605 million for 47.4 million ADS on a diluted basis
+- Market value: About $567 million for 47.4 million ADS on a diluted basis
 - Cash and debt: RMB5.32 billion ($794 million) of cash and short-term investments, no debt, on September 30, 2026
-- Dividend: $1.26 per ADS paid in July 2026, 9.9% of the price
+- Dividend: $1.26 per ADS paid in July 2026, 10.5% of the price
 - Business quality: 56/100
 - Valuation score: 65/100
 - Confidence: 12.5/25, grade D
 
-At $12.77, Yuanbao's ADS add up to about $605 million on a diluted basis. On September 30 the company held $794 million of cash and short-term investments and owed $282 million in total liabilities, none of it debt. Subtract one from the other and the market is paying about $93 million for an insurance distribution business that earned $237 million in the last twelve months.
+At $11.98, Yuanbao's ADS add up to about $567 million on a diluted basis. On September 30 the company held $794 million of cash and short-term investments and owed $282 million in total liabilities, none of it debt. Subtract one from the other and the market is paying about $56 million for an insurance distribution business that earned $237 million in the last twelve months.
 
-Prices like that are rarely an accident. The cash sits in mainland China, the founder controls 90.6% of the votes, regulators have spent the autumn rewriting the rules for selling health insurance online, and the third quarter showed the core business almost stalling. My Base value of $26.97 per ADS already assumes that shareholders see only part of the cash. My Bear case is $6.92, my Bull case $63.00, and with a D confidence grade I would buy at or below $12.14.
+Prices like that are rarely an accident. The cash sits in mainland China, the founder controls 90.6% of the votes, regulators have spent the autumn rewriting the rules for selling health insurance online, and the third quarter showed the core business almost stalling. My Base value of $26.97 per ADS already assumes that shareholders see only part of the cash. My Bear case is $6.92, my Bull case $63.00, and with a D confidence grade At $11.98 the price is below my maximum buy price of $12.14, so the verdict is Buy, sized for a holding whose cash sits outside the shareholders' reach.
 
 Valuation route: an asset-light online insurance distributor with Chinese operations held through a contractual structure, valued on what reaches ADS holders: dividends and buybacks after a 10% withholding tax, plus a partial, delayed recovery of retained cash. Cross-checked with a multiple of operating profit plus a discounted share of today's cash.
 
@@ -97,11 +97,11 @@ That is 31% above the primary method. The gap is almost all in the operating bus
 
 ## History and growth checks
 
-Yuanbao has traded for only 19 months, too short for a meaningful history of valuation multiples. Over the last twelve months the ADS traded between $10.20 and $21.65. At $12.77 the trailing price to earnings ratio is about 2.6 on my diluted count. A growth-adjusted P/E means little when the core business grew 5% last quarter and the outlook is a regulatory question.
+Yuanbao has traded for only 19 months, too short for a meaningful history of valuation multiples. Over the last twelve months the ADS traded between $10.20 and $21.65. At $11.98 the trailing price to earnings ratio is about 2.4 on my diluted count. A growth-adjusted P/E means little when the core business grew 5% last quarter and the outlook is a regulatory question.
 
 ## What is the market already pricing in?
 
-Keep my Base payout and cash recovery and solve for the margin: $12.77 needs a long-run operating margin of about 10.9%, lower than my Bear case margin of 12% and a third of what the company earned this year. Keep my margins instead and the price needs 2027 revenue to fall 59%. A third reading needs no business damage at all: Base operations with a payout of 28% and none of the retained cash ever reaching shareholders. That last one is close to what the company did in its first year as a public company, which is why I do not call the market irrational. The price is a bet that the cash stays in China.
+Keep my Base payout and cash recovery and solve for the margin: $11.98 needs a long-run operating margin of about 10.0%, lower than my Bear case margin of 12% and a third of what the company earned this year. Keep my margins instead and the price needs 2027 revenue to fall 62%. A third reading needs no business damage at all: Base operations with a payout of 27% and none of the retained cash ever reaching shareholders. That last one is close to what the company did in its first year as a public company, which is why I do not call the market irrational. The price is a bet that the cash stays in China.
 
 ## Bear, base and bull scenarios
 
@@ -115,11 +115,11 @@ The Bear case combines both fears: the new rules cut revenue by 30% in 2027 and 
 
 ## How the buy price is set
 
-My confidence grade is D, which requires a 55% margin of safety: $26.97 times 0.45 gives $12.14. The grade sits close to the line. If the evidence for my forecast were judged one step stronger, the total would reach 13.75, grade C, with a 42.5% margin of safety and a buy price of $15.51. When a grade is contested, I use the lower limit. At $12.77 the price is 5% above it; at Thursday morning's $11.86 it would be just below.
+My confidence grade is D, which requires a 55% margin of safety: $26.97 times 0.45 gives $12.14. The grade sits close to the line. If the evidence for my forecast were judged one step stronger, the total would reach 13.75, grade C, with a 42.5% margin of safety and a buy price of $15.51. When a grade is contested, I use the lower limit. At $11.98 the price is below it, so the verdict is Buy.
 
 ## Dividend
 
-The July 2026 dividend of $1.26 per ADS is a 9.9% yield at $12.77, and it was covered about four times by 2025 operating cash flow (my arithmetic; capital spending is small but not separately disclosed). It is not a promise. The company has not set a payout policy or an amount for 2027, and dividends from China carry the 10% withholding tax before they reach the parent.
+The July 2026 dividend of $1.26 per ADS is a 10.5% yield at $11.98, and it was covered about four times by 2025 operating cash flow (my arithmetic; capital spending is small but not separately disclosed). It is not a promise. The company has not set a payout policy or an amount for 2027, and dividends from China carry the 10% withholding tax before they reach the parent.
 
 ## Reasons to own
 
@@ -152,8 +152,8 @@ The business needs almost no capital, so returns on what it does use are very hi
 
 | Valuation score | Points |
 | --- | --- |
-| Discount to central value, 52.7% (out of 50) | 50 |
-| Price versus the Bear value, -45.8% (out of 30) | 0 |
+| Discount to central value, 55.6% (out of 50) | 50 |
+| Price versus the Bear value, -42.2% (out of 30) | 0 |
 | Expectations built into the price (out of 20) | 15 |
 | Total | 65/100 |
 
@@ -219,11 +219,11 @@ I wrote a second calculation from the table of inputs, with its own growth list,
 | Withholding tax 5% instead of 10% | $26.41 |
 | Basic instead of diluted ADS count | $26.58 |
 
-My estimates are the 2027 revenue decline, the margin path, the tax rate, the payout, the cash recovery, the fourth-quarter profit of RMB430 million and the split of buybacks before and after September 30. The strongest case against my value is not in this table: if the founder never pays out more than he did this year and the cash simply accumulates, the ADS holder owns a 28% payout and nothing else, and the price is roughly fair.
+My estimates are the 2027 revenue decline, the margin path, the tax rate, the payout, the cash recovery, the fourth-quarter profit of RMB430 million and the split of buybacks before and after September 30. The strongest case against my value is not in this table: if the founder never pays out more than he did this year and the cash simply accumulates, the ADS holder owns a 27% payout and nothing else, and the price is roughly fair.
 
-## Final verdict: hold at $12.77, watchlist for new money
+## Final verdict: buy at $11.98
 
-Yuanbao is worth $26.97 per ADS on my Base case, with scenarios from $6.92 to $63.00. The discount is real, but so are the reasons for it, and my value already pays for them only partly. I would buy at or below $12.14. The two things that would change my mind are a payout policy in writing and two quarters of system service fees that hold up under the new rules.
+Yuanbao is worth $26.97 per ADS on my Base case, with scenarios from $6.92 to $63.00. The discount is real, but so are the reasons for it, and my value already pays for them only partly. At $11.98 the price is below my maximum buy price of $12.14, so the verdict is Buy, sized for a holding whose cash sits outside the shareholders' reach. The two things that would change my mind are a payout policy in writing and two quarters of system service fees that hold up under the new rules.
 
 Yuanbao sells protection against a large bill that may arrive later. What its ADS holders need is the opposite product: a policy that pays out on schedule.
 
@@ -235,7 +235,7 @@ This analysis is free. Premium members get every in-depth analysis, the full arc
 
 Primary sources are Yuanbao's unaudited results for the third quarter of 2026 (December 17, 2026), including the balance sheet, income statement and share counts, its results for the fourth quarter and full year 2025 (March 18, 2026) and its annual report on Form 20-F for 2025 (ownership and share classes). Comments on regulation, dividends and buybacks are from the third-quarter earnings call as summarized by Investing.com, and first-quarter 2026 segment figures from The Motley Fool's call summary. The draft internet insurance notice and the withholding tax on onshore cash are from an investor write-up of a call with the finance chief (November 2026) citing Chinese press. Insider filings and sale notices are from the SEC's EDGAR lists for Yuanbao. Price history and annual figures are from StockAnalysis. The 10-year Treasury yield is from FRED (December 14, 2026); beta, the equity risk premium and China's country risk premium are from Aswath Damodaran's data (January and December 2026).
 
-The reference market price is $12.77, the Nasdaq close on December 16, 2026. Balance sheet figures are as of September 30, 2026. RMB amounts are converted at RMB6.7045 per US dollar, the rate the company used.
+The reference market price is $11.98, the Nasdaq close on December 17, 2026. Balance sheet figures are as of September 30, 2026. RMB amounts are converted at RMB6.7045 per US dollar, the rate the company used.
 
 **Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Values are estimates, not forecasts or trading instructions. Yuanbao is exposed to Chinese insurance regulation, a contractual ownership structure for its Chinese operations, cash held in China and taxed when paid out, a controlling shareholder, currency risk, the risk of losing its US listing, low trading volume and valuation risk. Investors can lose part or all of their invested capital.
 
