@@ -104,7 +104,7 @@ The stock trades at 1.14 times its September book value of $73.89 a share, but b
 
 ## What is the market already pricing in?
 
-At $84.56 the market values the company at $2.96 billion, of which $1.42 billion is cash. Keep everything else in my Base case and solve for 2027: the price needs rates about $37,500 a day lower than mine next year, roughly $57,500 for Suezmaxes and $37,500 for Aframaxes, close to where they were in the fourth quarter of 2025. In other words, the market expects most of this year's boom to be gone within a few months.
+At $84.56 the market values the company at $2.96 billion, of which $1.42 billion is cash. Keep the fourth quarter, the long-run rates and everything else in my Base case, lower 2027 and let 2028 fall by half as much: the price needs rates about $37,500 a day lower than mine next year, roughly $57,500 for Suezmaxes and $37,500 for Aframaxes, and about $18,750 lower in 2028, close to where they were in the fourth quarter of 2025. In other words, the market expects most of this year's boom to be gone within a few months.
 
 ## Bear, base and bull scenarios
 
