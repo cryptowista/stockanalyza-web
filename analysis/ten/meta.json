@@ -1,0 +1,20 @@
+{
+  "ticker": "TEN",
+  "slug": "ten",
+  "name": "TEN Ltd. (TEN)",
+  "company": "TEN Ltd. (Tsakos Energy Navigation)",
+  "companyShort": "TEN (Tsakos)",
+  "date": "2026-12-16",
+  "order": 322,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $42.55, watchlist for new money",
+  "price": "$42.55",
+  "base": "$70.31",
+  "upside": "65.2",
+  "upsideText": "+65.2%",
+  "maxBuy": "$26.22",
+  "teaser": "TEN says its fleet is worth 5.7 billion dollars; the share price implies less than half that. On earnings that fade to normal, the stock is cheap but leveraged. Hold at $42.55, buy at or below $26.22.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $21.24, base $70.31, bull $103.41, current price $42.55, buy zone at or below $26.22\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"21.24\" data-to=\"103.41\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"26.22\"></span>\n        <span class=\"ruler-tick\" data-value=\"21.24\"></span>\n        <span class=\"ruler-tick\" data-value=\"70.31\"></span>\n        <span class=\"ruler-tick\" data-value=\"103.41\"></span>\n        <span class=\"ruler-price\" data-value=\"42.55\"><span>Price $42.55</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"21.24\">Bear<b>$21.24</b></span>\n        <span data-value=\"70.31\">Base<b>$70.31</b></span>\n        <span data-value=\"103.41\">Bull<b>$103.41</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $26.22.</figcaption>\n    </figure>",
+  "llms": "TEN Ltd, formerly Tsakos Energy Navigation, owns 61 crude, product, shuttle and LNG tankers, mostly on time charters, with 2.16 billion dollars of debt, 287 million dollars of preferred shares and a 20-ship newbuilding program. The company values its fleet at about 5.7 billion dollars; the share price implies about 2.6 billion. Bear $21.24, Base $70.31, Bull $103.41. Verdict Hold at $42.55, maximum buy price $26.22."
+}
