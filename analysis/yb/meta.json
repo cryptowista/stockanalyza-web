@@ -1,0 +1,20 @@
+{
+  "ticker": "YB",
+  "slug": "yb",
+  "name": "Yuanbao (YB)",
+  "company": "Yuanbao Inc.",
+  "companyShort": "Yuanbao",
+  "date": "2026-12-17",
+  "order": 327,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $12.77, watchlist for new money",
+  "price": "$12.77",
+  "base": "$26.97",
+  "upside": "111.2",
+  "upsideText": "+111.2%",
+  "maxBuy": "$12.14",
+  "teaser": "Cash minus all liabilities covers most of the $12.77 price, but the cash is in China and the founder decides the payout. Base $26.97, maximum buy $12.14.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $6.92, base $26.97, bull $63.00, current price $12.77, buy zone at or below $12.14\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6.92\" data-to=\"63.00\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"12.14\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.92\"></span>\n        <span class=\"ruler-tick\" data-value=\"26.97\"></span>\n        <span class=\"ruler-tick\" data-value=\"63.00\"></span>\n        <span class=\"ruler-price\" data-value=\"12.77\"><span>Price $12.77</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6.92\">Bear<b>$6.92</b></span>\n        <span data-value=\"26.97\">Base<b>$26.97</b></span>\n        <span data-value=\"63.00\">Bull<b>$63.00</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $12.14.</figcaption>\n    </figure>",
+  "llms": "Yuanbao Inc. (YB) is a Beijing-based online insurance distributor listed on Nasdaq through ADS (1 ADS = 6 Class A shares). Valued on dividends and buybacks reaching ADS holders after a 10% Chinese withholding tax plus a partial recovery of retained cash, cross-checked with a low earnings multiple plus discounted cash. Q3 2026 core revenue grew 5% as new insurance rules arrived; the founder controls 90.6% of votes. Bear $6.92, Base $26.97, Bull $63.00. Verdict Hold at $12.77 (watchlist for new money), maximum buy price $12.14 per ADS."
+}
