@@ -1,0 +1,20 @@
+{
+  "ticker": "GDEV",
+  "slug": "gdev",
+  "name": "GDEV (GDEV)",
+  "company": "GDEV Inc.",
+  "companyShort": "GDEV",
+  "date": "2026-12-17",
+  "order": 329,
+  "verdict": "buy",
+  "verdictLabel": "Buy",
+  "call": "<span class=\"call\">Buy</span> at $6.27, below my maximum buy price of $6.48",
+  "price": "$6.27",
+  "base": "$14.41",
+  "upside": "129.8",
+  "upsideText": "+129.8%",
+  "maxBuy": "$6.48",
+  "teaser": "At $6.27 the market values Hero Wars below zero once cash and studio stakes are counted. Bookings are falling 19%, so the bet is on the cash. Base $14.41, maximum buy $6.48.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $6.46, base $14.41, bull $23.64, current price $6.27, buy zone at or below $6.48\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6.46\" data-to=\"23.64\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"6.48\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.46\"></span>\n        <span class=\"ruler-tick\" data-value=\"14.41\"></span>\n        <span class=\"ruler-tick\" data-value=\"23.64\"></span>\n        <span class=\"ruler-price\" data-value=\"6.27\"><span>Price $6.27</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6.46\">Bear<b>$6.46</b></span>\n        <span data-value=\"14.41\">Base<b>$14.41</b></span>\n        <span data-value=\"23.64\">Bull<b>$23.64</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $6.48.</figcaption>\n    </figure>",
+  "llms": "GDEV Inc. (GDEV), formerly Nexters, is a Nasdaq-listed game publisher whose Hero Wars franchise produced 93% of 2025 bookings. Valued on free cash flow from a declining game business ($20 million in 2027, shrinking 15% a year) plus $125.7 million of cash and investments and studio stakes, cross-checked with four times 2027 free cash flow plus the same balance sheet items. Bookings fell 19% in Q3 2026 while marketing rose 32%. Bear $6.46, Base $14.41, Bull $23.64. Verdict Buy at $6.27, below the maximum buy price of $6.48."
+}
