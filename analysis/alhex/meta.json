@@ -1,0 +1,20 @@
+{
+  "ticker": "ALHEX",
+  "slug": "alhex",
+  "name": "Hexaom (ALHEX)",
+  "company": "Hexaom S.A.",
+  "companyShort": "Hexaom",
+  "date": "2026-12-19",
+  "order": 331,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at €21.80, watchlist for new money",
+  "price": "€21.80",
+  "base": "€38.88",
+  "upside": "78.4",
+  "upsideText": "+78.4%",
+  "maxBuy": "€15.07",
+  "teaser": "Revenue is up 11% and net cash is half the market value, but house orders fell 10% and the cash record supports far less than my forecast.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €16.70, base €38.88, bull €57.39, current price €21.80, buy zone at or below €15.07\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"16.70\" data-to=\"57.39\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"15.07\"></span>\n        <span class=\"ruler-tick\" data-value=\"16.70\"></span>\n        <span class=\"ruler-tick\" data-value=\"38.88\"></span>\n        <span class=\"ruler-tick\" data-value=\"57.39\"></span>\n        <span class=\"ruler-price\" data-value=\"21.80\"><span>Price €21.80</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"16.70\">Bear<b>€16.70</b></span>\n        <span data-value=\"38.88\">Base<b>€38.88</b></span>\n        <span data-value=\"57.39\">Bull<b>€57.39</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €15.07.</figcaption>\n    </figure>",
+  "llms": "Hexaom is a French house builder (Euronext Growth Paris, ALHEX) with renovation, property development and land businesses. Valued with five years of cash flow before financing and a funded terminal value at 9%, challenged by the cash it actually produced in 2023 to 2025. Revenue grew 11.3% in the first nine months of 2026, but house orders fell 10.2% in units; net cash was EUR 71.0 million at June 30. Bear EUR 16.70, Base EUR 38.88, Bull EUR 57.39; historical cash method EUR 26.21. Verdict Hold at EUR 21.80 (December 18, 2026 close), watchlist for new money, maximum buy price EUR 15.07."
+}
