@@ -1,0 +1,20 @@
+{
+  "ticker": "SSD",
+  "slug": "ssd",
+  "name": "Simpson Manufacturing (SSD)",
+  "company": "Simpson Manufacturing Co., Inc.",
+  "companyShort": "Simpson Manufacturing",
+  "date": "2026-12-21",
+  "order": 336,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $181.88, do not add",
+  "price": "$181.88",
+  "base": "$123.51",
+  "upside": "-32.1",
+  "upsideText": "-32.1%",
+  "maxBuy": "$81.28",
+  "teaser": "A strong specification franchise priced for a 30% operating margin; it earned 19% to 22% over the last three years. Base $123.51, even Bull $154.18 sits below the price; buy at $81.28.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $79.23, base $123.51, bull $154.18, current price $181.88, buy zone at or below $81.28\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"79.23\" data-to=\"154.18\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"81.28\"></span>\n        <span class=\"ruler-tick\" data-value=\"79.23\"></span>\n        <span class=\"ruler-tick\" data-value=\"123.51\"></span>\n        <span class=\"ruler-tick\" data-value=\"154.18\"></span>\n        <span class=\"ruler-price\" data-value=\"181.88\"><span>Price $181.88</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"79.23\">Bear<b>$79.23</b></span>\n        <span data-value=\"123.51\">Base<b>$123.51</b></span>\n        <span data-value=\"154.18\">Bull<b>$154.18</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $81.28.</figcaption>\n    </figure>",
+  "llms": "Simpson Manufacturing (NYSE: SSD) makes engineered wood and concrete connectors and anchoring systems under the Strong-Tie name, with North American and European segments, more cash than debt and a specification-based advantage with engineers. Valued with five years of free cash flow to the business and a growth-adjusted exit value at 10% from mid-year, checked against a capitalized stream of about $361 million a year of cash for shareholders ($148.35). Third-quarter 2026 sales grew 2.3% on price with flat volumes and operating profit rose only $0.3 million; Europe's gross margin fell to 36.1%. The price implies an operating margin near 30% against 19% to 22% over the last three years. Bear $79.23, Base $123.51, Bull $154.18. Verdict Hold at $181.88 (December 18, 2026 close), do not add, buy limits $81.28 to $103.84, maximum buy price $81.28."
+}
