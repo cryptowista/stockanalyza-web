@@ -1,0 +1,20 @@
+{
+  "ticker": "SIG",
+  "slug": "sig",
+  "name": "Signet Jewelers (SIG)",
+  "company": "Signet Jewelers Limited",
+  "companyShort": "Signet Jewelers",
+  "date": "2026-12-21",
+  "order": 335,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $99.15, watchlist for new money",
+  "price": "$99.15",
+  "base": "$129.51",
+  "upside": "30.6",
+  "upsideText": "+30.6%",
+  "maxBuy": "$69.08",
+  "teaser": "Operating profit doubled on tariff refunds while North America sold 10.1% fewer pieces, and a tenth of the value waits on holiday cash. Base $129.51, buy at $69.08.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $83.07, base $129.51, bull $163.69, current price $99.15, buy zone at or below $69.08\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"83.07\" data-to=\"163.69\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"69.08\"></span>\n        <span class=\"ruler-tick\" data-value=\"83.07\"></span>\n        <span class=\"ruler-tick\" data-value=\"129.51\"></span>\n        <span class=\"ruler-tick\" data-value=\"163.69\"></span>\n        <span class=\"ruler-price\" data-value=\"99.15\"><span>Price $99.15</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"83.07\">Bear<b>$83.07</b></span>\n        <span data-value=\"129.51\">Base<b>$129.51</b></span>\n        <span data-value=\"163.69\">Bull<b>$163.69</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $69.08.</figcaption>\n    </figure>",
+  "llms": "Signet Jewelers (NYSE: SIG) is a specialty jewelry retailer selling under the Kay, Zales and Jared names from about 2,500 leased stores, with service plans and third-party customer credit and no funded debt. Valued with five years of free cash flow to the business, rent as an operating cost and a growth-adjusted exit value at 9.8% from mid-year, checked against a capitalized stream of about $345 million a year of cash for shareholders ($120.15). Third-quarter fiscal 2027 operating profit doubled to $48.2 million, but $21.1 million of tariff refunds made up almost all of the gain, and North America units fell 10.1%. The valuation includes about $490 million of expected holiday cash; without it the Base is $116.45. Bear $83.07, Base $129.51, Bull $163.69. Verdict Hold at $99.15 (December 18, 2026 close), watchlist for new money, buy limits $69.08 to $78.56, maximum buy price $69.08."
+}
