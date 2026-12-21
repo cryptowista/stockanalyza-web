@@ -1,0 +1,20 @@
+{
+  "ticker": "AKSO",
+  "slug": "akso",
+  "name": "Aker Solutions (AKSO)",
+  "company": "Aker Solutions ASA",
+  "companyShort": "Aker Solutions",
+  "date": "2026-12-21",
+  "order": 333,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at NOK 36.70, watchlist for new money",
+  "price": "NOK 36.70",
+  "base": "NOK 48.57",
+  "upside": "32.3",
+  "upsideText": "+32.3%",
+  "maxBuy": "NOK 18.34",
+  "teaser": "NOK 69.3 billion of orders, only NOK 24 billion scheduled for 2027, and half the value sits in a joint venture Aker doesn't control. Base NOK 48.57, buy at NOK 18.34.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear NOK 24.09, base NOK 48.57, bull NOK 68.70, current price NOK 36.70, buy zone at or below NOK 18.34\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"24.09\" data-to=\"68.70\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"18.34\"></span>\n        <span class=\"ruler-tick\" data-value=\"24.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"48.57\"></span>\n        <span class=\"ruler-tick\" data-value=\"68.70\"></span>\n        <span class=\"ruler-price\" data-value=\"36.70\"><span>Price NOK 36.70</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"24.09\">Bear<b>NOK 24.09</b></span>\n        <span data-value=\"48.57\">Base<b>NOK 48.57</b></span>\n        <span data-value=\"68.70\">Bull<b>NOK 68.70</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below NOK 18.34.</figcaption>\n    </figure>",
+  "llms": "Aker Solutions (Oslo Børs: AKSO) is a Norwegian offshore engineering and services group (field development and life-cycle services) that owns 20% of the SLB OneSubsea joint venture. Valued with five years of operating cash flow after leases plus OneSubsea cash distributions at 10% from mid-year, checked against flat operations with the stake at book value (NOK 31.90). Backlog NOK 69.3 billion but only NOK 24 billion scheduled for 2027 against NOK 35 to 40 billion revenue guidance; the price implies a 2027 EBITDA margin of about 5.75%. Bear NOK 24.09, Base NOK 48.57, Bull NOK 68.70. Verdict Hold at NOK 36.70 (December 18, 2026 close), watchlist for new money, buy limits NOK 18.34 to NOK 35.32, maximum buy price NOK 18.34."
+}
