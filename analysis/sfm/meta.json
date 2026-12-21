@@ -1,0 +1,20 @@
+{
+  "ticker": "SFM",
+  "slug": "sfm",
+  "name": "Sprouts Farmers Market (SFM)",
+  "company": "Sprouts Farmers Market, Inc.",
+  "companyShort": "Sprouts Farmers Market",
+  "date": "2026-12-21",
+  "order": 334,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $47.43, watchlist for new money",
+  "price": "$47.43",
+  "base": "$70.55",
+  "upside": "48.7",
+  "upsideText": "+48.7%",
+  "maxBuy": "$28.73",
+  "teaser": "Capital spending above all of 2025 in nine months, transactions down 3.3%, and 79% of the value sits after 2031. Base $70.55, buy at $28.73.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $41.25, base $70.55, bull $98.58, current price $47.43, buy zone at or below $28.73\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"41.25\" data-to=\"98.58\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"28.73\"></span>\n        <span class=\"ruler-tick\" data-value=\"41.25\"></span>\n        <span class=\"ruler-tick\" data-value=\"70.55\"></span>\n        <span class=\"ruler-tick\" data-value=\"98.58\"></span>\n        <span class=\"ruler-price\" data-value=\"47.43\"><span>Price $47.43</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"41.25\">Bear<b>$41.25</b></span>\n        <span data-value=\"70.55\">Base<b>$70.55</b></span>\n        <span data-value=\"98.58\">Bull<b>$98.58</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $28.73.</figcaption>\n    </figure>",
+  "llms": "Sprouts Farmers Market (Nasdaq: SFM) is a US specialty grocer with about 500 leased stores focused on fresh produce, specialty diets and private label. Valued with five years of free cash flow to the business, rent as an operating cost and a justified exit value at 9% from mid-year, checked against a store-based cash capitalization with no excess return on growth ($49.96) and a frozen footprint ($42.88). Third-quarter 2026 transactions fell 3.3% and comparable sales 0.9% while nine-month capital spending exceeded all of 2025; the 2026 operating profit outlook was cut to about $605 million. Bear $41.25, Base $70.55, Bull $98.58. Verdict Hold at $47.43 (December 18, 2026 close), watchlist for new money, buy limits $28.73 to $44.04, maximum buy price $28.73."
+}
