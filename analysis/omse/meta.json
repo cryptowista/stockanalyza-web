@@ -1,0 +1,20 @@
+{
+  "ticker": "OMSE",
+  "slug": "omse",
+  "name": "OMS Energy Technologies (OMSE)",
+  "company": "OMS Energy Technologies Inc.",
+  "companyShort": "OMS Energy",
+  "date": "2026-12-21",
+  "order": 337,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $4.68, watchlist for new money",
+  "price": "$4.68",
+  "base": "$6.93",
+  "upside": "48.1",
+  "upsideText": "+48.1%",
+  "maxBuy": "$3.05",
+  "teaser": "Cash of $4.02 a share against a $4.68 price, a backlog down by a third and a 62% controlling holder: the question is whose cash it is. Base $6.93, buy at $3.05.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $3.28, base $6.93, bull $10.85, current price $4.68, buy zone at or below $3.05\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"3.28\" data-to=\"10.85\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"3.05\"></span>\n        <span class=\"ruler-tick\" data-value=\"3.28\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.93\"></span>\n        <span class=\"ruler-tick\" data-value=\"10.85\"></span>\n        <span class=\"ruler-price\" data-value=\"4.68\"><span>Price $4.68</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"3.28\">Bear<b>$3.28</b></span>\n        <span data-value=\"6.93\">Base<b>$6.93</b></span>\n        <span data-value=\"10.85\">Bull<b>$10.85</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $3.05.</figcaption>\n    </figure>",
+  "llms": "OMS Energy Technologies (Nasdaq: OMSE) is a Singapore-headquartered, Cayman-registered maker and servicer of oilfield pipe connections, wellheads and trees with 11 plants in Saudi Arabia and Southeast Asia, Saudi Aramco as its largest customer, no bank debt and $170.7 million of cash ($4.02 a share). Valued with five years of free cash flow by product line at 12.5% from mid-year plus a 75% credit for excess cash, checked against a flat shareholder cash stream with no volume recovery ($5.32). Backlog fell from $60.7 million to $40.9 million in the half to September 2026; the chief executive owns about 62% and internal controls were reported ineffective. Bear $3.28, Base $6.93, Bull $10.85. Verdict Hold at $4.68 (December 18, 2026 close), watchlist for new money, buy limits $3.05 to $4.18, maximum buy price $3.05."
+}
