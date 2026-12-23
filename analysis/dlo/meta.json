@@ -1,0 +1,20 @@
+{
+  "ticker": "DLO",
+  "slug": "dlo",
+  "name": "dLocal (DLO)",
+  "company": "dLocal Limited",
+  "companyShort": "dLocal",
+  "date": "2026-12-23",
+  "order": 341,
+  "verdict": "hold",
+  "verdictLabel": "Hold",
+  "call": "<span class=\"call\">Hold</span> at $12.92, watchlist for new money",
+  "price": "$12.92",
+  "base": "$14.94",
+  "upside": "15.6",
+  "upsideText": "+15.6%",
+  "maxBuy": "$7.29",
+  "teaser": "Volume up 81%, gross profit per dollar down more than a quarter. Base $14.94 is only 16% above the price, and the expected return misses my 15% a year screen. Buy at $7.29 or below.",
+  "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $5.91, base $14.94, bull $25.92, current price $12.92, buy zone at or below $7.29\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"5.91\" data-to=\"25.92\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"7.29\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.91\"></span>\n        <span class=\"ruler-tick\" data-value=\"14.94\"></span>\n        <span class=\"ruler-tick\" data-value=\"25.92\"></span>\n        <span class=\"ruler-price\" data-value=\"12.92\"><span>Price $12.92</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"5.91\">Bear<b>$5.91</b></span>\n        <span data-value=\"14.94\">Base<b>$14.94</b></span>\n        <span data-value=\"25.92\">Bull<b>$25.92</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $7.29.</figcaption>\n    </figure>",
+  "llms": "Cross-border payment processor for emerging markets, mostly Latin America, valued with ten years of free cash flow built on payment volume and gross profit per dollar, with merchant money excluded, and an earnings payout check. Volume grew 81% in nine months while gross profit per $100 fell from $1.04 to 75 cents. Bear $5.91, Base $14.94, Bull $25.92. Verdict HOLD at $12.92, maximum buy price $7.29."
+}
