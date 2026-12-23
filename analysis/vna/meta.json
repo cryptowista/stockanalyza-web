@@ -1,0 +1,20 @@
+{
+ "ticker": "VNA",
+ "slug": "vna",
+ "name": "Vonovia (VNA)",
+ "company": "Vonovia SE",
+ "companyShort": "Vonovia",
+ "date": "2026-12-23",
+ "order": 339,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at €17.58, watchlist for new money",
+ "price": "€17.58",
+ "base": "€19.18",
+ "upside": "9.1",
+ "upsideText": "+9.1%",
+ "maxBuy": "€10.30",
+ "teaser": "Vonovia's operating profit rose by €69 million in nine months and its net financing costs by €90 million. The flats are full, and the lenders are taking the raise.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €6.76, base €19.18, bull €26.93, current price €17.58, buy zone at or below €10.30\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"6.76\" data-to=\"26.93\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"10.30\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.76\"></span>\n        <span class=\"ruler-tick\" data-value=\"19.18\"></span>\n        <span class=\"ruler-tick\" data-value=\"26.93\"></span>\n        <span class=\"ruler-price\" data-value=\"17.58\"><span>Price €17.58</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"6.76\">Bear<b>€6.76</b></span>\n        <span data-value=\"19.18\">Base<b>€19.18</b></span>\n        <span data-value=\"26.93\">Bull<b>€26.93</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €10.30.</figcaption>\n    </figure>",
+ "llms": "Germany's largest residential landlord with 527,488 flats. Valued on ten years of dividends payable from recurring cash while cheap debt is refinanced at about 5%; a property check at a 4.25% rental yield gives EUR 26.61 against reported net asset value of EUR 46.31. Bear EUR 6.76, Base EUR 19.18, Bull EUR 26.93. Verdict Hold at EUR 17.58, watchlist for new money, maximum buy price EUR 10.30."
+}
