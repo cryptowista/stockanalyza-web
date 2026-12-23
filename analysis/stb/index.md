@@ -1,287 +1,353 @@
 <!-- Markdown version of https://stockanalyza.com/analysis/stb/ -->
 
-# Secure Trust Bank: below book value, and the price already assumes a credit shock
+# Secure Trust Bank is cheap on book value. The return depends on someone paying more for it
 
-STB, London Stock Exchange. Published October 6, 2026. Values in pounds. Price as of the October 6, 2026 regular session close.
+STB, London Stock Exchange. Published December 23, 2026. Price as of the December 23, 2026 regular session close: £13.06 (1,306 pence). Values in pounds per share. Latest results: first half of 2026 (reported August 13), with a third quarter trading update on October 22.
 
-## Verdict: HOLD at £15.22
+## Verdict: HOLD at £13.06, watchlist for new money
 
-Watchlist for new money, with a buy price of £12.33 or below. The shares trade 38% below my Base value of £24.67 and at 0.74 times tangible book value, while the bank earns 12.3% on equity. The required margin of safety is 50%, and today's price is 23% above the buy zone. The Bear value of £12.52 is only 18% under the price.
+My Base value is £23.38 a share, 79% above the price, from a residual income model on tangible book value. Most of that gap closes only if the shares trade near book again: if they stay at today's 0.63 times, my scenarios return about 9% a year. Confidence grade C requires a 42.5% margin of safety. At my reference inputs that allows £13.44, a little above the price. With the highest peer beta, a lower long run return and a five year wait before surplus capital can leave, it falls to £10.89, and I use the lowest.
 
-- Bear value: £12.52
-- Base value: £24.67
-- Bull value: £35.86
-- Upside to base value: +62.1%
-- Maximum buy price: £12.33
-- Required margin of safety: 50%
-- Price to tangible book value (£20.45 per share, June 30, 2026): 0.74x
-- Return on average equity, first half 2026: 12.3%
-- CET1 capital ratio: 14.3%
-- Price to next-twelve-months earnings (my estimate): 5.4x
-- Business quality: 67/100
-- Valuation score: 61/100
+- Bear value: £10.97
+- Base value: £23.38
+- Bull value: £33.82
+- Upside to base value: +79.0%
+- Maximum buy price: £10.89 (£10.89 to £16.91 by assumptions, £13.44 at reference inputs)
+- Required margin of safety: 42.5%
+- Tangible book value: £20.45 a share on June 30, 2026; the price is 0.64 times that
+- Return on average equity: 12.3% in the first half of 2026
+- CET1 capital ratio: 14.3% on June 30, 2026
+- Market value: £241 million for 18.47 million shares
+- Dividend: 36.1p paid in the last 12 months, a yield of 2.8%
+- Daily trading value: About £508,000 (median of the last 20 sessions)
+- Business quality: 45.0/100
+- Valuation score: 80.0/100
 - Confidence: 15/25, grade C
 
-Secure Trust Bank earns about 12% on its equity and trades at 0.74 times tangible book value. A bank with that return would normally trade near or above book. The gap is explained by one number: the market price matches a bank that earns about 9.3% forever, which is roughly what STB would earn if its cost of risk rose from 0.9% to about 1.5% of loans. The price already assumes a credit shock.
+In October I called Secure Trust Bank a hold at £15.22 and a buy at £12.33. On December 16 the shares closed at £12.34. A penny short, and also below the Bear value I had published, which tells you something about how much comfort that October Bear case was offering.
 
-At the October 6, 2026 close of £15.22 (1,522 pence) the shares trade 38.3% below my triangulated Base value of £24.67, an upside of 62.1%. The Bear value of £12.52 is 17.7% below the price and the Bull value of £35.86 is 136% above it. The required margin of safety (MOS) is 50%, which puts the maximum buy price at £12.33. The verdict is Hold, not Buy, because on this site a Buy requires the price to be at or below that maximum buy price.
+The bank didn't break in between. It kept lending, finished its buyback and kept its 2026 targets. What changed is the price, and with it the question worth asking. At 0.64 times tangible book you can buy £1 of equity for 64p. That only becomes a good trade if somebody later pays closer to £1 for it, or if the bank can hand the money back.
 
-Valuation route: Banks. Economic classification: Quality Growth (8/12). Primary method: residual income on tangible book value. Secondary method: forward price to earnings. Corporate free cash flow is not valid for a bank and is not used. Values are present fair value estimates, not 12 month price targets. All figures are in pounds per share unless stated.
+I get a Base value of £23.38, with Bear at £10.97 and Bull at £33.82. The verdict is Hold, watchlist for new money, with a maximum buy price of £10.89.
+
+Valuation route: a deposit-funded UK specialist bank. Primary method: residual income on tangible book value, which values the equity at its book plus the present value of profits above the cost of equity. Cross-check: today's earnings, normalized for credit losses and capitalized. Free cash flow isn't used, because for a bank new deposits look like cash coming in and new loans look like cash going out. Treat the result as conditional, because the motor finance redress bill, the bank's capital requirement from January 2027 and how fast surplus capital can be returned are still open.
+
+## What changed since October
+
+| Item | October 6 | December 23 |
+| --- | --- | --- |
+| Price | £15.22 | £13.06 |
+| Base value | £24.67 | £23.38 |
+| Maximum buy price | £12.33 | £10.89 |
+| Cost of equity | 11.5%, my estimate | 10.55%, built from gilts and peer betas |
+| Return on equity path | Rising to 14.5% | 10.5% to 11.6% |
+| Earnings check | 30% of Base | Check only |
+| Margin of safety | 50%, with add-ons | 42.5%, tested across 24 input sets |
+
+The October Base blended a residual income value of £26.24 with 7.5 times forward earnings. It also let the return on equity climb to 14.5% by 2029. The first half delivered 12.5% on the continuing business, Retail margins went down to win volume and the third quarter brought softer fees in Business Finance, so the new path stays near 11%. A lower cost of equity offsets part of that.
+
+The buy price falls more than the Base because of how it's set. In October the margin of safety started at 35% and collected three 5 point surcharges. Now grade C means 42.5% with no add-ons, but the price has to clear it under every reasonable mix of beta, long run return and timing of capital release. The October article also gave the Vehicle Finance sale price as £458.6 million. The interim accounts show £372.0 million.
 
 ## What Secure Trust Bank is
 
-Secure Trust Bank is a UK specialist bank based in Solihull. It lends through two lines, about 60% Business Finance (real estate finance and commercial finance) and 40% Retail Finance (point of sale credit through partners such as dentists and retailers), and funds itself mostly with retail deposits. It has no current account franchise, so deposits are rate sensitive. Net lending was £3.5 billion at June 30, 2026.
+Secure Trust Bank lends to UK households and businesses and funds itself with savings accounts. On February 25, 2026 it sold its Vehicle Finance business to funds managed by LCM Partners for £372.0 million, booking a profit of £11.9 million. Two lending arms remain, sharing one deposit base and one head office.
 
-The group has just finished a restructuring. It sold its Vehicle Finance business (consideration of £458.6 million, with a gain of about £9 million recognised in 2026), which released capital and lifted the CET1 ratio from 12.9% to 14.3%. It now targets lending growth of about 10% a year and a return on average equity above 16% in 2028, helped by £25 million of annual cost savings (£15 million already at run rate).
+Retail Finance (the V12 brand) provides point-of-sale credit for purchases at partner retailers, and 86.2% of its balances are interest-free for the customer. It's 44% of loans. Business Finance is the other 56%: real estate lending, where residential investment loans make up 72.9% of the book at an average loan-to-value of 59.6%, plus commercial finance against receivables and assets.
 
-## The latest half-year
+Deposits were £3.23 billion in June. 97.6% are covered by the UK deposit guarantee and 80.0% are fixed-term accounts. That buys time in a scare, but every maturing account has to be won again at the going rate.
 
-| First half 2026 (to June 30, 2026) | Result |
-| --- | --- |
-| Profit | Adjusted profit before tax £31.3 million, up 9.4%. Statutory £31.4 million, up 40.8%. Earnings per share 126.4p (statutory and adjusted), against 87.6p and 112.2p |
-| Returns | Total return on average equity 12.3% (9.2% a year earlier). Adjusted return on required equity 14.5% |
-| Lending and margin | Net lending £3.5 billion, up 4.9%. Net interest margin 4.7%, risk-adjusted margin 4.2% |
-| Credit | Cost of risk 0.9% (Retail Finance 1.4%, Business Finance 0.5%). Coverage ratio 1.5% (1.4%). Business Finance Stage 3 loans 5% of gross balances (7% a year earlier) |
-| Efficiency | Adjusted cost-income ratio 46.5% |
-| Capital and book value | CET1 14.3%. Tangible book value £384.0 million, £20.45 per share (+3.6%). Net asset value £20.85 per share |
-| Funding | Customer deposits £3,231 million, down 7.9% after the Vehicle Finance proceeds. Loan to deposit ratio 107.0%. Average liquidity coverage ratio 208.6% |
-| Shareholder returns | Interim dividend 12.4p, up 5.1%. £10 million buyback under way |
-| 2026 outlook (unchanged) | Lending growth 8% to 10%, cost-income ratio about 47%, CET1 about 13.5%, discontinued activities at break-even |
+## The latest results
 
-Net interest income fell to £76.6 million from £99.0 million because Vehicle Finance is now excluded, not because margins weakened. The CET1 ratio of 14.3% includes about 180 basis points from the Vehicle Finance sale and is guided to about 13.5% at year-end, after the second £5 million buyback tranche (about 20 basis points).
+| Continuing business, £ million | H1 2025 | H1 2026 |
+| --- | --- | --- |
+| Net interest income | 73.0 | 78.8 |
+| Fees and commissions | 6.8 | 6.1 |
+| Operating expenses | -37.1 | -40.9 |
+| Credit losses | -14.9 | -14.7 |
+| **Profit before tax** | **27.8** | **29.9** |
+| Adjusted profit before tax | 28.6 | 31.3 |
+| Group profit after tax | 16.7 | 23.7 |
+| Group earnings per share, pence | 87.6 | 126.4 |
 
-## Which return on equity matters
+The net interest margin held at 4.7% and credit losses ran at 0.9% of loans. Group profit rose 42% because the discontinued business swung from a £5.5 million loss to a £1.5 million profit. The continuing bank grew its pre-tax profit by 7.6%.
 
-The headline return the bank likes to quote is an adjusted **return on required equity** of 14.5%. That measures profit against the equity the bank needs to hold, which is lower than the equity it has. The ordinary shareholder owns all of the equity, so the return that matters is the total return on average equity of **12.3%**. The gap is surplus capital, and the bank is guiding CET1 down to about 13.5%, so the gap should close. A third-party summary of the slides shows an adjusted return on average equity of 13.1% (I could not verify it). My model starts from 12.3%.
+Look at Retail. New lending rose 6.2% to £751.9 million and market share rose from 16.7% to 17.6%. Pre-tax profit rose by £0.3 million. Repricing for large retail partners cut the Retail net margin from 7.0% to 6.7%, so much of the volume came from giving up price.
 
-Both measures sit above my cost of equity of 11.5%, so STB passes the bank framework test that a price under 0.8 times tangible book is acceptable only when return on equity is above 10%. The group-wide share of non-performing loans was not available in the sources I could check (UNAVAILABLE), and I rely on the Business Finance Stage 3 share and the cost of risk instead.
+In the third quarter loans grew 1.4%, and 9.5% over a year. Management kept its 2026 guidance of 8% to 10% lending growth, a cost to income ratio near 47% and a CET1 ratio near 13.5%. It flagged weaker fee income in Business Finance.
 
-## Book value, shares and funding
+## Credit quality and funding
 
-Tangible book value was **£20.45 per share** on June 30, 2026 (equity of £389.1 million, tangible book of £384.0 million). The company's per share figures divide by fewer shares than the 19.12 million in issue, which implies that shares held by an employee trust are excluded (my inference from the arithmetic). I use the company's reported £20.45.
+Stage 3 loans are the ones accounting rules treat as credit-impaired. Business Finance holds most of them, with thin provisions, because property security is expected to cover most of the loss.
 
-The buyback reduces the share count. Shares in issue fell from 19,118,520 on June 30 to 18,613,597 after purchases to October 2, a reduction of 2.6% at prices between 1,480p and 1,574p, which is below tangible book value and therefore adds to book value per share. I do not add the accretion to my numbers. It is worth about £0.2 per share on my estimate. There is no dilution.
-
-The funding model deserves attention. The loan to deposit ratio of 107% means the bank funds part of its loans with equity and wholesale money, and deposits fell 7.9% in the half. Liquidity is not a concern today (liquidity coverage of 209% on average, and 97.6% of deposits are covered by the UK deposit guarantee scheme), but a bank without a current account base pays market rates for deposits, and that matters if margins tighten.
-
-## Primary valuation: residual income
-
-The model starts at tangible book value of £20.45 per share on June 30, 2026, runs the second half of 2026 and fiscal years 2027 to 2031, and adds a terminal value at the end of 2031. Cost of equity is **11.5%** and terminal growth **3.0%**, the same in all three scenarios so that risk is not counted twice. Both are my estimates: the shares have a beta near 1.0, and I add a premium for a small specialist lender. Distributions (dividends and buybacks) are 30% of profit, so equity grows by about 10% a year, in line with the 8% to 10% lending growth the bank plans.
-
-The Base return path is 12.5% for the second half of 2026, then 13.5%, 14.0%, 14.5%, 14.5% and 14.5% for 2027 to 2031, with a terminal return of 13.0%. It stays below management's target of above 16%.
-
-| Base path, per share | Return | Tangible book, start | Profit | Distributions | Residual income |
-| --- | --- | --- | --- | --- | --- |
-| Second half 2026 | 12.5% | £20.45 | £1.28 | £0.38 | £0.10 |
-| 2027 | 13.5% | £21.34 | £2.88 | £0.86 | £0.43 |
-| 2028 | 14.0% | £23.36 | £3.27 | £0.98 | £0.58 |
-| 2029 | 14.5% | £25.65 | £3.72 | £1.12 | £0.77 |
-| 2030 | 14.5% | £28.25 | £4.10 | £1.23 | £0.85 |
-| 2031 | 14.5% | £31.12 | £4.51 | £1.35 | £0.93 |
-
-Residual income is positive in every year, because the return is above the cost of equity. The Base value is **£26.24**: £20.45 of starting book value, plus £2.46 for the present value of the excess returns through 2031, plus £3.32 for the terminal value (a justified price to book of 1.18 times on £34.28 of end-2031 book value), or 1.28 times tangible book. The terminal value is about 57% of the value above book.
-
-### Sensitivity: value per share, cost of equity against long-run return on equity
-
-| Plateau return on equity \ cost of equity | 10.5% | 11.5% | 12.5% |
+| June 30, 2026 | Gross loans, £ million | Stage 3 share | Provision cover on Stage 3 |
 | --- | --- | --- | --- |
-| 9% | £16.8 | £14.5 | £12.7 |
-| 11% | £22.6 | £19.4 | £16.9 |
-| 13% | £29.0 | £24.8 | £21.6 |
-| 15% | £35.8 | £30.6 | £26.6 |
-| 17% | £43.2 | £36.9 | £31.9 |
+| Retail Finance | 1,564.2 | 0.87% | 87.5% |
+| Business Finance | 1,943.8 | 4.98% | 16.2% |
+| Total | 3,508.0 | 3.15% | 25.0% |
+| Total, December 2025 | 3,341.3 | 3.79% | 15.6% |
 
-Each row ramps from today's 12.3% to the plateau by 2030 and uses the plateau as the terminal return. The price of £15.22 is reached at a plateau of about 9.3% and a cost of equity of 11.5%.
+Fewer problem loans, with higher provisions on the ones left. That's a better mix, but it rests on property values. Residential investment loans are roughly £1.4 billion, 41% of all continuing loans. A 25% fall in prices would lift their average loan-to-value from 59.6% to 79.5%, and the weakest loans would be in trouble long before the average.
 
-## Secondary valuation: forward earnings
+The group's loss allowance fell from £89.5 million to £51.4 million in the half year. That isn't a reserve release: £44 million of it belonged to the vehicle loans that were sold. On funding, a run on 10% of June deposits would be £323 million against £434 million of liquid assets, and the regulatory liquidity ratio averaged 208.6%. The bank's loans are 107% of its deposits, so growth has to be funded by winning more savers.
 
-For the second method I apply a price to earnings multiple to next-twelve-months earnings per share, which I estimate at **£2.80**: half of my second half 2026 figure for the fourth quarter plus three quarters of 2027. A multiple of 7.5x is my assumption (ESTIMATED, tested at 6x and 9x). It gives **£21.00** (£16.80 at 6x and £25.20 at 9x). At £15.22 the shares trade at 5.4 times that figure and 6.7 times trailing earnings of about £2.26. A peer table and a synchronized valuation history are not available from free sources, so I do not use them.
+## Capital, shares and the motor finance legacy
 
-This method is not independent of the first: both use my earnings path, and the multiple is a judgment. Its value is that it asks less of the long-term assumptions.
+Tangible common equity was £384.0 million in June, or £20.45 a share. After second half profit, the September dividend and the second half of the buyback, I estimate £398.2 million at the end of 2026. Spread over 19.14 million shares, including 1.01 million share equivalents from employee awards, that's £20.80 a share.
 
-## Growth diagnostics
+The £10 million buyback retired 654,540 shares at an average of about £15.27. That's below book, so it added value for the shareholders who stayed. It's also 17% above today's price. The share count on November 30 was 18,470,975, with none in treasury.
 
-The growth valuation cross-check does not apply in the usual way, because bank earnings swing with credit costs, tax and rates, and a PEG ratio is not a bank metric. Cyclical distortion: medium. Free cash flow growth is not applicable to a bank. The sector equivalent is per share value creation: tangible book value per share rose 5.8% in 2025 to £19.73 and 3.6% in the first half of 2026 to £20.45, the dividend rose 5% and the buyback is under way. Growth quality is structural with cyclical credit risk, estimate reliability medium. None of these diagnostics sets fair value, MOS or the verdict.
+Total capital was £441.6 million in June against £359.6 million of requirements and buffers. It includes £90 million of 13% subordinated notes due 2033, which are expensive and count only partly as capital. New capital requirements apply from January 2027, and the full numbers aren't public.
+
+Then there's car finance. The bank still carries a provision of £20.2 million for commissions on motor loans it made before the sale. On December 15 the Financial Conduct Authority said it would stop defending legal challenges to its compensation scheme and would probably not launch a new one. It still expects consumers to get at least what the scheme would have paid, through lender-specific programmes. The next update is due by the end of January. My Base adds £0.8 million of extra cost and releases nothing. Bear adds £8 million and Stress £27 million.
+
+## Primary valuation: residual income on tangible book
+
+Each year I grow the loan book, apply a margin and a credit cost to the average balance, take off fees and costs, tax the profit at 25% and pay the dividend that capital allows. The dividend stops whenever CET1 would fall below 13.5% of risk-weighted assets.
+
+| Base case | Average loans, £ million | Profit, £ million | Return on opening equity | Tangible book per share | Dividend per share |
+| --- | --- | --- | --- | --- | --- |
+| 2027 | 3,684.6 | 45.0 | 11.2% | £22.76 | £0.39 |
+| 2028 | 3,942.5 | 51.1 | 11.6% | £25.01 | £0.42 |
+| 2029 | 4,198.1 | 55.2 | 11.4% | £27.43 | £0.46 |
+| 2030 | 4,428.4 | 58.4 | 11.0% | £29.98 | £0.50 |
+| 2031 | 4,627.1 | 60.7 | 10.5% | £32.60 | £0.55 |
+
+Loan growth starts at 7% and slows to 4%, below management's 8% to 10%. The margin eases from 4.66% to 4.60% and credit costs rise from 1.03% to 1.10% of loans. Costs climb from £86 million to £98 million, because I don't credit the full £25 million savings programme twice.
+
+The cost of equity is 10.55%: a 10-year gilt yield of 5.05% on December 23, plus a beta of 1.19 times an equity risk premium of 4.62%. The beta is the median of three UK specialist lenders: OSB, Paragon and Close Brothers. For a bank I use these equity betas directly, because deposits are part of the business rather than debt to strip out.
+
+The value adds up like this: £20.80 of opening tangible book, £0.65 for five years of profit above the cost of equity, and £1.93 for the years after 2031. That's £23.38. Returns of about 11% barely beat 10.55%, so most of the extra value comes from the end.
+
+At the end of 2031 the bank needs about £26.91 a share of equity to hold 14% of its risk-weighted assets. Earning 11.5% on that and growing 2.5% a year, it's worth 1.12 times book. The other £5.69 a share is surplus capital, which I count at face value as if it could be paid out. Together the exit is £35.78, or 1.10 times book, and its present value is 93% of today's value. The whole case runs through that exit price.
+
+### Sensitivity: what moves the value
+
+| Change to the Base case | Value per share |
+| --- | --- |
+| STB's own beta of 0.98 (cost of equity 9.58%) | £27.01 |
+| Highest peer beta of 1.27 (cost of equity 10.92%) | £22.21 |
+| Long run return 1 point higher | £25.40 |
+| Long run return 1 point lower | £21.35 |
+| Net interest margin 0.25 points lower | £22.14 |
+| Credit costs 0.5 points higher | £20.90 |
+| Credit costs 0.5 points higher, long run return 1.5 points lower | £17.86 |
+| Surplus capital paid out five years later | £22.02 |
+| Surplus capital never paid out | £19.93 |
+| A 1 point rise or fall in interest rates | £23.36 to £23.39 |
+
+Interest rates hardly matter, because the bank hedges its fixed-rate mismatch. Credit and the long run return do. Half a point of extra credit cost on every loan, every year, takes off about £2.50.
+
+## Secondary valuation: today's earnings, capitalized
+
+The second method ignores growth plans and asks what the current business earns. I double the first half's continuing interest and fee income, take off a normalized £79 million of annual costs and charge 1.10% for credit losses on average loans of £3.35 billion. After 25% tax that's £40.4 million, or £2.05 per diluted share.
+
+If new capital earns 10.5% and earnings grow 2.5% a year, the bank can pay out 76% of profit, and those payouts are worth 9.47 times earnings. That gives £19.37.
+
+| Case | Earnings per share | Multiple | Value per share |
+| --- | --- | --- | --- |
+| Weaker: £7 million less income, 1.45% credit cost | £1.34 | 9.1 | £12.15 |
+| Central | £2.05 | 9.5 | £19.37 |
+| Stronger: £6 million more income, 0.90% credit cost | £2.53 | 10.1 | £25.46 |
+
+This check shares the cost of equity and the credit logic with the main model, so it isn't fully independent. It's still useful, because it doesn't need an exit price or any capital release. Even without those, the price sits 33% below it.
+
+## History of the valuation
+
+Year-end price to book for STB was 0.82 in 2021, 0.43 in 2022, 0.38 in 2023, 0.19 in 2024 and 0.64 in 2025, from a data vendor's annual snapshots. The median is 0.43. Today's ratio is above it.
+
+Those years include the vehicle loans and the 2024 motor finance court ruling, so they don't describe the bank you can buy today. They do describe a market that kept this bank below book through good and bad years. I use the history as a warning, not as a value.
 
 ## Valuation triangulation
 
-| Method | Base value | Weight |
+| Method | Value per share | Price against value |
 | --- | --- | --- |
-| Primary: residual income model | £26.24 | 70% |
-| Secondary: 7.5x next-twelve-months earnings | £21.00 | 30% |
-| Triangulated Base | £24.67 | 100% |
+| Residual income (Base) | £23.38 | 44.1% below |
+| Today's earnings, capitalized | £19.37 | 32.6% below |
+| Price to book range of 2021 to 2025 | 0.19x to 0.82x | 0.63x now |
 
-The two methods differ by 22.2%, in the warning range (20% to 30%), so I lower the valuation robustness score by one point and add 5 points to the required MOS. The weights favor the residual income model because it is the method designed for banks. Analyst price targets do not enter the Base. Bear and Bull come from the residual income model only.
+The two values differ by £4.01, 17% of Base. About £0.62 of that is the share count, since the earnings check divides by a larger diluted figure. The rest is the growing loan book, the returns on it and the surplus capital the main model lets out at the end.
+
+I keep the residual income model as Base because it's the method built for banks and it tracks capital year by year. The earnings check stays a check and gets no weight.
 
 ## What is the market already pricing in?
 
-At £15.22 the shares trade at 0.74 times tangible book value. With a cost of equity of 11.5% and growth of 3%, a justified price to tangible book of 0.74 corresponds to a return on equity of **9.3% forever**, about 3 points below today's 12.3%.
+At 0.63 times my year-end book, the price matches a bank that earns 7.55% on tangible equity forever and grows 2.5%. The first half produced about 12.6%.
 
-The path to that number is credit. A cost of risk of 1.5% instead of 0.9% on £3.5 billion of lending costs about £16 million a year after tax, about 4 points of return (assuming a 25% tax rate, ESTIMATED). That is my own red line for cost of risk and is not far from the 1.4% the Retail Finance business already runs at. In other words the market is paying for a credit downturn that has not arrived. If the return merely holds at 12.3%, the justified price to tangible book is 1.09 times, or £22.37.
+Two other ways to read it. If the next five years go as in Base, the price works if the long run return after 2031 is 6.4%. Or the price fits Base if credit losses are 0.55 points higher on every loan, permanently. That would put credit costs near 1.6% of loans for good, against 0.9% in the first half. Not a disaster, but not a stretch either.
 
 ## Bear, base and bull scenarios
 
-|  | Bear | Base | Bull |
-| --- | --- | --- | --- |
-| Main assumptions | Cost of risk rises toward 1.5%, margins squeezed, return falls to 8.5% | Cost savings and capital use lift the return to 14.5% | Management's above 16% target is reached by 2030 |
-| Return path, 2027 / 2029 / 2031 | 9.0% / 8.5% / 8.5% | 13.5% / 14.5% / 14.5% | 15.0% / 17.0% / 17.0% |
-| Cost of equity / terminal growth | 11.5% / 3.0% | 11.5% / 3.0% | 11.5% / 3.0% |
-| Terminal return | 8.5% | 13.0% | 16.0% |
-| Value per share | £12.52 | £24.67 | £35.86 |
-| Price to tangible book at that value | 0.61x | 1.21x | 1.75x |
-| Versus £15.22 | -17.7% | +62.1% | +135.6% |
+| Scenario | Weight | Loan growth a year | Credit cost | Return in 2031 | Value per share |
+| --- | --- | --- | --- | --- | --- |
+| Failure | 2% | n/a | 11% loss | n/a | £0.00 |
+| Stress | 8% | -7% to 2% | 3.45% to 1.30% | 4.7% | £4.87 |
+| Bear | 25% | 1% to 3% | 1.78% to 1.30% | 6.4% | £10.97 |
+| Base | 47% | 7% to 4% | 1.03% to 1.10% | 10.5% | £23.38 |
+| Bull | 18% | 10% to 7% | 0.85% to 0.95% | 14.3% | £33.82 |
 
-I assign no probabilities. The Base shown is the triangulated value; the residual income value alone is £26.24, and the Bear and Bull are residual income values. The payoff is asymmetric (an 18% fall against a 62% rise to Base), but the Bull value rests on terminal value for about 70% of its gain over book, so I treat it as an upper bound and not as a target.
+Bear is 16% below the price. Margins shrink to 4.2% to 4.4%, credit costs stay high, one year's dividend is skipped and the bank still trades at 0.73 times book in 2031. Bull is 159% above the price and needs 14% returns, the efficient growth management is aiming for.
+
+In Stress the bank loses £88 million in 2027 and £55 million in 2028. It survives by raising £92 million at £11.44 a share, about 8 million new shares, and pays nothing for five years. In Failure losses of 11% on the loan book wipe out the shareholders. The weights are my judgment, starting from the bank's own economic scenarios and shifting weight toward the severe end. The weighted value is £20.21.
+
+## Expected return and the balance of gains and losses
+
+What might a share bought at £13.06 be worth later, with dividends held as cash? Same weights as above.
+
+| Outcome | Weight | Worth in 3 years | Worth in 5 years | Price to book at 5 years |
+| --- | --- | --- | --- | --- |
+| Failure | 2% | £0.00 | £0.00 | n/a |
+| Stress | 8% | £6.58 | £8.04 | 0.60x |
+| Bear | 25% | £14.78 | £17.99 | 0.73x |
+| Base | 47% | £31.45 | £38.10 | 1.10x |
+| Bull | 18% | £45.55 | £55.25 | 1.35x |
+| **Weighted** |  | **£27.20** | **£32.99** |  |
+
+The weighted outcome is 20.4% a year over five years and 27.7% over three. Probability-weighted gains are 31 times the weighted losses over five years and 19 times over three. My screen asks for 15% a year and ten to one, and on these numbers STB passes both.
+
+Now look at the last column. Base sells at 1.10 times book in 2031, and from 2021 to 2025 the shares never ended a year above 0.82 times. Cap every exit at 0.80 times book and the expected return falls to 13.5% a year, a fail. The five-year pass needs about 0.88 times. If the shares simply keep today's 0.63 times, the weighted return is 9.1% a year, and Base alone makes 11.8%. In Base, about £15.31 of the £35.78 exit price comes from the market paying more for each pound of book.
 
 ## How the buy price is set
 
-A Confidence C score carries a base MOS of 35% to 50%. I use 35%, the low end, because the return is above the cost of equity and capital is strong. I add 5 points for credit cyclicality in UK consumer and property lending, 5 points for funding and regulatory risk (a loan to deposit ratio of 107%, falling deposits, and a motor finance legacy I cannot size), and 5 points because the two methods differ by 22%. The required MOS is **50%**. Applied to the Base of £24.67, the **maximum buy price is £12.33** (0.60 times tangible book), and a 60% margin marks a strong-buy reference at £9.87.
+Confidence grade C calls for a 42.5% margin of safety. I apply it to 24 versions of the residual income model: four betas from STB's own 0.98 to Close Brothers' 1.27, long run returns of 10.5%, 11.5% and 12.5%, and surplus capital paid out at the end of 2031 or five years later.
 
-At £15.22 the shares trade above that zone, so the verdict is Hold. The numbers are attractive: the Base sits 62% above the price, and the market is already pricing a return of 9.3%. But the Bear value of £12.52 is only 18% below the price, and a specialist lender is sensitive to the credit cycle. A Buy comes at £12.33 or below, which is close to the Bear value, where the margin of safety is the one the framework asks for.
+| Version | Value | Buy price |
+| --- | --- | --- |
+| Beta 1.27, return 10.5%, surplus five years late | £18.94 | £10.89 |
+| Beta 1.19, return 11.5%, surplus five years late | £22.02 | £12.66 |
+| Reference: beta 1.19, return 11.5% | £23.38 | £13.44 |
+| Beta 0.98, return 12.5% | £29.42 | £16.91 |
 
-## Dividend and capital return
+At £13.06 the price clears the reference version by 38p and fails 8 of the 24. That's too close to call a buy. I use the lowest result, £10.89, which is 17% below today's price.
 
-The 2025 dividend was 35.5p (up from 33.8p), a yield of 2.3% at the current price, and the 2026 interim dividend is 12.4p, up 5.1%. The ordinary payout is only about 15% of earnings. The larger return is the £10 million buyback, equal to about 3.5% of the £283 million market value. Together they come to a distribution yield of about 6% this year, bought at 0.74 times tangible book.
+A fall that deep could come with worse credit or a bigger redress bill. In that case the inputs change and the number has to be rebuilt first. A cheaper price on unchanged news is a different matter.
 
-## Reasons to own STB
+## Dividend
 
-- **Priced for a downturn.** At 0.74 times tangible book and 5.4 times next-twelve-months earnings, the price assumes a return of 9.3%, below the 12.3% earned today.
-- **Strong capital.** CET1 of 14.3% against a guide of about 13.5% leaves room for 8% to 10% lending growth, dividends and buybacks.
-- **Buybacks below book value.** They add to tangible book per share, and 2.6% of the shares have been retired since June.
-- **Operating leverage.** A cost-income ratio of 46.5% with £25 million of cost savings targeted by 2028, and a clear target of above 16% return on equity.
-- **Simpler group.** The Vehicle Finance exit removes the business that caused most past credit losses and conduct risk.
+The bank paid a 23.7p final dividend for 2025 in May and a 12.4p interim in September, 36.1p in all. That's a 2.8% yield at today's price. My Base has 39p for 2027.
+
+The ordinary dividend uses about 14% of continuing earnings, so it's well covered in normal years. What can stop it is capital, not profit: higher risk weights or a big redress charge can block payments in a year that still shows a profit. Bear skips one year's payment. Stress pays nothing for five years. No final dividend for 2026 has been declared yet.
+
+## Reasons to own
+
+- **Book value at a discount.** June tangible book of £20.45 is £7.39 above the price, and the bank keeps adding to it with profits of 11% to 12% on equity.
+- **Current earnings already support more than the price.** The earnings check gives £19.37 without assuming the 16% return target or any capital release.
+- **Distribution through retailers.** Point-of-sale credit wired into checkouts brings repeat lending, and Retail's market share is rising. The catch is that share was partly bought with lower margins.
+- **Capital can come back.** The Vehicle Finance sale and the completed £10 million buyback show the bank can hand money back when regulators allow it.
 
 ## What could go wrong?
 
-- **Thesis breaker: credit costs rise while returns fall.** A sustainable return below about 11% with a cost of risk toward 1.5% would justify the current price.
-- **UK consumer and property credit.** Retail Finance already runs at a 1.4% cost of risk, and Real Estate Finance has had large single loan losses in the past.
-- **Funding.** A loan to deposit ratio of 107% and rate-sensitive deposits could squeeze the net interest margin.
-- **Legacy motor finance.** The size of any redress or regulatory liability from the exited business is not quantified in the sources I checked (UNAVAILABLE).
-- **Execution.** The above 16% target depends on cost savings and growth in new products and partnerships, and on 2026 being a "transitional year" as management calls it.
-- **Liquidity of the shares.** Average daily volume is about 50,000 shares, so large positions are hard to build or exit.
+- **Property credit.** Residential investment loans are 41% of the book. Half a point of extra credit cost a year cuts Base to £20.90, and to £17.86 if long run returns fall too.
+- **Retail pricing.** Large retail partners can demand better terms. A margin 0.25 points lower for good gives £22.14.
+- **Motor finance redress.** The FCA's December decision moved the bill from a central scheme to lender-specific programmes. The bank's last estimate of the extra cost was £0.8 million, but that number was built for the old scheme.
+- **Funding and capital at the same time.** Maturing deposits, falling property values and new capital rules could all hit in the same year. That's the Stress case, with new shares issued at £11.44.
+- **Trapped capital.** If surplus capital can never be paid out, Base falls to £19.93. A low exit multiple matters even more than that.
 
 ## Management execution
 
-Management has delivered the Vehicle Finance exit, raised CET1, cut costs ahead of plan, kept guidance and started a buyback below book value. The offsets are a return metric chosen to flatter (required equity rather than actual equity), a deposit base that shrank 7.9% in the half, and a medium-term target that is still two years away. **Assessment: 15/20, good. The next test is the 2026 full-year result and the updated guidance for 2027.**
+The continuing bank's pre-tax profit was £39.4 million in 2021, £38.6 million in 2022, £37.6 million in 2023 and then £59.4 million and £59.3 million. Group profit went the other way, from £56.0 million to £27.5 million, because vehicle finance losses and motor finance provisions came out of shareholders' pockets. Selling that business was the right call, made late.
+
+The targets are ambitious: about 10% lending growth a year and a return on equity above 16% by 2028. My Base reaches about 11% in 2028 and Bull about 15%. Reporting is detailed, with quarterly updates and published sensitivities. I score management credibility at 12 of 20.
+
+Chief financial officer Rachel Lawrence retires on May 31, 2027, and Phil Deakin is due to replace her, subject to regulatory approval. Chief executive Ian Corfield bought 44,700 shares in January and March, about £572,000 at reported prices. A person closely associated with the finance chief bought 1,474 shares in November. The chief executive's December sale and repurchase was an ISA transfer and tax funding, so I leave it out.
 
 ## Stock Analyza scorecard
 
-| Economic classification (bank) | Score |
-| --- | --- |
-| Return on equity against cost of equity | 1/2 |
-| Tangible book value per share and dividend growth | 2/2 |
-| Deposit franchise and funding | 1/2 |
-| Capital strength | 1/1 |
-| Credit quality | 1/1 |
-| Recurring franchise | 1/2 |
-| Reinvestment runway | 1/2 |
-| Total: Quality Growth | 8/12 |
+| Business quality | Points | Maximum |
+| --- | --- | --- |
+| Competitive position | 10.0 | 20 |
+| Return on capital against its cost | 5.0 | 20 |
+| Balance sheet and resilience | 11.3 | 15 |
+| Quality of earnings | 7.5 | 15 |
+| Growth and reinvestment runway | 3.8 | 15 |
+| Management and capital allocation | 5.0 | 10 |
+| Governance and minority alignment | 2.5 | 5 |
+| **Total** | **45.0** | **100** |
 
-The first draft scored 10/12 (Compounder range), with full points for franchise and runway and a return spread of 2/2. The spread is only 0.8 points (12.3% against 11.5%), the bank has no deposit franchise to speak of, and full runway points need proof of high returns on new capital. Business quality is **67/100**: moat and franchise 13/20, return versus cost of equity 11/20, balance sheet and resilience 11/15, earnings and credit quality 11/15, growth and runway 10/15, management and capital allocation 7/10, governance and dilution 4/5. The valuation score is **61/100**: discount to Base 31/40 (a 38.3% discount against a 50% requirement), protection against the Bear case 8/20, agreement between methods 8/15, historical valuation 4/10, market expectations 8/10, data and model quality 2/5.
+| Valuation score | Points | Maximum |
+| --- | --- | --- |
+| Discount to Base value | 50.0 | 50 |
+| Price against the Bear value | 15.0 | 30 |
+| What the price already assumes | 15.0 | 20 |
+| **Total** | **80.0** | **100** |
+
+Two parts of the quality score are rounded in the table (11.25 and 3.75).
 
 ## Confidence score
 
-| Confidence | Score |
-| --- | --- |
-| Data quality / source provenance | 4/5 |
-| Predictability | 3/5 |
-| Valuation robustness | 3/5 |
-| Accounting transparency | 3/5 |
-| Scenario dispersion | 2/5 |
-| Total | 15/25, grade C |
-
-Reporting is timely and the main figures reconcile. The grade is held down by a model that depends on a return path I had to estimate, a 22% gap between two methods, adjusted metrics chosen by the company, an unquantified legacy liability, and a range of £12.52 to £35.86 between Bear and Bull.
+| Area | Points of 5 | Why |
+| --- | --- | --- |
+| Historical data | 3.75 | Interim accounts, exchange notices and trading data agree |
+| Accounting and ownership | 2.50 | Employee awards and own shares are estimates |
+| Forward assumptions | 2.50 | Short history since the sale, new capital rules unknown |
+| Model construction | 3.75 | Capital and dividends checked year by year |
+| Independent challenge | 2.50 | Earnings check shares the cost of equity |
+| **Total** | **15.00** | Grade C |
 
 ## What I would watch from here
 
+The FCA's next motor finance update is due by the end of January 2027. Full year results follow on March 4, 2027, and a first quarter update on May 13. Today lending growth and funding are green, while credit, costs and the redress question are yellow.
+
 ### Green
 
-- Return on average equity above 14% and rising
-- Cost of risk at or below 1.0%
-- CET1 ratio at or above 13.5%
-- Risk-adjusted margin at or above 4.2%
-- Adjusted cost-income ratio below 45%
-- Lending growth of 8% to 10% for the year
-- Tangible book value per share growing
+- Continuing loans up 8% to 10% a year with healthy new lending
+- Credit cost at or below 1.1% and Stage 3 loans at or below 3.2%
+- Retail risk-adjusted margin of 5.5% or more
+- CET1 at or above 13.5% and a clear motor finance settlement covered by the provision
 
 ### Yellow
 
-- Return on average equity of 11% to 14%
-- Cost of risk of 1.0% to 1.5%
-- CET1 ratio of 12.5% to 13.5%
-- Risk-adjusted margin of 3.8% to 4.2%
-- Cost-income ratio of 45% to 50%
-- Loan to deposit ratio above 105% or deposits falling further
-- Tangible book value per share flat
+- Loan growth of 4% to 8%, or lower fees
+- Credit cost of 1.1% to 1.5%, or Stage 3 loans of 3.2% to 4%
+- Cost to income ratio of 47% to 50%
+- Extra motor finance cost of up to £8 million, or surplus capital release delayed
 
 ### Red
 
-- Return on average equity persistently below 11%
-- Cost of risk above 1.5%
-- CET1 ratio below 12.5%
-- Risk-adjusted margin below 3.8%
-- Cost-income ratio above 50% persistently
-- A material motor finance redress charge
-- Tangible book value per share declining
-
-Today the return on average equity (12.3%) and the loan to deposit ratio (107%) are yellow, and the cost-income ratio (46.5%) is yellow. The cost of risk (0.9%), the risk-adjusted margin (4.2%), CET1 (14.3%, guided to 13.5%) and tangible book value (up 3.6%) are green. The next review points are the 2026 full-year result, updated targets and any motor finance news. The price at which the verdict would change to Buy is £12.33.
+- Loan growth below 4%, or volume bought at damaging prices
+- Credit cost above 1.5% or Stage 3 loans above 4%
+- Losses on property loans beyond the provisions
+- A capital restriction, emergency funding or new shares issued below book
 
 ## The three most important thesis breakers
 
-1. Sustainable return on equity falls below about 11% while cost of risk rises materially.
-2. Cost of risk goes above 1.5%, particularly in Retail Finance and Real Estate Finance.
-3. CET1 falls below 12.5% or a motor finance liability consumes capital.
+1. Legacy redress or property losses eat the capital cushion and force a share issue below book.
+2. The risk-adjusted margin stays below 3.5% for two half years in a row with no credible fix.
+3. Surplus capital can neither earn the required return nor be paid out, so the exit price in my model loses its support.
 
 ## Stress test and independent check
 
-I recomputed every figure from the half-year results and the share count announcements, rebuilt the valuation as an explicit residual income model, and checked the price against the exchange record and the company's share price page. The reported figures reconcile. The corrections were in the book value input, the return basis, the scenario values, the triangulation, the MOS and the scores.
+I rebuilt all four scenarios year by year from their inputs in a separate script, including the capital floor, the dividend limits and the Stress share issue. Values, exit prices, the weighted outcomes and all 24 buy prices came out the same to the penny. The first half figures match the interim results, the share count matches the November 30 voting rights notice and the closing price and 20 sessions of volume match StockAnalysis and a broker screen.
 
-| Item | First draft | Corrected |
-| --- | --- | --- |
-| Price | £15.38 at 09:00, delayed quote | £15.22, October 6 close |
-| Tangible book per share | £19.73 (FY25); half-year figure called unavailable | £20.45 reported for June 30, 2026 (+3.6%) |
-| Return basis | Base return of 14% to 15% anchored on the 14.5% return on required equity | Starts from the 12.3% total return on average equity; Base reaches 14.5% only by 2029 |
-| Cost of equity | 12%, 11% and 10.5% in Bear, Base and Bull | 11.5% in all scenarios |
-| Primary value | £22.50 from 1.10x to 1.15x TBV with no inputs | £26.24 from a year by year residual income model |
-| Secondary value | £22.00 from "a normalized earnings multiple", based on March consensus | £21.00 from £2.80 EPS at 7.5x |
-| Analyst targets | 10% weight at about £22.04 | Removed |
-| Base and triangulation | Triangulated £22.35 shown as headline £22.50 | £24.67, weighted result, no rounding up |
-| Bear / Bull | £15.00 / £27.50 from multiples | £12.52 / £35.86 from explicit paths |
-| Method divergence | 2.2%, pass | 22.2%, warning (MOS +5 points) |
-| Funding | Loan to deposit ratio not discussed | 107% and deposits down 7.9% flagged |
-| Required MOS and maximum buy price | 25%, £16.88 | 50%, £12.33 |
-| Economic classification | 10/12, Compounder candidate | 8/12, Quality Growth |
-| Business quality | 76/100 | 67/100 |
-| Valuation score | 82/100 | 61/100 |
-| Confidence | 21/25, grade B | 15/25, grade C |
-| Verdict | Buy at £15.38 | Hold at £15.22, watchlist for new money (buy at £12.33 or below) |
-
-Two corrections move the value up: the higher tangible book (+3.6%) and the compounding of retained earnings at a 30% payout, which lifts the Base above the draft. Seven move it down or lower the scores. The Base rises, yet the verdict is more cautious, because the required margin of safety doubled. The strongest counter-thesis, for the bears: a specialist lender with no current account base, a loan to deposit ratio above 100% and UK consumer and property exposure deserves a permanent discount to book, and with a cost of risk of 1.5% the shares are worth about £15, which is today's price. The response is that this is roughly what the market already assumes, and that the Bear value is only 18% below the price while the Base is 62% above it.
-
-| Robustness check | Triangulated value |
+| Change to the Base case | Value per share |
 | --- | --- |
-| Central Base | £24.67 |
-| Generous: cost of equity 10.5%, return to 16.5%, 9x earnings | £35.27, +131.7% |
-| Conservative: cost of equity 12.5%, return 10%, 6x earnings | £13.89, -8.7% |
-| Cost of equity 10.5% / 12.5% | £27.72 / £22.28 |
-| Return stays flat at 12.5% | £22.40 |
-| Return stays flat at 10% | £16.05 |
-| Cost of risk 1.5% (return about 4 points lower from 2027) | £15.07 |
-| Payout of 50% instead of 30% | £24.20 |
-| Secondary at 6x / 9x earnings | £23.41 / £25.93 |
-| Maximum buy price at the first draft's 25% margin of safety | £18.50, above £15.22 |
+| Higher credit cost, lower margin and lower long run return together | £18.02 |
+| Lower costs and higher fees together | £26.59 |
+| Employee share awards dilute 1% a year | £22.30 |
+| Legal share count only, no award dilution | £24.22 |
+| Tax rate 3 points higher | £23.04 |
+| £5 million more costs every year | £22.78 |
+| Further buybacks below book | £24.75 |
 
-The value is above the price in the central and generous cases and below it in the conservative case. In the generous case the maximum buy price would be £17.64 and the price would sit inside the zone, which would be a Buy. In the central and conservative cases the verdict is Hold. Audit flags: the cost of equity, the return paths, the 7.5x multiple, next-twelve-months EPS, the 25% tax rate and the exclusion of employee trust shares are my estimates. The group Stage 3 ratio, the motor finance exposure, a peer table and a synchronized valuation history were not available. The price of £15.22 comes from a broker app after the exchange close; the exchange page showed 1,518p a session earlier, and I did not retrieve the official closing auction price. Treat the result as conditional, because the valuation depends on a return recovery that is not yet in the numbers.
+The weakest point of the model is the exit. It assumes a buyer in 2031 pays 1.10 times book. The strongest case against me is that this bank spent most of the past five years well below book even when it made money. If the exit never rises above today's 0.63 times, the expected return over five years is 9.1% a year and the screen price falls to £10.02.
 
-## Final verdict: hold at £15.22, watchlist for new money
+The strongest case on the other side: on STB's own beta of 0.98 the Base is £27.01, and the buy price at reference inputs would be £15.53, above today's price.
 
-Secure Trust Bank earns more than its cost of equity, has strong capital, is buying back shares below book value and trades at 0.74 times tangible book. The market price is consistent with a bank earning 9.3% forever, which would need a credit downturn that is not visible in the half-year numbers. My Base value of £24.67 needs the return to rise to about 14.5%, below management's own target.
+## Final verdict: hold at £13.06, watchlist for new money
 
-**Verdict: HOLD at £15.22. Triangulated Base value £24.67, upside 62.1%, Confidence C (15/25). Required margin of safety 50%, maximum buy price £12.33.**
+Secure Trust Bank is a smaller, cleaner bank than a year ago, earning a little more than its cost of equity. At £13.06 the shares trade 44% below my Base value of £23.38 and below even the earnings check of £19.37. But most of that Base needs the market to pay more than book in five years, something it didn't do for this bank at any year-end from 2021 to 2025. My maximum buy price is £10.89.
 
-The valuation alone classifies as Deep Undervalued, which would map to a Strong Buy. The verdict rule on this site is that a Buy needs the price at or below the maximum buy price, and a Strong Buy needs it at or below the 60% margin reference of £9.87. At £15.22 the price is 23% above the buy zone, so the verdict is Hold. It changes to Buy if the price falls to £12.33 or below with the numbers intact. It also changes if the return moves above 14% as the cost savings arrive, because a higher Base raises the buy price. It weakens if the cost of risk moves above 1.5%, if CET1 falls toward 12.5%, or if the return on equity heads below 11%.
+I'd look again after the FCA's January update and the March 4 results, sooner if property credit weakens or if the bank announces another return of capital.
 
-The main thesis breaker is a sustainable return on equity below about 11% while credit costs rise materially.
+In October my buy price was a penny below the low. This time the more useful number is the one in the last column of the return table.
+
+## Analysis history
+
+| Date | Price | Verdict | Base value | Max buy |
+| --- | --- | --- | --- | --- |
+| December 23, 2026 (this analysis) | £13.06 | Hold | £23.38 | £10.89 |
+| [October 6, 2026](https://stockanalyza.com/analysis/stb/2026-10-06/) | £15.22 | Hold | £24.67 | £12.33 |
+
+Since October the price fell 14% and Base fell 5%, mainly because the return path is now near 11% rather than rising to 14.5%.
 
 ## More analyses on Patreon
 
@@ -289,10 +355,10 @@ This analysis is free. Premium members get every in-depth analysis, the full arc
 
 ## Sources
 
-Primary sources include Secure Trust Bank's [interim results announcement of August 13, 2026](https://www.proactiveinvestors.com/rns/details/1922994), the [2025 annual results of March 12, 2026](https://www.securetrustbank.com/investor-relations/document-library/press-release-2025-final-905476464137), its total voting rights and share buyback announcements, and coverage of the half-year [presentation](https://www.investing.com/news/company-news/secure-trust-bank-h1-2026-slides-profit-rises-94-capital-strong-93CH-4858795) and [results](https://www.lse.co.uk/news/secure-trust-bank-on-track-for-full-year-as-interim-profit-rises-23yuvekutyr90n4.html).
+Primary sources are Secure Trust Bank's interim report and results announcement for the half year to June 30, 2026 (August 13, 2026) with the analyst presentation and the Pillar 3 disclosure, the annual reports for 2023 and 2025, the third quarter trading update (October 22, 2026), the voting rights notices of June 30 and November 30, 2026, the buyback completion notices, the CFO succession announcement (December 11, 2026), director dealing notices and the company's financial calendar. Motor finance details are from the Financial Conduct Authority's statement of December 15, 2026, and Bank Rate from the Bank of England's December 2026 decision. Gilt yields are from Investing.com, the equity risk premium from Damodaran's December 1, 2026 estimate, and betas, historical ratios, prices and daily volumes from StockAnalysis, with the closing price checked on a broker screen.
 
-The reference market price is the October 6, 2026 close of 1,522p, taken from a broker app after the London close. A price of 1,538p in the first draft was a 09:00 delayed quote. Share counts are from the company's regulatory announcements, tangible book value per share is the company's reported £20.45, and the other per share figures use that denominator. The cost of equity, return paths, earnings multiple, next-twelve-months earnings and tax rate are analytical estimates, not company guidance.
+The reference market price is 1,306 pence, the London close on December 23, 2026, shown as £13.06. Balance sheet items are as of June 30, 2026 unless stated otherwise. The average of analysts' 2026 profit forecasts collected by the company (£63.7 million adjusted profit before tax) is used only to estimate second half 2026 profit.
 
-**Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Secure Trust Bank is a small UK specialist lender exposed to consumer and property credit, funding costs, regulatory and conduct risk and a thinly traded share price. Investors can lose part or all of their invested capital.
+**Disclaimer.** This analysis is provided solely for research and educational purposes. It is not personalized investment, financial, legal or tax advice. Values are estimates, not forecasts or trading instructions. Secure Trust Bank is exposed to credit losses, property prices, deposit funding costs, capital requirements, motor finance redress and conduct regulation. Investors can lose part or all of their invested capital.
 
-Method: Master Investment Analysis Framework v3.3. Approach: Residual income with a forward earnings cross-check. Confidence: C/15. Data checks: passed with warnings.
+Method: Master Investment Analysis Framework v4.9. Approach: residual income on tangible book value for a deposit-funded specialist bank at a 10.55% cost of equity, with capital and dividends modeled year by year, challenged by capitalized current earnings. Confidence: C/15. Data checks: passed with warnings. Conditional research only. Open data gaps: credit stage movements after June, the capital requirement from January 2027, the final motor finance redress cost and how fast surplus capital can be returned.
