@@ -1,0 +1,20 @@
+{
+ "ticker": "GSJ",
+ "slug": "gsj",
+ "name": "Grupo San José (GSJ)",
+ "company": "Grupo Empresarial San José, S.A.",
+ "companyShort": "Grupo San José",
+ "date": "2026-12-23",
+ "order": 338,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at €7.95, watchlist for new money",
+ "price": "€7.95",
+ "base": "€9.55",
+ "upside": "20.2",
+ "upsideText": "+20.2%",
+ "maxBuy": "€4.42",
+ "teaser": "Grupo San José has €603 million of net cash and a market value of €517 million. It also owes suppliers and customers €1.04 billion, and that decides what the shares are worth.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear €5.75, base €9.55, bull €12.03, current price €7.95, buy zone at or below €4.42\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"5.75\" data-to=\"12.03\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4.42\"></span>\n        <span class=\"ruler-tick\" data-value=\"5.75\"></span>\n        <span class=\"ruler-tick\" data-value=\"9.55\"></span>\n        <span class=\"ruler-tick\" data-value=\"12.03\"></span>\n        <span class=\"ruler-price\" data-value=\"7.95\"><span>Price €7.95</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"5.75\">Bear<b>€5.75</b></span>\n        <span data-value=\"9.55\">Base<b>€9.55</b></span>\n        <span data-value=\"12.03\">Bull<b>€12.03</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below €4.42.</figcaption>\n    </figure>",
+ "llms": "Spanish building contractor with small development, energy and services businesses and 10% of Madrid Nuevo Norte. Valued on normalized operating cash flow plus only the net cash left after matching project payables; reported net cash of EUR 603 million exceeds the market value of EUR 517 million, but an estimated EUR 423 million is needed for running projects. Bear EUR 5.75, Base EUR 9.55, Bull EUR 12.03. Verdict Hold at EUR 7.95, watchlist for new money, maximum buy price EUR 4.42."
+}
