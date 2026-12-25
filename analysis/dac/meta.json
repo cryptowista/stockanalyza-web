@@ -1,0 +1,20 @@
+{
+ "ticker": "DAC",
+ "slug": "dac",
+ "name": "Danaos (DAC)",
+ "company": "Danaos Corporation",
+ "companyShort": "Danaos",
+ "date": "2026-12-25",
+ "order": 342,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $150.70, watchlist for new money",
+ "price": "$150.70",
+ "base": "$280.42",
+ "upside": "86.1",
+ "upsideText": "+86.1%",
+ "maxBuy": "$134.32",
+ "teaser": "Danaos trades at 3.7 times EBITDA with 94% of next year chartered. My Base is $280.42, but it needs a buyer at about 7 times in 2031. Hold, maximum buy $134.32.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $137.02, base $280.42, bull $435.21, current price $150.70, buy zone at or below $134.32\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"137.02\" data-to=\"435.21\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"134.32\"></span>\n        <span class=\"ruler-tick\" data-value=\"137.02\"></span>\n        <span class=\"ruler-tick\" data-value=\"280.42\"></span>\n        <span class=\"ruler-tick\" data-value=\"435.21\"></span>\n        <span class=\"ruler-price\" data-value=\"150.70\"><span>Price $150.70</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"137.02\">Bear<b>$137.02</b></span>\n        <span data-value=\"280.42\">Base<b>$280.42</b></span>\n        <span data-value=\"435.21\">Bull<b>$435.21</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $134.32.</figcaption>\n    </figure>",
+ "llms": "Danaos Corporation (NYSE: DAC) is a Greek owner of 78 container ships and 11 Capesize bulk carriers, with 28 container ships and 4 Newcastlemax bulk carriers on order. Valued with a cash flow model that runs each ship to the scrapyard, contracted hire first and market rates after, at a 9.05% discount rate, with spare cash and listed shares valued separately; checked against book value and peer EBITDA multiples. 94% of 2027 container days are under contract. Bear $137.02, Base $280.42, Bull $435.21. Verdict Hold at $150.70 (December 24, 2026 close), watchlist for new money, maximum buy price $134.32."
+}
