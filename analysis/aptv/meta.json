@@ -1,0 +1,20 @@
+{
+ "ticker": "APTV",
+ "slug": "aptv",
+ "name": "Aptiv (APTV)",
+ "company": "Aptiv PLC",
+ "companyShort": "Aptiv",
+ "date": "2026-12-26",
+ "order": 344,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $37.58, watchlist for new money",
+ "price": "$37.58",
+ "base": "$42.37",
+ "upside": "12.7",
+ "upsideText": "+12.7%",
+ "maxBuy": "$9.93",
+ "teaser": "Aptiv kept $44 million of cash from $631 million of profit in nine months. Base $42.37 on a multiple, $60.95 on cash flow. Hold; the five-year screen misses by a hair.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $17.39, base $42.37, bull $77.81, current price $37.58, buy zone at or below $9.93\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"17.39\" data-to=\"77.81\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"9.93\"></span>\n        <span class=\"ruler-tick\" data-value=\"17.39\"></span>\n        <span class=\"ruler-tick\" data-value=\"42.37\"></span>\n        <span class=\"ruler-tick\" data-value=\"77.81\"></span>\n        <span class=\"ruler-price\" data-value=\"37.58\"><span>Price $37.58</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"17.39\">Bear<b>$17.39</b></span>\n        <span data-value=\"42.37\">Base<b>$42.37</b></span>\n        <span data-value=\"77.81\">Bull<b>$77.81</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $9.93.</figcaption>\n    </figure>",
+ "llms": "Aptiv PLC (NYSE: APTV) makes vehicle connectors, electrical architecture and safety electronics after spinning off its wiring business (Versigent) in April 2026. Valued at 6.1 times through-cycle EBITDA, challenged by ten years of free cash flow at a 9.42% discount rate ($60.95 a share). Nine-month 2026 free cash flow was $44 million against $625 million to $675 million full-year guidance. Bear $17.39, Base $42.37, Bull $77.81. Verdict Hold at $37.58 (December 24, 2026 close), watchlist for new money, maximum buy price $9.93."
+}

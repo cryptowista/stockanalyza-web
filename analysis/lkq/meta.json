@@ -1,0 +1,20 @@
+{
+ "ticker": "LKQ",
+ "slug": "lkq",
+ "name": "LKQ (LKQ)",
+ "company": "LKQ Corporation",
+ "companyShort": "LKQ",
+ "date": "2026-12-26",
+ "order": 343,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $19.26, watchlist for new money",
+ "price": "$19.26",
+ "base": "$27.88",
+ "upside": "44.8",
+ "upsideText": "+44.8%",
+ "maxBuy": "$4.09",
+ "teaser": "Europe lost 58% of LKQ's quarterly profit. My cash flow Base is $27.88, the multiple check $17.74, and $3.7 billion of debt pushes the buy price to $4.09. Hold.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $12.80, base $27.88, bull $46.38, current price $19.26, buy zone at or below $4.09\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"12.80\" data-to=\"46.38\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4.09\"></span>\n        <span class=\"ruler-tick\" data-value=\"12.80\"></span>\n        <span class=\"ruler-tick\" data-value=\"27.88\"></span>\n        <span class=\"ruler-tick\" data-value=\"46.38\"></span>\n        <span class=\"ruler-price\" data-value=\"19.26\"><span>Price $19.26</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"12.80\">Bear<b>$12.80</b></span>\n        <span data-value=\"27.88\">Base<b>$27.88</b></span>\n        <span data-value=\"46.38\">Bull<b>$46.38</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $4.09.</figcaption>\n    </figure>",
+ "llms": "LKQ Corporation (Nasdaq: LKQ) distributes replacement, recycled and refurbished auto parts to repair shops in North America and Europe, plus Specialty vehicle accessories. Valued with ten years of free cash flow at an 8.45% discount rate, challenged by 6.6 times through-cycle EBITDA (7.74 a share). Europe segment EBITDA fell from $162 million to $68 million in the third quarter of 2026; guidance withdrawn and a new CEO from December 15. Bear $12.80, Base $27.88, Bull $46.38. Verdict Hold at $19.26 (December 24, 2026 close), watchlist for new money, maximum buy price $4.09."
+}
