@@ -1,0 +1,20 @@
+{
+ "ticker": "TCEHY",
+ "slug": "tcehy",
+ "name": "Tencent (TCEHY)",
+ "company": "Tencent Holdings Limited",
+ "companyShort": "Tencent",
+ "date": "2026-12-31",
+ "order": 346,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at $44.51, watchlist for new money",
+ "price": "$44.51",
+ "base": "$55.36",
+ "upside": "24.4",
+ "upsideText": "+24.4%",
+ "maxBuy": "$24.03 (limit; range $24.03 to $39.81)",
+ "teaser": "Tencent trades at 11.6 times earnings, but its free cash flow over the last four quarters came to 13 cents per ADR after RMB 137 billion of prepaid AI capacity. My Base is $55.36; the buy price is $24.03.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear $25.32, base $55.36, bull $82.13, current price $44.51, buy zone at or below $24.03\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"25.32\" data-to=\"82.13\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"24.03\"></span>\n        <span class=\"ruler-tick\" data-value=\"25.32\"></span>\n        <span class=\"ruler-tick\" data-value=\"55.36\"></span>\n        <span class=\"ruler-tick\" data-value=\"82.13\"></span>\n        <span class=\"ruler-price\" data-value=\"44.51\"><span>Price $44.51</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"25.32\">Bear<b>$25.32</b></span>\n        <span data-value=\"55.36\">Base<b>$55.36</b></span>\n        <span data-value=\"82.13\">Bull<b>$82.13</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below $24.03.</figcaption>\n    </figure>",
+ "llms": "Tencent Holdings (TCEHY) runs Weixin and WeChat, games, advertising, payments and cloud in China; the US ADR is an unsponsored receipt for one Hong Kong share. Valued with free cash flow to the company through 2034 at a 10.75% dollar discount rate, with cash, deposits and listed and private investments valued separately, challenged by the forward P/E of NetEase and Alibaba ($43.76). Prepayments for AI computing capacity of RMB 137.4 billion pushed reported free cash flow for the first nine months of 2026 to RMB -26.2 billion. Bear $25.32, Base $55.36, Bull $82.13. Verdict hold at $44.51, watchlist for new money, maximum buy price $24.03 (range of limits $24.03 to $39.81)."
+}
