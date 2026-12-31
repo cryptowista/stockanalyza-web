@@ -1,0 +1,20 @@
+{
+ "ticker": "6915",
+ "slug": "6915",
+ "name": "Chiyoda Integre (6915)",
+ "company": "Chiyoda Integre Co., Ltd.",
+ "companyShort": "Chiyoda Integre",
+ "date": "2026-12-31",
+ "order": 349,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ¥3,155, watchlist for new money",
+ "price": "¥3,155",
+ "base": "¥6,308",
+ "upside": "99.9",
+ "upsideText": "+99.9%",
+ "maxBuy": "¥3,092 (limit; range ¥3,092 to ¥4,190)",
+ "teaser": "Chiyoda Integre's profit rose 50%, mostly from selling securities, while buybacks and a 5% dividend outrun the cash. My Base is ¥6,308 and the buy price ¥3,092, just 2% below the price.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ¥4,247, base ¥6,308, bull ¥8,240, current price ¥3,155, buy zone at or below ¥3,092\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"4246.55\" data-to=\"8240.12\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"3092\"></span>\n        <span class=\"ruler-tick\" data-value=\"4246.55\"></span>\n        <span class=\"ruler-tick\" data-value=\"6308.3\"></span>\n        <span class=\"ruler-tick\" data-value=\"8240.12\"></span>\n        <span class=\"ruler-price\" data-value=\"3155\"><span>Price ¥3,155</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"4246.55\">Bear<b>¥4,247</b></span>\n        <span data-value=\"6308.3\">Base<b>¥6,308</b></span>\n        <span data-value=\"8240.12\">Bull<b>¥8,240</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ¥3,092.</figcaption>\n    </figure>",
+ "llms": "Chiyoda Integre (6915) is a Japanese maker of precision die-cut components for electronics and cars, with large cash holdings, buybacks and a 5% dividend. Valued with free cash flow to the business through 2031 at a 6.05% discount rate, challenged by a market multiple of operating profit before depreciation (¥4,400) that sets the buy price. Nine-month 2026 profit rose 50.2%, mostly from a ¥1,124 million securities gain; operating profit rose 17.0%. Bear ¥4,247, Base ¥6,308, Bull ¥8,240. Verdict hold at ¥3,155, watchlist for new money, maximum buy price ¥3,092 (range of limits ¥3,092 to ¥4,190)."
+}

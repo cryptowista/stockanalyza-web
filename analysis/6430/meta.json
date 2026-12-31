@@ -1,0 +1,20 @@
+{
+ "ticker": "6430",
+ "slug": "6430",
+ "name": "Daikoku Denki (6430)",
+ "company": "Daikoku Denki Co., Ltd.",
+ "companyShort": "Daikoku Denki",
+ "date": "2026-12-31",
+ "order": 350,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ¥2,341, watchlist for new money",
+ "price": "¥2,341",
+ "base": "¥4,362",
+ "upside": "86.3",
+ "upsideText": "+86.3%",
+ "maxBuy": "¥1,854 (limit; range ¥1,854 to ¥2,803)",
+ "teaser": "Daikoku Denki earned ¥4,080 million in six months and plans ¥420 million for the next six. My Base is ¥4,362, Bear sits below the price and the buy price is ¥1,854.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ¥2,035, base ¥4,362, bull ¥7,049, current price ¥2,341, buy zone at or below ¥1,854\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"2035.18\" data-to=\"7048.93\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1854\"></span>\n        <span class=\"ruler-tick\" data-value=\"2035.18\"></span>\n        <span class=\"ruler-tick\" data-value=\"4361.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"7048.93\"></span>\n        <span class=\"ruler-price\" data-value=\"2341\"><span>Price ¥2,341</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"2035.18\">Bear<b>¥2,035</b></span>\n        <span data-value=\"4361.74\">Base<b>¥4,362</b></span>\n        <span data-value=\"7048.93\">Bull<b>¥7,049</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ¥1,854.</figcaption>\n    </figure>",
+ "llms": "Daikoku Denki (6430) supplies computer systems and services to Japanese pachinko halls and holds cash worth more than half its market value. Valued with free cash flow to the business through March 2032 at a 6.30% discount rate, challenged by a market multiple of operating profit before depreciation (¥2,712) that sets the buy price. The plan for the year to March 2027 leaves only about ¥420 million of operating profit for the second half after ¥4,080 million in the first. Bear ¥2,035, Base ¥4,362, Bull ¥7,049. Verdict hold at ¥2,341, watchlist for new money, maximum buy price ¥1,854 (range of limits ¥1,854 to ¥2,803)."
+}

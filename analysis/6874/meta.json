@@ -1,0 +1,20 @@
+{
+ "ticker": "6874",
+ "slug": "6874",
+ "name": "Kyoritsu Electric (6874)",
+ "company": "Kyoritsu Electric Corporation",
+ "companyShort": "Kyoritsu Electric",
+ "date": "2026-12-31",
+ "order": 347,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ¥2,304, watchlist for new money",
+ "price": "¥2,304",
+ "base": "¥4,838",
+ "upside": "110.0",
+ "upsideText": "+110.0%",
+ "maxBuy": "¥2,235 (limit; range ¥2,235 to ¥3,021)",
+ "teaser": "Kyoritsu Electric's lower-margin controls unit carried the quarter while automation shrank. Half the market value is cash. My Base is ¥4,838, but the market check gives ¥3,472 and the buy price is ¥2,235.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ¥3,089, base ¥4,838, bull ¥6,297, current price ¥2,304, buy zone at or below ¥2,235\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"3088.65\" data-to=\"6297.3\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"2235\"></span>\n        <span class=\"ruler-tick\" data-value=\"3088.65\"></span>\n        <span class=\"ruler-tick\" data-value=\"4837.88\"></span>\n        <span class=\"ruler-tick\" data-value=\"6297.3\"></span>\n        <span class=\"ruler-price\" data-value=\"2304\"><span>Price ¥2,304</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"3088.65\">Bear<b>¥3,089</b></span>\n        <span data-value=\"4837.88\">Base<b>¥4,838</b></span>\n        <span data-value=\"6297.3\">Bull<b>¥6,297</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ¥2,235.</figcaption>\n    </figure>",
+ "llms": "Kyoritsu Electric (6874) is a Japanese factory automation, test equipment and industrial controls company with cash and short-term securities of about half its market value. Valued with free cash flow to the business through June 2032 at a 7.54% discount rate, challenged by a market multiple of operating profit before depreciation (¥3,472) that sets the buy price. In the September 2026 quarter the controls unit grew segment profit 42.5% while automation sales fell 9.7%. Bear ¥3,089, Base ¥4,838, Bull ¥6,297. Verdict hold at ¥2,304, watchlist for new money, maximum buy price ¥2,235 (range of limits ¥2,235 to ¥3,021)."
+}

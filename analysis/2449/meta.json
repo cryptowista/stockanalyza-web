@@ -1,0 +1,20 @@
+{
+ "ticker": "2449",
+ "slug": "2449",
+ "name": "PRAP Japan (2449)",
+ "company": "PRAP Japan, Inc.",
+ "companyShort": "PRAP Japan",
+ "date": "2026-12-31",
+ "order": 348,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ¥1,154, watchlist for new money",
+ "price": "¥1,154",
+ "base": "¥3,838",
+ "upside": "232.6",
+ "upsideText": "+232.6%",
+ "maxBuy": "¥1,145 (limit; range ¥1,145 to ¥2,481)",
+ "teaser": "PRAP Japan's cash is 90% of its market value and it has no debt. My Base is ¥3,838, but the market check gives ¥1,515, the buy price is ¥1,145 and the stock barely trades.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ¥2,266, base ¥3,838, bull ¥6,025, current price ¥1,154, buy zone at or below ¥1,145\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"2266.49\" data-to=\"6025.01\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1145\"></span>\n        <span class=\"ruler-tick\" data-value=\"2266.49\"></span>\n        <span class=\"ruler-tick\" data-value=\"3838.3\"></span>\n        <span class=\"ruler-tick\" data-value=\"6025.01\"></span>\n        <span class=\"ruler-price\" data-value=\"1154\"><span>Price ¥1,154</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"2266.49\">Bear<b>¥2,266</b></span>\n        <span data-value=\"3838.3\">Base<b>¥3,838</b></span>\n        <span data-value=\"6025.01\">Bull<b>¥6,025</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ¥1,145.</figcaption>\n    </figure>",
+ "llms": "PRAP Japan (2449) is a debt-free Japanese public relations and digital communications agency whose cash and deposits equal about 90% of its market value. Valued with free cash flow to the business through August 2032 at a 5.75% discount rate, challenged by a market multiple of operating profit before depreciation (¥1,515) that sets the buy price. Management plans 29% sales growth for the year to August 2027. Bear ¥2,266, Base ¥3,838, Bull ¥6,025. Verdict hold at ¥1,154, watchlist for new money, maximum buy price ¥1,145 (range of limits ¥1,145 to ¥2,481). Trading is very thin."
+}
