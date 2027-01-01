@@ -1,0 +1,20 @@
+{
+ "ticker": "035510",
+ "slug": "035510",
+ "name": "Shinsegae I&C (035510)",
+ "company": "SHINSEGAE Information & Communication Inc.",
+ "companyShort": "Shinsegae I&C",
+ "date": "2027-01-01",
+ "order": 351,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ₩17,560, watchlist for new money",
+ "price": "₩17,560",
+ "base": "₩41,849",
+ "upside": "138.3",
+ "upsideText": "+138.3%",
+ "maxBuy": "₩16,360 (limit; range ₩16,360 to ₩26,350)",
+ "teaser": "Shinsegae I&amp;C lent a sister company 43% of its own market value. My Base is ₩41,849, but the buy price of ₩16,360 gives nothing for the loan.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ₩21,753, base ₩41,849, bull ₩56,414, current price ₩17,560, buy zone at or below ₩16,360\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"21752.88\" data-to=\"56413.83\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"16360\"></span>\n        <span class=\"ruler-tick\" data-value=\"21752.88\"></span>\n        <span class=\"ruler-tick\" data-value=\"41849.45\"></span>\n        <span class=\"ruler-tick\" data-value=\"56413.83\"></span>\n        <span class=\"ruler-price\" data-value=\"17560\"><span>Price ₩17,560</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"21752.88\">Bear<b>₩21,753</b></span>\n        <span data-value=\"41849.45\">Base<b>₩41,849</b></span>\n        <span data-value=\"56413.83\">Bull<b>₩56,414</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ₩16,360.</figcaption>\n    </figure>",
+ "llms": "Shinsegae I&C (035510) runs IT systems for Shinsegae group retailers in Korea and holds ₩150.2 billion of cash plus a ₩100 billion private note financing sister company Shinsegae Construction, about 43% of its market value. Valued with normalised free cash flow to the business with no growth at a 7.86% discount rate, challenged by Korean peer multiples of operating profit (₩33,445). Bear ₩21,753, Base ₩41,849, Bull ₩56,414. Verdict hold at ₩17,560, watchlist for new money, maximum buy price ₩16,360 (range of limits ₩16,360 to ₩26,350), which gives no value to the related-party note."
+}
