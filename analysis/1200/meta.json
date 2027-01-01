@@ -1,0 +1,20 @@
+{
+ "ticker": "1200",
+ "slug": "1200",
+ "name": "Midland Holdings (1200)",
+ "company": "Midland Holdings Limited",
+ "companyShort": "Midland Holdings",
+ "date": "2027-01-01",
+ "order": 354,
+ "verdict": "buy",
+ "verdictLabel": "Buy",
+ "call": "<span class=\"call\">Buy</span> at HK$1.275, below my maximum buy price of HK$1.440",
+ "price": "HK$1.275",
+ "base": "HK$3.740",
+ "upside": "193.3",
+ "upsideText": "+193.3%",
+ "maxBuy": "HK$1.440 (limit; range HK$1.440 to HK$2.250)",
+ "teaser": "Midland just had its best half-year in two decades while its shares fell 58%. At HK$1.275 the market prices a permanent return to 2022.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear HK$1.896, base HK$3.740, bull HK$6.977, current price HK$1.275, buy zone at or below HK$1.440\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"1.896\" data-to=\"6.9766\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"1.44\"></span>\n        <span class=\"ruler-tick\" data-value=\"1.896\"></span>\n        <span class=\"ruler-tick\" data-value=\"3.7401\"></span>\n        <span class=\"ruler-tick\" data-value=\"6.9766\"></span>\n        <span class=\"ruler-price\" data-value=\"1.275\"><span>Price HK$1.275</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"1.896\">Bear<b>HK$1.896</b></span>\n        <span data-value=\"3.7401\">Base<b>HK$3.740</b></span>\n        <span data-value=\"6.9766\">Bull<b>HK$6.977</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below HK$1.440.</figcaption>\n    </figure>",
+ "llms": "Midland Holdings (1200) is a Hong Kong estate agency group (Midland Realty, Hong Kong Property). Valued with owner cash flow after branch rents at a 9.79% discount rate, plus spare cash after a reserve for commission settlements, and a through-cycle profit check. Record half-year profit, no bank debt, shares down 58% since May 2026; a Competition Commission case is pending. Bear HK$1.896, Base HK$3.740, Bull HK$6.977. Verdict buy at HK$1.275, maximum buy price HK$1.440, five-year horizon."
+}

@@ -1,0 +1,20 @@
+{
+ "ticker": "216050",
+ "slug": "216050",
+ "name": "Incross (216050)",
+ "company": "Incross Co., Ltd.",
+ "companyShort": "Incross",
+ "date": "2027-01-01",
+ "order": 352,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at ₩6,060, watchlist for new money",
+ "price": "₩6,060",
+ "base": "₩13,252",
+ "upside": "118.7",
+ "upsideText": "+118.7%",
+ "maxBuy": "₩4,920 (limit; range ₩4,920 to ₩8,540)",
+ "teaser": "Incross holds ₩151.4 billion of cash and deposits, twice its market value. Most of it is owed to media owners, and the buy price counts only what stays behind.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear ₩4,913, base ₩13,252, bull ₩20,259, current price ₩6,060, buy zone at or below ₩4,920\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"4912.8963\" data-to=\"20259.1001\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"4920\"></span>\n        <span class=\"ruler-tick\" data-value=\"4912.8963\"></span>\n        <span class=\"ruler-tick\" data-value=\"13252.1729\"></span>\n        <span class=\"ruler-tick\" data-value=\"20259.1001\"></span>\n        <span class=\"ruler-price\" data-value=\"6060\"><span>Price ₩6,060</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"4912.8963\">Bear<b>₩4,913</b></span>\n        <span data-value=\"13252.1729\">Base<b>₩13,252</b></span>\n        <span data-value=\"20259.1001\">Bull<b>₩20,259</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below ₩4,920.</figcaption>\n    </figure>",
+ "llms": "Incross (216050) is a Korean digital advertising agency with a smaller commerce business, controlled by SK Networks. Valued with owner cash flow after tax and reinvestment at a 9.74% discount rate, with spare cash counted only after media payables, pledged deposits and a reserve for late collections. Cash and deposits of ₩151.4 billion are twice the market value, but most of it is owed to media. Bear ₩4,913, Base ₩13,252, Bull ₩20,259. Verdict hold at ₩6,060, maximum buy price ₩4,920."
+}

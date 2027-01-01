@@ -1,0 +1,20 @@
+{
+ "ticker": "HUG",
+ "slug": "hug",
+ "name": "Huuuge (HUG)",
+ "company": "Huuuge, Inc.",
+ "companyShort": "Huuuge",
+ "date": "2027-01-01",
+ "order": 353,
+ "verdict": "hold",
+ "verdictLabel": "Hold",
+ "call": "<span class=\"call\">Hold</span> at PLN 26.90, watchlist for new money",
+ "price": "PLN 26.90",
+ "base": "PLN 44.98",
+ "upside": "67.2",
+ "upsideText": "+67.2%",
+ "maxBuy": "PLN 17.74 (limit; range PLN 17.74 to PLN 26.35)",
+ "teaser": "Huuuge bought back a third of its shares at $7.30. The rest trade at $6.43, cheap on cash flow, but players keep leaving and the expected return is only 6% a year.",
+ "ruler": "<figure class=\"ruler\" aria-label=\"Valuation range: bear PLN 22.14, base PLN 44.98, bull PLN 85.04, current price PLN 26.90, buy zone at or below PLN 17.74\">\n      <div class=\"ruler-track\">\n        <span class=\"ruler-range\" data-from=\"22.1367\" data-to=\"85.0353\"></span>\n        <span class=\"ruler-zone\" data-from=\"start\" data-to=\"17.74\"></span>\n        <span class=\"ruler-tick\" data-value=\"22.1367\"></span>\n        <span class=\"ruler-tick\" data-value=\"44.9831\"></span>\n        <span class=\"ruler-tick\" data-value=\"85.0353\"></span>\n        <span class=\"ruler-price\" data-value=\"26.9\"><span>Price PLN 26.90</span></span>\n      </div>\n      <div class=\"ruler-labels\" aria-hidden=\"true\">\n        <span data-value=\"22.1367\">Bear<b>PLN 22.14</b></span>\n        <span data-value=\"44.9831\">Base<b>PLN 44.98</b></span>\n        <span data-value=\"85.0353\">Bull<b>PLN 85.04</b></span>\n      </div>\n      <figcaption>Hatched area: buy zone at or below PLN 17.74.</figcaption>\n    </figure>",
+ "llms": "Huuuge (HUG) is a Warsaw-listed publisher of free-to-play social casino games. Valued with owner cash flow in US dollars that declines every year, at a 10.16% discount rate, plus spare cash after a $120 million buyback in October 2026 at $7.30 a share. Daily users of its main games fell 15.1% in a year. Bear PLN 22.14, Base PLN 44.98, Bull PLN 85.04. Verdict hold at PLN 26.90, maximum buy price PLN 17.74."
+}
